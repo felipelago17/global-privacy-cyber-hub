@@ -103,6 +103,7 @@ nav:
           - ISO/SAE TR 8477 road vehicle cyber V&V: resources/frameworks/iso-sae-tr-8477-cybersecurity-vv.md
           - Breach liability regimes (UAE, DIFC, ADGM, India): resources/frameworks/breach-liability-regimes-uae-difc-adgm-india.md
           - NIST IR 8596 Cyber AI Profile (draft): resources/frameworks/nist-ir-8596-cyber-ai-profile.md
+          - NCSC agentic offensive frameworks guidance (Nov 2026): resources/frameworks/ncsc-agentic-offensive-frameworks-guidance-2026.md
       - Tools: resources/tools/README.md
       - Checklists:
           - Index: resources/checklists/README.md
@@ -147,6 +148,7 @@ nav:
       - Equinor IT cyberattack (Nov 2026): case-studies/equinor-cyberattack-it-systems-2026.md
       - FBI NCIC apparent breach (Nov 2026): case-studies/fbi-ncic-apparent-breach-2026.md
       - Samsung smart TV data leak, alleged (2026): case-studies/samsung-smart-tv-viewing-data-leak-n0n-2026.md
+      - NCSC agentic attacks on forgotten assets (Nov 2026): case-studies/ncsc-agentic-offensive-frameworks-forgotten-assets-2026.md
   - Training labs:
       - Overview: training-labs/README.md
       - AI security and red-teaming labs: training-labs/ai-security-labs.md
