@@ -1,0 +1,191 @@
+[
+ {
+  "uid": "https://iapp.org/news/a/the-adm-moment-why-privacy-law-not-ai-law-will-govern-ai-agents",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "The ADM moment: Why privacy law, not AI law, will govern AI agents",
+  "link": "https://iapp.org/news/a/the-adm-moment-why-privacy-law-not-ai-law-will-govern-ai-agents",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://gbhackers.com/?p=211172",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Hackers Offer Bundles of Alleged WordPress Plugin Zero-Days on Underground Markets",
+  "link": "https://gbhackers.com/wordpress-zero-days/",
+  "date": "2026-11-30",
+  "summary": "WordPress appeared in 15% of the zero-day ads recorded between January and October 2026. Only Microsoft ranked higher, with 32% of listings. Nearly all of the WordPress ads targeted third-party plugins, and only one targeted the core platform. Sellers bundled exploits in volume:…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=211101",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Jagex Security Breach Exposes RuneScape Player Accounts to Credential Theft Risks",
+  "link": "https://gbhackers.com/jagex-security-breach/",
+  "date": "2026-11-30",
+  "summary": "Jagex disclosed unauthorized access to some of its systems on November 28, 2026, warning that attackers may have accessed RuneScape players’ email addresses, password hashes, and authenticator token information. The company said it contained the intrusion, temporarily took login…"
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51113",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Boston Scientific Data Breach Exposes 177,000 People",
+  "link": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/",
+  "date": "2026-11-30",
+  "summary": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+  "source": "Dark Reading",
+  "category": "Cyber incidents & threat intel",
+  "title": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+  "link": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+  "date": "2026-11-30",
+  "summary": "Attackers are threatening the software supply chain via poisoned coding-agent skills and plug-ins, and MopsStealer infections are still spreading."
+ },
+ {
+  "uid": "https://www.infosecurity-magazine.com/news/jagex-runescape-breach/",
+  "source": "Infosecurity Magazine",
+  "category": "Cyber incidents & threat intel",
+  "title": "RuneScape Developer Jagex Urges Password Changes After Breach",
+  "link": "https://www.infosecurity-magazine.com/news/jagex-runescape-breach/",
+  "date": "2026-11-30",
+  "summary": "Jagex said emails, hashed passwords and authenticator token data may have been accessed"
+ },
+ {
+  "uid": "https://www.infosecurity-magazine.com/news/boston-scientific-customers/",
+  "source": "Infosecurity Magazine",
+  "category": "Cyber incidents & threat intel",
+  "title": "Boston Scientific Notifies Customers About Personal Data Breach",
+  "link": "https://www.infosecurity-magazine.com/news/boston-scientific-customers/",
+  "date": "2026-11-30",
+  "summary": "Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack"
+ },
+ {
+  "uid": "https://www.infosecurity-magazine.com/news/new-balance-japan-breach/",
+  "source": "Infosecurity Magazine",
+  "category": "Cyber incidents & threat intel",
+  "title": "New Balance Japan Discloses Cyber Incident Affecting Online Store Customers",
+  "link": "https://www.infosecurity-magazine.com/news/new-balance-japan-breach/",
+  "date": "2026-11-30",
+  "summary": "New Balance Japan reveals supply chain breach affecting 3.7 million records"
+ },
+ {
+  "uid": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+  "source": "Simon Willison",
+  "category": "AI & agent security",
+  "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+  "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+  "date": "2026-11-29",
+  "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineerin…"
+ },
+ {
+  "uid": "CBMiZ0FVX3lxTE5VRmZ2NTVqdGpVVXZJdmRXZDRMbWlqZldEcHJkRExEVUdKMkFkSmdHUlhxT0R1Qk1pYnN1R3Nwa25ubzRjUm5DLW1aby1NVDVkUy1VQXc0WktITmo1UHk5YVBmNUN3dGM",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "Search",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5VRmZ2NTVqdGpVVXZJdmRXZDRMbWlqZldEcHJkRExEVUdKMkFkSmdHUlhxT0R1Qk1pYnN1R3Nwa25ubzRjUm5DLW1aby1NVDVkUy1VQXc0WktITmo1UHk5YVBmNUN3dGM?oc=5",
+  "date": "2026-11-28",
+  "summary": "Search EUVD"
+ },
+ {
+  "uid": "CBMiZEFVX3lxTE02X0hZU1JiNzJ1RFRPQXh2OFA1aGtucG5fSkl3WFp3eDhUdk5uamsxRm5UZWlMMmdVUzVhUmVUb00yUzg4SHpIR2FaYmhsQXN1dFJycXlMQ2JIcGVsU2t1NnJCaUc",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "Search",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02X0hZU1JiNzJ1RFRPQXh2OFA1aGtucG5fSkl3WFp3eDhUdk5uamsxRm5UZWlMMmdVUzVhUmVUb00yUzg4SHpIR2FaYmhsQXN1dFJycXlMQ2JIcGVsU2t1NnJCaUc?oc=5",
+  "date": "2026-11-30",
+  "summary": "Search EUVD"
+ },
+ {
+  "uid": "CBMiZEFVX3lxTFA0eVJwTHpXYjIyWVEzSHJTbF9oTDR6eEluNFNveG84Zi0xSlV2cW1vSWRNUG8zZG56S3RHcFlUeC1HU2hpcnp5NDV0aHhpVm9rRThBOVRzbGkyWHJTNE5UaU1xUUQ",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "Search",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0eVJwTHpXYjIyWVEzSHJTbF9oTDR6eEluNFNveG84Zi0xSlV2cW1vSWRNUG8zZG56S3RHcFlUeC1HU2hpcnp5NDV0aHhpVm9rRThBOVRzbGkyWHJTNE5UaU1xUUQ?oc=5",
+  "date": "2026-11-29",
+  "summary": "Search EUVD"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE5tSExXT0NROTN4Z2tPZEhpS2gzOUdBdkd3TTdTZGc5YW1LRjRCVGtiQnpLbUdncXJfeXVlQXVwYjhjVWxLemR6MEVRdnJGMGdUekNtTjdxc1A",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Heynalaworld Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tSExXT0NROTN4Z2tPZEhpS2gzOUdBdkd3TTdTZGc5YW1LRjRCVGtiQnpLbUdncXJfeXVlQXVwYjhjVWxLemR6MEVRdnJGMGdUekNtTjdxc1A?oc=5",
+  "date": "2026-11-30",
+  "summary": "Heynalaworld Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFAwTE5oekJLdC1aV2tianR2UHZpQ1VQTTNMVTVUc2hQbkhka0FMLVUwY2ZETW5LcldQSEJOcFhjRGtrY2Q3dFF6VWJQazhfTEVjVGZmNWRiTUY",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "IMPERIAL CHAUFFEURS LIMITED",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwTE5oekJLdC1aV2tianR2UHZpQ1VQTTNMVTVUc2hQbkhka0FMLVUwY2ZETW5LcldQSEJOcFhjRGtrY2Q3dFF6VWJQazhfTEVjVGZmNWRiTUY?oc=5",
+  "date": "2026-11-29",
+  "summary": "IMPERIAL CHAUFFEURS LIMITED ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE9od0lPZHBNSS1FQTg1UVZBdm0tSmtrS0pMZkpHREg5WnNkczNYM0RvVTdrN1p0WFJsUFc5MGk0TnljWnpKUFhOWlVfZWN0ajM3VldRNzR0TEk",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "BAMJOY LTD",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9od0lPZHBNSS1FQTg1UVZBdm0tSmtrS0pMZkpHREg5WnNkczNYM0RvVTdrN1p0WFJsUFc5MGk0TnljWnpKUFhOWlVfZWN0ajM3VldRNzR0TEk?oc=5",
+  "date": "2026-11-29",
+  "summary": "BAMJOY LTD ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE5ublh2YlFSbWpkX1pmcWNacS1NSGw1ejAya0lIMk4xNDdwUnZDZUtBZ0x4YS1mcDh1bk5FdS1fOUVrSi1pQUNvcHVFQUhWWUlzRURfZ1N4bzA",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Jda Digital Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ublh2YlFSbWpkX1pmcWNacS1NSGw1ejAya0lIMk4xNDdwUnZDZUtBZ0x4YS1mcDh1bk5FdS1fOUVrSi1pQUNvcHVFQUhWWUlzRURfZ1N4bzA?oc=5",
+  "date": "2026-11-29",
+  "summary": "Jda Digital Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE1fMGpicjQ1ZFJKWnhzTlpYMWdGdHVHMnFQWUE4UE5BdUd6aUZXVmJFMGxPSHdoV0lLaEdLdW9xUHpWYVRNUHU2T29YbXZwb1lLODhBNmtHM2E",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "PHOENIXBYELLA LTD",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fMGpicjQ1ZFJKWnhzTlpYMWdGdHVHMnFQWUE4UE5BdUd6aUZXVmJFMGxPSHdoV0lLaEdLdW9xUHpWYVRNUHU2T29YbXZwb1lLODhBNmtHM2E?oc=5",
+  "date": "2026-11-29",
+  "summary": "PHOENIXBYELLA LTD ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE5jWkFOVVZzM3NkUHVJZWp0cHRGdTZTejI4X2daeVhEU0lLMmU3N0FGMzNaSmwzc2pSamRDMmZIVXhYWVdVbTZ4SUpQTy1qRWVBTWREWG8tNXM",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "WYNNER GROUP LTD",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jWkFOVVZzM3NkUHVJZWp0cHRGdTZTejI4X2daeVhEU0lLMmU3N0FGMzNaSmwzc2pSamRDMmZIVXhYWVdVbTZ4SUpQTy1qRWVBTWREWG8tNXM?oc=5",
+  "date": "2026-11-29",
+  "summary": "WYNNER GROUP LTD ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE9fT0lDTF9rTDd0Q2hiazN2OGFYUXFkUlowQzNNNExFdGhRbi1EdkY2Z0dyZTBmTTJfWEttTjlnd3RRZ2ZweUJ6TnpFb1RPRWF2MDcxeUhibWU",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Canopy Medical Services Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fT0lDTF9rTDd0Q2hiazN2OGFYUXFkUlowQzNNNExFdGhRbi1EdkY2Z0dyZTBmTTJfWEttTjlnd3RRZ2ZweUJ6TnpFb1RPRWF2MDcxeUhibWU?oc=5",
+  "date": "2026-11-29",
+  "summary": "Canopy Medical Services Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFA1OVJ5MUM1SlgtLWJZOVd0dThmdnZta1d4al9MMVJvX0UwaFF2ME11dUlUSVdRX25NM2ctWHNKTkhTT2N3SHNlYmhGN3BOS0tYNHdIR3RhSXI",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "SC Sounds Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1OVJ5MUM1SlgtLWJZOVd0dThmdnZta1d4al9MMVJvX0UwaFF2ME11dUlUSVdRX25NM2ctWHNKTkhTT2N3SHNlYmhGN3BOS0tYNHdIR3RhSXI?oc=5",
+  "date": "2026-11-29",
+  "summary": "SC Sounds Ltd ICO"
+ },
+ {
+  "uid": "CBMiogFBVV95cUxQWGM0WEZobmxqY0JjRDBHd3BGUTduUGtoTmMzeDE3aXYxSlRwOF82Z1JnbF8wWHRGc2R2ekpnVXFHM29hUWcwQVNPXzZoaERwbjNpanFDTVZNZ0FvbEEySlVTbjVKVWhfRjZUZFRmQUtaOEJvNnVVNlhCZU15b1dwSlZrOW5qREpEVE5sRzVWUXBqVHRGUTRnWTNvUXlkWk9BWWc",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Conflict Prevention Webinar Series",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWGM0WEZobmxqY0JjRDBHd3BGUTduUGtoTmMzeDE3aXYxSlRwOF82Z1JnbF8wWHRGc2R2ekpnVXFHM29hUWcwQVNPXzZoaERwbjNpanFDTVZNZ0FvbEEySlVTbjVKVWhfRjZUZFRmQUtaOEJvNnVVNlhCZU15b1dwSlZrOW5qREpEVE5sRzVWUXBqVHRGUTRnWTNvUXlkWk9BWWc?oc=5",
+  "date": "2026-11-30",
+  "summary": "Conflict Prevention Webinar Series CISA (.gov)"
+ }
+]
