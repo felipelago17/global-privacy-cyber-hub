@@ -1,0 +1,326 @@
+[
+ {
+  "uid": "https://iapp.org/news/a/the-garante-s-recent-805m-euro-sanction-on-the-e-privacy-directive",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "The Garante's recent 805M euro sanction on the ePrivacy Directive",
+  "link": "https://iapp.org/news/a/the-garante-s-recent-805m-euro-sanction-on-the-e-privacy-directive",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "112568 at https://www.eff.org",
+  "source": "EFF Deeplinks",
+  "category": "Privacy & digital rights",
+  "title": "Privacy's Defenders Podcast: Privacy's Relay Race",
+  "link": "https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-privacys-relay-race",
+  "date": "2026-12-01",
+  "summary": "After 9/11, the FBI turned National Security Letters – a tool previously used sparingly to track spies – into a massive, secret program without judicial oversight. Companies receiving NSLs were ordered to produce customers’ records and never tell anyone, ever. A decade later, a …"
+ },
+ {
+  "uid": "112563 at https://www.eff.org",
+  "source": "EFF Deeplinks",
+  "category": "Privacy & digital rights",
+  "title": "🔌 Get Amped⚡ Your Donation Gets a Free Match!",
+  "link": "https://www.eff.org/deeplinks/2026/11/get-amped-your-donation-gets-free-match",
+  "date": "2026-12-01",
+  "summary": "People used to talk about being “off the grid” and connecting “in cyberspace.” But most parts of our lives connect with technology now, whether that’s education, healthcare, talking to friends, or getting to a new restaurant. To put it plainly: our world and the web are one, and…"
+ },
+ {
+  "uid": "112570 at https://www.eff.org",
+  "source": "EFF Deeplinks",
+  "category": "Privacy & digital rights",
+  "title": "Four Things a Bill Prohibiting Weaponized Police Drones and Robots Must Do",
+  "link": "https://www.eff.org/deeplinks/2026/11/four-things-bill-prohibiting-weaponized-police-drones-and-robots-must-do",
+  "date": "2026-11-30",
+  "summary": "Recently, the issue of “killer robots” in warfare took center stage at the United Nations’ Conference on Certain Conventional Weapons. Experts warned that there are few regulations in place on autonomous weapon technology, which has advanced rapidly in the last few years. But th…"
+ },
+ {
+  "uid": "112544 at https://www.eff.org",
+  "source": "EFF Deeplinks",
+  "category": "Privacy & digital rights",
+  "title": "So You’ve Heard About Flock. Now What? 🤔",
+  "link": "https://www.eff.org/deeplinks/2026/11/so-youve-heard-about-flock-now-what",
+  "date": "2026-11-30",
+  "summary": "Automated license plate readers (ALPRs) are quietly turning public roads into surveillance checkpoints. Every passing car gets photographed, logged, and stored in order to build a record of where the driving public goes and when. You've heard about Flock, but they are just one o…"
+ },
+ {
+  "uid": "https://cybersecuritynews.com/?p=177256",
+  "source": "Cyber Security News",
+  "category": "Cyber incidents & threat intel",
+  "title": "Hackers Target Water and Energy Systems, Rewrite Safety Controls and Disable Warning Alarms",
+  "link": "https://cybersecuritynews.com/hackers-target-water-and-energy-systems/",
+  "date": "2026-12-01",
+  "summary": "Iran-linked hackers targeted internet-exposed industrial control systems at U.S. water and wastewater utilities and in the UK energy sector, moving beyond defacing operator screens to tampering with the software that keeps equipment within safe limits. In incidents documented by…"
+ },
+ {
+  "uid": "https://cybersecuritynews.com/?p=177267",
+  "source": "Cyber Security News",
+  "category": "Cyber incidents & threat intel",
+  "title": "Docker Sandboxes Flaw Could Let Malicious AI Agents Steal OpenAI, Claude, and GitHub Keys",
+  "link": "https://cybersecuritynews.com/docker-sandboxes-vulnerability/",
+  "date": "2026-12-01",
+  "summary": "Docker fixed a flaw in Docker Sandboxes that could let a malicious third-party AI agent kit steal a developer’s Anthropic API key for Claude, OpenAI API key, or GitHub token. The flaw, tracked as CVE-2026-136998, allowed a kit update to reuse an earlier credential approval witho…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=211525",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Turnitin Cyberattack Exposes Student and Educator Accounts to Data Theft Risks",
+  "link": "https://gbhackers.com/turnitin-cyberattack/",
+  "date": "2026-12-01",
+  "summary": "Turnitin confirmed that attackers exploited application vulnerabilities to access systems supporting four academic integrity products between October 1 and November 23, 2026. In a November 30 letter to affected customers, CEO Chris Caren said attackers may have accessed names an…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=211511",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "easyDNS Confirms Cyberattack Exposing Customer Credentials and Sensitive Personal Data",
+  "link": "https://gbhackers.com/easydns-confirms-cyberattack/",
+  "date": "2026-12-01",
+  "summary": "easyDNS disclosed on November 27, 2026, that a cyberattack exposed customer information, including easyMail password hashes and limited billing details. In its breach notice, the company said it detected an unauthorized login to its Amazon Web Services account on November 26 and…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=211436",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Docker Sandboxes Vulnerability Lets Malicious AI Agents Steal OpenAI, Anthropic and GitHub API Keys",
+  "link": "https://gbhackers.com/docker-sandboxes-vulnerability/",
+  "date": "2026-12-01",
+  "summary": "A vulnerability in Docker Sandboxes could let a malicious third-party AI agent kit steal developer credentials for OpenAI, Anthropic, and GitHub after a developer approved the kit once. Tracked as CVE-2026-136998, the flaw allowed a later kit update to redirect a real credential…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=211413",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "CISA Warns of ARTEX, PentAGI and HexStrike Frameworks Used in Real-World Cyberattacks",
+  "link": "https://gbhackers.com/cisa-warns-of-artex-pentagi-and-hexstrike-frameworks/",
+  "date": "2026-12-01",
+  "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has issued a warning about threat actors utilizing various AI-driven tools, including ARTEX, PentAGI, HexStrike, Cairn, and Cyber Strike, to enhance their cyber intrusion efforts. CISA reported that it had observed…"
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51136",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "easyDNS Data Breach Impacts Customer Information",
+  "link": "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
+  "date": "2026-12-01",
+  "summary": "The exposed information includes AWS keys, names, contact details, limited billing data, and email password hashes. The post easyDNS Data Breach Impacts Customer Information appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51122",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+  "link": "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/",
+  "date": "2026-12-01",
+  "summary": "Anthropic is delaying the training of its latest artificial intelligence model by at least six weeks to make sure it meets safety standards. The post Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+  "source": "Dark Reading",
+  "category": "Cyber incidents & threat intel",
+  "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+  "link": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+  "date": "2026-12-01",
+  "summary": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors."
+ },
+ {
+  "uid": "https://www.infosecurity-magazine.com/news/canada-government-ai-enabled/",
+  "source": "Infosecurity Magazine",
+  "category": "Cyber incidents & threat intel",
+  "title": "Canada Detects Suspected AI-Enabled Intrusions in Government Networks",
+  "link": "https://www.infosecurity-magazine.com/news/canada-government-ai-enabled/",
+  "date": "2026-12-01",
+  "summary": "Canada detects weeks of suspected AI-enabled intrusions, confirms export controls system breach"
+ },
+ {
+  "uid": "https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/",
+  "source": "Infosecurity Magazine",
+  "category": "Cyber incidents & threat intel",
+  "title": "Japanese Power Generation Giant JERA Reveals Breach",
+  "link": "https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/",
+  "date": "2026-12-01",
+  "summary": "Japanese energy company JERA has reported a breach of internal data"
+ },
+ {
+  "uid": "https://www.microsoft.com/en-us/security/blog/?p=151097",
+  "source": "Microsoft Security Blog",
+  "category": "Vendor threat research",
+  "title": "Threat actors use AI-assisted framework to target Linux systems",
+  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+  "date": "2026-12-01",
+  "summary": "Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity. The post Threat actors use AI-assisted framework to target Linux systems appeared first on Microsoft Security Blog ."
+ },
+ {
+  "uid": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+  "source": "Trail of Bits",
+  "category": "AI & agent security",
+  "title": "Answering your questions about Anthropic's lattice cryptography results",
+  "link": "https://blog.trailofbits.com/2026/12/01/answering-your-questions-about-anthropics-lattice-cryptography-results/",
+  "date": "2026-12-01",
+  "summary": "Anthropic’s recently posted quantum algorithms for module lattices do not break lattice-based cryptography. Cryptographers will need to study them further, as they raise important questions about the theoretical security of lattice-based systems, but no practical attack exists. …"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFBMNTdYZXNhNXpCLWUwY3FSSFZTRlNXaUN3TVBEUExZdXlsYlNfRkVrSUZ5RUNQeUFPdWg1TmtlRTExUmF2dzBZQmtQRGsxeTFOa2pNR2Zyak4",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "C The Signs Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMNTdYZXNhNXpCLWUwY3FSSFZTRlNXaUN3TVBEUExZdXlsYlNfRkVrSUZ5RUNQeUFPdWg1TmtlRTExUmF2dzBZQmtQRGsxeTFOa2pNR2Zyak4?oc=5",
+  "date": "2026-11-30",
+  "summary": "C The Signs Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFAwRHFrQ2MyM21fU2ZuWHVqU0QxbXJoQjY5SER5SVNXd3FPS1A3cGh4NjNWemF3TkhoeldIc3dVWDFxMUtUeEwxWUVacnFXMWRwWUg2VHIyeVE",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Ingenica Solutions Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwRHFrQ2MyM21fU2ZuWHVqU0QxbXJoQjY5SER5SVNXd3FPS1A3cGh4NjNWemF3TkhoeldIc3dVWDFxMUtUeEwxWUVacnFXMWRwWUg2VHIyeVE?oc=5",
+  "date": "2026-11-30",
+  "summary": "Ingenica Solutions Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE4yTWV6Z0FxSmJSSVNXb1ZkdTVRbHlSaWVMY2dTeTIyXzBVbVl5X3pfb0xzUVVucWVwRGpucEdjX1U4MkpMcW1UZF9PY0dVUTZ2OWlDYk4tRFg",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Benson & Clegg London Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yTWV6Z0FxSmJSSVNXb1ZkdTVRbHlSaWVMY2dTeTIyXzBVbVl5X3pfb0xzUVVucWVwRGpucEdjX1U4MkpMcW1UZF9PY0dVUTZ2OWlDYk4tRFg?oc=5",
+  "date": "2026-11-30",
+  "summary": "Benson & Clegg London Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE9tZk56M0tDbDFtc0I1RktUUW5Cc25XOEY3TGhMV0xlVjlReVhNVVhLdjdwb3lLMy1hRnpRUW13aWVSVkQ5NVhvSHJBVExJWkNDN0hySXFqMWE",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Primrose Hill Primary School",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tZk56M0tDbDFtc0I1RktUUW5Cc25XOEY3TGhMV0xlVjlReVhNVVhLdjdwb3lLMy1hRnpRUW13aWVSVkQ5NVhvSHJBVExJWkNDN0hySXFqMWE?oc=5",
+  "date": "2026-11-30",
+  "summary": "Primrose Hill Primary School ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE0xMWN0dDhzS29HaWdmU09yY044VW9kWGVTcmNoNThoajVQem9vZU5ock5LZ2RJeHN1UUs0eS16RUctbFpyYXAxZTFrTV9tOXltRk43d0lycE4",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "OBSERVANT SECURITY LIMITED",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xMWN0dDhzS29HaWdmU09yY044VW9kWGVTcmNoNThoajVQem9vZU5ock5LZ2RJeHN1UUs0eS16RUctbFpyYXAxZTFrTV9tOXltRk43d0lycE4?oc=5",
+  "date": "2026-12-01",
+  "summary": "OBSERVANT SECURITY LIMITED ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE14NVc1OVAzSGJ2cnBvY2ZlOFdkSmxBRU9xbzFkLUZtU1hrVk1xaUk1bnpsVTZaWDFMV3YyOHJycEROaU5kZTBBaXIwUHcxWU0xNFhYWEFaSUk",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Healthwords Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14NVc1OVAzSGJ2cnBvY2ZlOFdkSmxBRU9xbzFkLUZtU1hrVk1xaUk1bnpsVTZaWDFMV3YyOHJycEROaU5kZTBBaXIwUHcxWU0xNFhYWEFaSUk?oc=5",
+  "date": "2026-11-30",
+  "summary": "Healthwords Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE1XbnZ0cGVPT2lWQXVKSEdiMElYa3hubk9fdUdnMEhuNVhwZ3VSa19hODVzVXA2MW1xS0VXNFdRWUJQZlNlRjN0VmF4YkdfejdQNmxlU05GYUU",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Lower House Lane Healthcare Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XbnZ0cGVPT2lWQXVKSEdiMElYa3hubk9fdUdnMEhuNVhwZ3VSa19hODVzVXA2MW1xS0VXNFdRWUJQZlNlRjN0VmF4YkdfejdQNmxlU05GYUU?oc=5",
+  "date": "2026-12-01",
+  "summary": "Lower House Lane Healthcare Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE0yUTdkWWlYYlZ3M2NXUXZwSm9TTEk1akU4RmtiYmRINjBpMXdxclpZNWNWeVRYVk5RYUVhLWVVVHB0QzgyZ1RpTHNnNTF6cV94R0N0dTlvOVU",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Jolora Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yUTdkWWlYYlZ3M2NXUXZwSm9TTEk1akU4RmtiYmRINjBpMXdxclpZNWNWeVRYVk5RYUVhLWVVVHB0QzgyZ1RpTHNnNTF6cV94R0N0dTlvOVU?oc=5",
+  "date": "2026-11-30",
+  "summary": "Jolora Ltd ICO"
+ },
+ {
+  "uid": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+  "source": "UK NCSC",
+  "category": "UK cybersecurity",
+  "title": "A major step change in AI's offensive cyber capability demands a response",
+  "link": "https://www.ncsc.gov.uk/blogs/major-step-change-in-ais-offensive-cyber-capability-demands-response",
+  "date": "2026-12-01",
+  "summary": "The unrelenting progress of frontier AI models changes the risk calculus for all organisations."
+ },
+ {
+  "uid": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+  "source": "UK NCSC",
+  "category": "UK cybersecurity",
+  "title": "NCSC statement on recent post-quantum cryptography research",
+  "link": "https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research",
+  "date": "2026-12-01",
+  "summary": "A statement from Ollie Whitehouse, Chief Technology Officer at the NCSC, on recent research into cryptography and explains why its advice to organisations preparing for the transition to post-quantum cryptography remains unchanged."
+ },
+ {
+  "uid": "CBMisAFBVV95cUxQd1liZnFlRnRZSVdpTVhiUW03YURnZTQzazVLbFdSNTRUeVdDdy1VaTF0ZTB0ZFZoczJ2anhyMURnMmFTa2REN3kwcGVTNEhhYXhIY2YtQ1NXa3Z1emhvQi1DSVp3bFVTYXpTUTlHZ28yS3BZbmVYaDlhS2xsY19JdzlIblJGaXlBVnR4RXllZHE1RlFNMlBtWmNvNXV5a1Z3S2tQMXRaT2dVd1NLdTVrUA",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd1liZnFlRnRZSVdpTVhiUW03YURnZTQzazVLbFdSNTRUeVdDdy1VaTF0ZTB0ZFZoczJ2anhyMURnMmFTa2REN3kwcGVTNEhhYXhIY2YtQ1NXa3Z1emhvQi1DSVp3bFVTYXpTUTlHZ28yS3BZbmVYaDlhS2xsY19JdzlIblJGaXlBVnR4RXllZHE1RlFNMlBtWmNvNXV5a1Z3S2tQMXRaT2dVd1NLdTVrUA?oc=5",
+  "date": "2026-11-30",
+  "summary": "Defending Against Malicious Use of Agentic Offensive Frameworks CISA (.gov)"
+ },
+ {
+  "uid": "CBMipwFBVV95cUxQT3RSVHVCbGJkNVpEcEdlMy14MERGa2pCbWNzdnZ3VURmUnAtMjJURXNFY0QxUU03ejFHNHV2RFQ3Q2FBWHM4cWZNb3FzVVBUWXdmRTNZYXlyR285VTlzRG1OZUJ6S2hFMWc0N2RKTEdNZ1BiQ1FlVzB6VDMtdGEwanpKUG5zVVgwQ0VFQVBSU0lqVWVsT05lek5tQkJzdFdLVEFrbzU3OA",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT3RSVHVCbGJkNVpEcEdlMy14MERGa2pCbWNzdnZ3VURmUnAtMjJURXNFY0QxUU03ejFHNHV2RFQ3Q2FBWHM4cWZNb3FzVVBUWXdmRTNZYXlyR285VTlzRG1OZUJ6S2hFMWc0N2RKTEdNZ1BiQ1FlVzB6VDMtdGEwanpKUG5zVVgwQ0VFQVBSU0lqVWVsT05lek5tQkJzdFdLVEFrbzU3OA?oc=5",
+  "date": "2026-11-30",
+  "summary": "CISA Adds Two Known Exploited Vulnerabilities to Catalog CISA (.gov)"
+ },
+ {
+  "uid": "CBMiSkFVX3lxTFBuWkswa3dCaVhwRXNnX1J5bEFTdDJodWJHVlREaGtOSl9jQVdSRXB1a3lZLXRMaEZxaTMzcjZ2TGtjaExDRVFkY0ZB",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "- CISA (.gov)",
+  "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBuWkswa3dCaVhwRXNnX1J5bEFTdDJodWJHVlREaGtOSl9jQVdSRXB1a3lZLXRMaEZxaTMzcjZ2TGtjaExDRVFkY0ZB?oc=5",
+  "date": "2026-11-30",
+  "summary": "CISA (.gov)"
+ },
+ {
+  "uid": "CBMie0FVX3lxTFBQQmY5TURUOXRMWEtTb0poX3lkNGxzOFhrSWpMeXhMQzRmc3g5cmg0a1BGTkFUMWlaaGpSWWhBd0hSVkFrX01ReHVyWV80RGRjdUdodjhCVDg1ZUg4aDZYOVpzUWFST3oxb1QwYmQxbTIxanhnWXByYnZ1Zw",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Nextgen Healthcare Mirth Connect",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQQmY5TURUOXRMWEtTb0poX3lkNGxzOFhrSWpMeXhMQzRmc3g5cmg0a1BGTkFUMWlaaGpSWWhBd0hSVkFrX01ReHVyWV80RGRjdUdodjhCVDg1ZUg4aDZYOVpzUWFST3oxb1QwYmQxbTIxanhnWXByYnZ1Zw?oc=5",
+  "date": "2026-12-01",
+  "summary": "Nextgen Healthcare Mirth Connect CISA (.gov)"
+ },
+ {
+  "uid": "CBMib0FVX3lxTFBpNGZhUjhPcElJcDJ6Q19CTmtldkc4T2kxRTR2aFp6Sm9EV3ZsNkRWX2NaaGpWRTZQOElJV2xuWFBOaTNYNnFhTGljQV9FbE1CNEMwLWtZa2hRTl8tczdobkp4RWZhQjRpNjVGMjQxVQ",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "WAGO OS Linux",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpNGZhUjhPcElJcDJ6Q19CTmtldkc4T2kxRTR2aFp6Sm9EV3ZsNkRWX2NaaGpWRTZQOElJV2xuWFBOaTNYNnFhTGljQV9FbE1CNEMwLWtZa2hRTl8tczdobkp4RWZhQjRpNjVGMjQxVQ?oc=5",
+  "date": "2026-12-01",
+  "summary": "WAGO OS Linux CISA (.gov)"
+ },
+ {
+  "uid": "CBMie0FVX3lxTFBlYTRpT3pnM19JYUFYV1RwZVd2b2dFT0g4OUg0eEVXXzFWdV9jY1RuN2YyQXd2b0RVbFZRYUk4OVVYMnIzbmFmMHZMUzR3Mk8tMU5rZUJvQXBqYjdVdVZRcktFZnYycDBuenp4RU11TDZqNDk1RTRSRDBlYw",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "OFFIS DCMTK (DICOM Toolkit)",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBlYTRpT3pnM19JYUFYV1RwZVd2b2dFT0g4OUg0eEVXXzFWdV9jY1RuN2YyQXd2b0RVbFZRYUk4OVVYMnIzbmFmMHZMUzR3Mk8tMU5rZUJvQXBqYjdVdVZRcktFZnYycDBuenp4RU11TDZqNDk1RTRSRDBlYw?oc=5",
+  "date": "2026-12-01",
+  "summary": "OFFIS DCMTK (DICOM Toolkit) CISA (.gov)"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE9hNElFSl8tZXJqV1BJRzhVLW9qdjBxdHhQZUpjQV9iN3dfZERqWGhDRFNmdktzV1I2Q3VQRkZjazF6LWVseVFZTDl4dWtRSnhWNGM4V21XQmU",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "- CISA (.gov)",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9hNElFSl8tZXJqV1BJRzhVLW9qdjBxdHhQZUpjQV9iN3dfZERqWGhDRFNmdktzV1I2Q3VQRkZjazF6LWVseVFZTDl4dWtRSnhWNGM4V21XQmU?oc=5",
+  "date": "2026-12-01",
+  "summary": "CISA (.gov)"
+ },
+ {
+  "uid": "CBMiV0FVX3lxTE9mVDBLTE5CbjZCY092ZWpxS1E1RTRlMVJEMWg0ejhmXzdicUY2Z0ZqRHA2MUtxamFoZU16eVcyd1dpT2lxSGxqN3lxY2FoUGZBcGtpc1hjQQ",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "- CISA (.gov)",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mVDBLTE5CbjZCY092ZWpxS1E1RTRlMVJEMWg0ejhmXzdicUY2Z0ZqRHA2MUtxamFoZU16eVcyd1dpT2lxSGxqN3lxY2FoUGZBcGtpc1hjQQ?oc=5",
+  "date": "2026-12-01",
+  "summary": "CISA (.gov)"
+ }
+]
