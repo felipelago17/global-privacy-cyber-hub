@@ -25,5 +25,5 @@ Status as of 17 Nov 2026. A short guide to places where privacy, security and go
 ## Source note
 
 The starting lists came from social-media posts (one collecting 23 labs, one a 20-site reference graphic); they are not cited here. Entries were checked where noted on each page. No lab was run for this hub, and links were not tested.
-| [Privacy in M&A integration: a training guide](privacy-in-ma-integration-training-guide.md) | 18-section guide for the privacy lawyer: roles, Day One and TSA arrangements, transfer toolbox, Art. 26, special category data, Microsoft chains, rights, security, IP, drafting, local counsel, study plan; author-supplied, unverified items flagged |
+| [Privacy in M&A integration: a training guide](privacy-in-ma-integration-training-guide.md) | 18-section guide for the privacy lawyer: roles, Day One and TSA arrangements, transfer toolbox, Art. 26, special category data, cloud sub-processor chains, rights, security, IP, drafting, local counsel, study plan; author-supplied, unverified items flagged |
 
