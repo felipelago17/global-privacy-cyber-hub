@@ -107,6 +107,7 @@ nav:
           - Breach liability regimes (UAE, DIFC, ADGM, India): resources/frameworks/breach-liability-regimes-uae-difc-adgm-india.md
           - NIST IR 8596 Cyber AI Profile (draft): resources/frameworks/nist-ir-8596-cyber-ai-profile.md
           - NCSC agentic offensive frameworks guidance (Nov 2026): resources/frameworks/ncsc-agentic-offensive-frameworks-guidance-2026.md
+          - NIST IR 8547 post-quantum transition (Oct 2026): resources/frameworks/nist-ir-8547-transition-to-post-quantum-cryptography-2026.md
       - Tools: resources/tools/README.md
       - Checklists:
           - Index: resources/checklists/README.md
