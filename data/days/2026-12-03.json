@@ -1,0 +1,254 @@
+[
+ {
+  "uid": "https://iapp.org/news/a/what-privacy-leads-must-ask-before-allowing-generative-ai-in-settlement-mediation-contexts",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "What privacy leads must ask before allowing generative AI in settlement, mediation contexts",
+  "link": "https://iapp.org/news/a/what-privacy-leads-must-ask-before-allowing-generative-ai-in-settlement-mediation-contexts",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://iapp.org/news/a/takeaways-for-gpai-providers-from-the-ai-office-s-first-requests-for-information",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "Takeaways for GPAI providers from the AI Office's first requests for information",
+  "link": "https://iapp.org/news/a/takeaways-for-gpai-providers-from-the-ai-office-s-first-requests-for-information",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://iapp.org/news/a/notes-from-the-ai-governance-center-finding-the-middle-road",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "Notes from the AI Governance Center: Finding the middle road",
+  "link": "https://iapp.org/news/a/notes-from-the-ai-governance-center-finding-the-middle-road",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://cybersecuritynews.com/?p=178239",
+  "source": "Cyber Security News",
+  "category": "Cyber incidents & threat intel",
+  "title": "Foxconn Confirms Data Breach as Hackers Demand $15 Million and Threaten Data Leak",
+  "link": "https://cybersecuritynews.com/foxconn-confirms-data-breach/",
+  "date": "2026-12-03",
+  "summary": "Foxconn has confirmed that hackers gained unauthorized access to some of its servers after a group calling itself WhiteArmor claimed it stole 30,120 files. The group is demanding $15 million in Bitcoin, or about ₹139 crore, and has threatened to publish the files on December 19,…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=211805",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "BreachForums Hacked by Rival Forum, Exposing 711,500 Email Addresses, Password Hashes and Private Messages",
+  "link": "https://gbhackers.com/breachforums-hacked-by-rival-forum/",
+  "date": "2026-12-02",
+  "summary": "A rival hacking forum breached a recent incarnation of BreachForums in December 2026. It published its data online, exposing approximately 711,500 unique email addresses. Have I Been Pwned added the incident to its database on December 2. The exposed data included private messag…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=211753",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "CISA Warns of Critical Rejetto HFS Vulnerability Exploited in Attacks Targeting Check Point Servers",
+  "link": "https://gbhackers.com/cisa-warns-of-critical-rejetto-hfs-vulnerability/",
+  "date": "2026-12-02",
+  "summary": "CISA added a critical Rejetto HTTP File Server vulnerability to its Known Exploited Vulnerabilities catalog on November 30, 2026, giving federal civilian agencies until December 3 to remediate it. The flaw, CVE-2026-61500, was exploited to compromise a file server that attackers…"
+ },
+ {
+  "uid": "https://krebsonsecurity.com/?p=74306",
+  "source": "Krebs on Security",
+  "category": "Cyber incidents & threat intel",
+  "title": "Lawmakers Probe Data Security at ID Verification Firms",
+  "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+  "date": "2026-12-02",
+  "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States …"
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51163",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million",
+  "link": "https://www.securityweek.com/proliance-surgeons-omni-insurance-data-breaches-each-affect-over-1-million/",
+  "date": "2026-12-02",
+  "summary": "A breach at Proliance Surgeons claimed by Payouts King affects 1.69 million people, and Omni Insurance reports 1.49 million impacted. The post Proliance Surgeons, Omni Insurance Data Breaches Each Affect Over 1 Million appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51158",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat",
+  "link": "https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
+  "date": "2026-12-02",
+  "summary": "Foreign Affairs Minister Anita Anand said about 125,000 documents were affected in a breach. The post Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51156",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance",
+  "link": "https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
+  "date": "2026-12-02",
+  "summary": "AI frameworks help attackers increase attack speed and scale, and some don’t follow rules of engagement. The post Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51152",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Osaic Wealth Data Breach Affects 3.3 Million Individuals",
+  "link": "https://www.securityweek.com/osaic-wealth-data-breach-affects-3-3-million-individuals/",
+  "date": "2026-12-02",
+  "summary": "The wealth management company said hackers accessed names, SSNs, account numbers, and other information. The post Osaic Wealth Data Breach Affects 3.3 Million Individuals appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/",
+  "source": "Infosecurity Magazine",
+  "category": "Cyber incidents & threat intel",
+  "title": "Canada Says Export Permit Breach Affected 125,000 Documents",
+  "link": "https://www.infosecurity-magazine.com/news/canada-nexcol-breach-125000-docs/",
+  "date": "2026-12-02",
+  "summary": "Canada says about 4,600 individuals or organizations were affected by its export system breach"
+ },
+ {
+  "uid": "https://www.infosecurity-magazine.com/news/uk-security-agencies-warn-shift/",
+  "source": "Infosecurity Magazine",
+  "category": "Cyber incidents & threat intel",
+  "title": "UK Security Agencies Warn of Major Shift in AI’s Offensive Capabilities",
+  "link": "https://www.infosecurity-magazine.com/news/uk-security-agencies-warn-shift/",
+  "date": "2026-12-02",
+  "summary": "AI Security Institute test results for GPT-6 Astra should be a wake-up call for security teams, says NCSC"
+ },
+ {
+  "uid": "17829 at https://digital-strategy.ec.europa.eu",
+  "source": "EU Digital Strategy",
+  "category": "EU digital policy",
+  "title": "EU ban on AI ‘nudification' apps starts to apply",
+  "link": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+  "date": "2026-12-02",
+  "summary": "EU ban on AI ‘nudification' apps starts to apply Anonymous (not verified) Wed, 12/02/2026 - 09:58 Starting today, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including ‘nudification' apps, a…"
+ },
+ {
+  "uid": "17809 at https://digital-strategy.ec.europa.eu",
+  "source": "EU Digital Strategy",
+  "category": "EU digital policy",
+  "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+  "link": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+  "date": "2026-12-02",
+  "summary": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material Anonymous (not verified) Wed, 12/02/2026 - 02:00 Opening: 02 December 2026 Closing: 08 January 2027 The Commission is collectin…"
+ },
+ {
+  "uid": "CBMiqwFBVV95cUxQYnpiZTNBWWh5ZTVidS1fbUJDa1BIWkdGa2s3eHE4ZURReWlUVVJCWGlxbnR6bmhBcjN1ZGNaYzhzendxYWVWZG1JOG5YN1ppWFBXNXQxVDN6UHJrNHRWdEVvblJ2Rk9YRDZBNENqejZrRUFoYk15eU1LajVvX3VMWTVoWm0tZXVHTjdOZ1ZadlNHMlUtZnRucFVxdkNWOHpFb3hXUlFNdmVWLWM",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Statement on UK launch of OpenAI Dots",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYnpiZTNBWWh5ZTVidS1fbUJDa1BIWkdGa2s3eHE4ZURReWlUVVJCWGlxbnR6bmhBcjN1ZGNaYzhzendxYWVWZG1JOG5YN1ppWFBXNXQxVDN6UHJrNHRWdEVvblJ2Rk9YRDZBNENqejZrRUFoYk15eU1LajVvX3VMWTVoWm0tZXVHTjdOZ1ZadlNHMlUtZnRucFVxdkNWOHpFb3hXUlFNdmVWLWM?oc=5",
+  "date": "2026-12-02",
+  "summary": "Statement on UK launch of OpenAI Dots ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE9Lbk1Obl9iNGM4UnlIYjNyOGx2WTEyME9SdGZKeWh5LWc1RzJ0bjNpVUVtcXNXWEVKNU1MY0ZfakRFaGZsX3o1ajc2a19rMFRQcVNFazlaaFU",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Hambrand Technology Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Lbk1Obl9iNGM4UnlIYjNyOGx2WTEyME9SdGZKeWh5LWc1RzJ0bjNpVUVtcXNXWEVKNU1MY0ZfakRFaGZsX3o1ajc2a19rMFRQcVNFazlaaFU?oc=5",
+  "date": "2026-12-01",
+  "summary": "Hambrand Technology Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE1GWWxzZnNlUElhWTZQbWk4WnZTaVdzLTdCSThBVU1hR19DM3IwbFplVGNfaGluV09RRWl4OUdDbjZ0bkxvWmlmb0MtVEdOLWVqb0hUbFBFTGk",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "DJ & RA Evans Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GWWxzZnNlUElhWTZQbWk4WnZTaVdzLTdCSThBVU1hR19DM3IwbFplVGNfaGluV09RRWl4OUdDbjZ0bkxvWmlmb0MtVEdOLWVqb0hUbFBFTGk?oc=5",
+  "date": "2026-11-30",
+  "summary": "DJ & RA Evans Limited ICO"
+ },
+ {
+  "uid": "CBMi2wFBVV95cUxNTGpmb09VcWtsZm1rS2k0YmxCcE10OXdfOUo1UFMxOVpMNGtHN2l4NUxJU2xBcks4TXZ6LTZET0JlSVRReTZZdTdhX2pGeXU3RFNwS0FvakZnbHd3VDZxMDFSQzF6N3VLRjMyZ3lzaDY4MTZLR1R6OE04XzZ6YmtoY0ZnQWE1ME9keFpzTUp5M3ZKVWt6N01sZmhBZzJRMjI1ZGMtUzBDU0dHVWRxaTYzbThrajI3cmkxblV0djZiMUt2Vm9aZHF0b0NEcFBPRnY0WmZ6SUtLeEw4RDQ",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Checklist",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTGpmb09VcWtsZm1rS2k0YmxCcE10OXdfOUo1UFMxOVpMNGtHN2l4NUxJU2xBcks4TXZ6LTZET0JlSVRReTZZdTdhX2pGeXU3RFNwS0FvakZnbHd3VDZxMDFSQzF6N3VLRjMyZ3lzaDY4MTZLR1R6OE04XzZ6YmtoY0ZnQWE1ME9keFpzTUp5M3ZKVWt6N01sZmhBZzJRMjI1ZGMtUzBDU0dHVWRxaTYzbThrajI3cmkxblV0djZiMUt2Vm9aZHF0b0NEcFBPRnY0WmZ6SUtLeEw4RDQ?oc=5",
+  "date": "2026-11-30",
+  "summary": "Checklist ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE1ldmNybXl0enhYTXV4WmNQdDBqcVJ4a0l4VFh2SnZ1WW80RjJ0Z3pGSTB0MmptQjRDMGxYZzFPdXVBNThaRWpRY3dvU2ItTU1SU21NSF95RVg",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "PACSHEALTH LTD",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ldmNybXl0enhYTXV4WmNQdDBqcVJ4a0l4VFh2SnZ1WW80RjJ0Z3pGSTB0MmptQjRDMGxYZzFPdXVBNThaRWpRY3dvU2ItTU1SU21NSF95RVg?oc=5",
+  "date": "2026-12-01",
+  "summary": "PACSHEALTH LTD ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE1GRHItV3R6R2NVOHRTd0dpSDJHSXl5Q0YzRnpiYzVkX1BfRjdHRWVOdDR0RW1teDBKZkVvWVd3cDJzYklLN3hIbTJiZEFNU2VOVVNGY1g2VG0",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "POWERHUB SOLUTIONS LTD",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GRHItV3R6R2NVOHRTd0dpSDJHSXl5Q0YzRnpiYzVkX1BfRjdHRWVOdDR0RW1teDBKZkVvWVd3cDJzYklLN3hIbTJiZEFNU2VOVVNGY1g2VG0?oc=5",
+  "date": "2026-12-01",
+  "summary": "POWERHUB SOLUTIONS LTD ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE9VQzF0a2ZSN1RIRFZ2Nm8tZVNfWWVLU3R3X1dhTFBwN3hSWk1ESXkwUXItY3hMXy1WVmJ3UnRsMmptVlhTazYxWm9jZ21qeW0tTlFnNDRnRVg",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "PRIORITY PIXELS (HOLDINGS) LIMITED",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VQzF0a2ZSN1RIRFZ2Nm8tZVNfWWVLU3R3X1dhTFBwN3hSWk1ESXkwUXItY3hMXy1WVmJ3UnRsMmptVlhTazYxWm9jZ21qeW0tTlFnNDRnRVg?oc=5",
+  "date": "2026-11-30",
+  "summary": "PRIORITY PIXELS (HOLDINGS) LIMITED ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE5LSzBHV2dPLWtmbEtJLUhjcG1LYVdFSzlQZWRGZHdDNEd4M05iX2ptcmxvYldJUXVZYjNPSDRGQjJUWFlxRkowTW5fY29xU2dDV1RSWUllSk0",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Madd Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5LSzBHV2dPLWtmbEtJLUhjcG1LYVdFSzlQZWRGZHdDNEd4M05iX2ptcmxvYldJUXVZYjNPSDRGQjJUWFlxRkowTW5fY29xU2dDV1RSWUllSk0?oc=5",
+  "date": "2026-11-30",
+  "summary": "Madd Limited ICO"
+ },
+ {
+  "uid": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+  "source": "UK NCSC",
+  "category": "UK cybersecurity",
+  "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+  "link": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+  "date": "2026-12-02",
+  "summary": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition."
+ },
+ {
+  "uid": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+  "source": "UK NCSC",
+  "category": "UK cybersecurity",
+  "title": "Outsourced IT? Make Cyber Essentials easier",
+  "link": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
+  "date": "2026-12-02",
+  "summary": "A new NCSC assurance scheme helps organisations find managed IT services assessed for compatibility with Cyber Essentials."
+ },
+ {
+  "uid": "CBMitAFBVV95cUxNM3FHdTFMYWJFMW5YR0JlM0RPMzByMjlpMU5ROVc1aUpDR1YzdmtmV0FRdGsycy1HOTZoOWFmcDlPa29peUxVLW1DRVNnSlc3VkFRRnZpcUk3dXFnOUVjSS1rSXlUOUVxbjhZYmRTRzhMYnhUeXZhS2pUSEFjcndZSFBYamExelluWVBsbzgwUDN4OHhNZ083NnpxUXVTRm9INGt1TkVENkNYa3dXTjBCQUJ0a3M",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities",
+  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM3FHdTFMYWJFMW5YR0JlM0RPMzByMjlpMU5ROVc1aUpDR1YzdmtmV0FRdGsycy1HOTZoOWFmcDlPa29peUxVLW1DRVNnSlc3VkFRRnZpcUk3dXFnOUVjSS1rSXlUOUVxbjhZYmRTRzhMYnhUeXZhS2pUSEFjcndZSFBYamExelluWVBsbzgwUDN4OHhNZ083NnpxUXVTRm9INGt1TkVENkNYa3dXTjBCQUJ0a3M?oc=5",
+  "date": "2026-12-02",
+  "summary": "Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities CISA (.gov)"
+ },
+ {
+  "uid": "CBMiZEFVX3lxTE1ObGg1WkhJbTdZVl80YjBOWnQyZXpfa042UW5NREppWFRqbTkwcFlmd1lfbG1qNWpFSGY0d2ZNMFlzSEV3aFVTZTE4SFlMRXY1X21NRXpBWVEwd19jN2gxSmJVaF8",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Christina Duvall",
+  "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ObGg1WkhJbTdZVl80YjBOWnQyZXpfa042UW5NREppWFRqbTkwcFlmd1lfbG1qNWpFSGY0d2ZNMFlzSEV3aFVTZTE4SFlMRXY1X21NRXpBWVEwd19jN2gxSmJVaF8?oc=5",
+  "date": "2026-12-01",
+  "summary": "Christina Duvall CISA (.gov)"
+ },
+ {
+  "uid": "CBMiqwFBVV95cUxNUVR5anB0T2VDOVBzMHo2RGl6N1V5U2VrQVdfZmNnQ0k0eUE2VlU0d2oxNXhSVWNULTA1cUJfNWsybXVlQ3JZMWFTWlhUbTQ3QmZSUW9mYjAyeXJNUjBXcXVSRUpHcUxvQU53bmM1QWZIZ2ZxSEJSYlBPenRyRktoOGN6ZTZqT2JFZ2ZRY2M1cnFuZ3FsYldSdTFpSXFxNm9pRVM5cW5zTGoxVzg",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Defense Critical Infrastructure Community Coordination Guide",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUVR5anB0T2VDOVBzMHo2RGl6N1V5U2VrQVdfZmNnQ0k0eUE2VlU0d2oxNXhSVWNULTA1cUJfNWsybXVlQ3JZMWFTWlhUbTQ3QmZSUW9mYjAyeXJNUjBXcXVSRUpHcUxvQU53bmM1QWZIZ2ZxSEJSYlBPenRyRktoOGN6ZTZqT2JFZ2ZRY2M1cnFuZ3FsYldSdTFpSXFxNm9pRVM5cW5zTGoxVzg?oc=5",
+  "date": "2026-12-02",
+  "summary": "Defense Critical Infrastructure Community Coordination Guide CISA (.gov)"
+ }
+]
