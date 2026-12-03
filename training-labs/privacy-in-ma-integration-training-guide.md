@@ -2,46 +2,46 @@
 
 `Training guide · M&A integration · GDPR and UK GDPR · Transfers · Joint controllership · Day One arrangements · Author-supplied · Training material, not legal advice`
 
-Dated 3 Dec 2026. Author: Felipe Villasuso Lago. This page reproduces the author's 18-page guide, condensed into the hub's format. It treats a sanitised fact pattern as a hypothesis to test against real contracts and facts; no names, entities or deal terms from any real matter appear. The guide's own verification notes are kept in sections 5, 13, 17 and 18: several items there were **not** verified against primary text, and they stay flagged. I have not independently checked the legal citations, figures or dates in this page. Related hub pages: [GDPR Article 3(2) for UAE organisations](../analyses/gdpr-article-3-2-uae-organisations-gowling-wlg-2026.md), [CJEU C-414/24 on parallel remedies](../analyses/cjeu-c-414-24-parallel-gdpr-remedies-2026.md) and the [breach liability regimes comparison](../resources/frameworks/breach-liability-regimes-uae-difc-adgm-india.md).
+Dated 3 Dec 2026. Author: Felipe Villasuso Lago. This page condenses the author's 18-page guide into the hub's format. It works through a generic, illustrative scenario and is anonymised: it names no companies, deals, vendors or real matters, and the scenario is a composite, not a description of any real transaction. Treat every conclusion as a hypothesis to test against actual contracts and facts. The guide's own verification notes are kept in sections 5, 13, 17 and 18: several items there were **not** verified against primary text, and they stay flagged. I have not independently checked the legal citations, figures or dates in this page. Related hub pages: [GDPR Article 3(2) for UAE organisations](../analyses/gdpr-article-3-2-uae-organisations-gowling-wlg-2026.md), [CJEU C-414/24 on parallel remedies](../analyses/cjeu-c-414-24-parallel-gdpr-remedies-2026.md) and the [breach liability regimes comparison](../resources/frameworks/breach-liability-regimes-uae-difc-adgm-india.md).
 
-## 1. The fact pattern and the issue map
+## 1. An illustrative scenario and the issue map
 
-A group is bringing a newly joined business (the "legacy entities") onto shared systems under a temporary Day One data arrangement. It spans roughly ten jurisdictions and twelve data laws, including Canada and China, and one entity is subject to the GDPR.
+A multinational group is bringing a newly acquired business (the "legacy entities") onto shared systems under a temporary Day One data arrangement. The group operates in many jurisdictions with different data laws, and at least one entity is subject to the GDPR.
 
-Working assumptions: the deal has signed or is about to, and some Day One arrangements exist while others do not; "IGSA" means the intragroup transfer agreement; a seller-side DPA exists and is being reused; every conclusion is a hypothesis.
+Working assumptions: the deal has signed or is about to, and some Day One arrangements exist while others do not; "IGSA" means an intragroup data transfer agreement; a seller-side DPA exists and is being reused; every conclusion is a hypothesis.
 
-| Point in the notes | Legal question | Section |
+| Typical point | Legal question | Section |
 |---|---|---|
 | Data exchange between group entities; GDPR applies to one | Which entity is caught, what obligations travel with the data | 2, 5 |
 | Two entities as joint controllers, agreement not in place | Art. 26 arrangement, liability, cost of operating without one | 6 |
 | Temporary controller-to-controller solution of 1 to 2 years | Role design, TSA terms, sunset and exit | 4 |
-| Day One DPA but "no processor"; SharePoint access | Who is controller or processor; does access alone create a processor | 3, 10 |
-| Seller DPA, do not reinvent the wheel | What can be reused and what a seller template does not cover | 4, 12 |
-| Legacy data; check with the legal team for other parties | Diligence, notices, retention, successor exposure | 4 |
-| IGSA out of scope as too complicated | Which transfer mechanism covers the gap, who carries the risk | 5 |
+| Day One DPA but "no processor"; staff given access to a shared document site | Who is controller or processor; does access alone create a processor | 3, 10 |
+| Seller DPA reused rather than reinvented | What can be reused and what a seller template does not cover | 4, 12 |
+| Legacy data and other parties' data | Diligence, notices, retention, successor exposure | 4 |
+| Intragroup transfer agreement left out of Day One scope as too complex | Which transfer mechanism covers the gap, who carries the risk | 5 |
 | Local counsel needed because the solution is temporary | Local-law sign-off for a temporary fix | 14 |
-| HSE and medical data in a separate contract | Art. 9 special category data, occupational health | 7 |
-| Microsoft as sub-processor, DPA incorporated | Art. 28 chains, EDPB Opinion 22/2024, SharePoint and tenant design | 8, 10 |
+| Occupational health and safety and medical data in a separate contract | Art. 9 special category data, occupational health | 7 |
+| Cloud provider as sub-processor, its DPA incorporated by reference | Art. 28 chains, EDPB Opinion 22/2024, tenant design | 8, 10 |
 | Data subject rights management | Who answers requests when roles are split | 9 |
-| Ten jurisdictions, twelve laws incl. China; one SCC arrangement | Whether one SCC-based arrangement can cover all laws | 2, 5, 14 |
+| Many jurisdictions and laws; one SCC-based arrangement | Whether one SCC-based arrangement can cover all laws | 2, 5, 14 |
 | Integration, IT security, temporary access | Art. 32, standards, breach notification, cyber diligence | 10 |
 | IP ownership | Who owns data, content and derived outputs | 11 |
 
 **Five questions to ask first.** Which entity decides purposes and means for each flow? Which law applies to each flow, and where is the data physically and logically accessible from? What transfer tool covers each cross-border path on Day One? Who holds the contract with each sub-processor, including the platform vendor? Who can be sued, fined or ordered to delete if the temporary arrangement runs past its end date?
 
-## 2. Reach of the GDPR and UK GDPR; the ten-jurisdictions problem
+## 2. Reach of the GDPR and UK GDPR; the many-jurisdictions problem
 
 - **Rule.** Art. 3(1): processing in the context of an EU establishment. Art. 3(2): targeting (offering goods or services to people in the EU, or monitoring behaviour). Art. 3(3): places where Member State law applies by public international law. EDPB Guidelines 3/2018 are the working text; the UK GDPR mirrors the structure.
 - **In a group.** If only one entity is caught, the GDPR attaches to that entity's processing, not the whole group. Every flow from the caught entity to a non-EEA group entity needs a Chapter V analysis. Where the importer's own processing is directly subject to the GDPR under Art. 3, the EU SCCs are the wrong tool (their recital 7); this is the Art. 3 and Chapter V interplay (EDPB Guidelines 05/2021). A non-EU entity that only receives data does not become a controller for everything it does.
-- **Method for twelve laws.** Build a flow map and run four tests per flow: (1) which entity is controller or processor and where is it established; (2) which laws apply by establishment, targeting or residence, noting that some reach foreign entities, such as Saudi Arabia's PDPL (King & Spalding, Nov 2025); (3) is there a localisation, security-assessment or filing rule (China, Saudi Arabia, others); (4) what does the inter-entity contract say on governing law and liability. Then set one group baseline at the strictest workable standard, usually the GDPR, and add local overlays only where a law demands more. One SCC arrangement can carry the baseline but cannot satisfy a Chinese or Saudi filing or assessment rule by itself.
+- **Method for many laws.** Build a flow map and run four tests per flow: (1) which entity is controller or processor and where is it established; (2) which laws apply by establishment, targeting or residence, noting that some reach foreign entities, such as Saudi Arabia's PDPL (King & Spalding, Nov 2025); (3) is there a localisation, security-assessment or filing rule (for example China and Saudi Arabia); (4) what does the inter-entity contract say on governing law and liability. Then set one group baseline at the strictest workable standard, usually the GDPR, and add local overlays only where a law demands more. One SCC arrangement can carry the baseline but cannot satisfy a local filing or assessment rule by itself.
 - **Exam angle.** Explain in two minutes why an EU parent and a non-EU subsidiary can be in different regimes for different flows inside one group. **Check yourself:** a non-EU affiliate receives EU employee data and also collects local customers' data; which GDPR provisions apply to each?
 
 ## 3. Roles: controller, joint controller, processor, "no processor"
 
 - Art. 4(7) controller (purposes and means); Art. 4(8) processor (on the controller's behalf). EDPB Guidelines 07/2020: roles follow facts, not labels. A contract saying "processor" does not make an entity one, and a missing contract does not stop an entity being one.
 - **Joint controllers.** Wirtschaftsakademie (C-210/16): a fan-page operator and Facebook. Jehovan todistajat (C-25/17): a religious community and its members, without access to the data. Fashion ID (C-40/17): a site embedding a plug-in, jointly controlling only collection and transmission. Joint responsibility is not equal responsibility.
-- **"Day One DPA but no processor".** Employees of entity A given SharePoint access to B's data: an employee is part of their own employer (EDPB 05/2021 examples), but if A's staff process B's data on B's instructions, A acts as B's processor whatever the paper says. If both decide why the data is used, they are joint controllers. A hosting vendor is at least a processor or sub-processor.
-- **Practical rule.** One box per entity, one arrow per flow, each labelled with who decides purposes and means and who acts on whose instructions. "Both" or "unclear" signals a joint-controller or mislabelled-processor problem. **Check yourself:** entity A's HR team gets read access to B's SharePoint for a transitional payroll task; on what facts is A a processor, a joint controller or a separate controller?
+- **"Day One DPA but no processor".** Employees of entity A given access to B's data on a shared document site: an employee is part of their own employer (EDPB 05/2021 examples), but if A's staff process B's data on B's instructions, A acts as B's processor whatever the paper says. If both decide why the data is used, they are joint controllers. A hosting vendor is at least a processor or sub-processor.
+- **Practical rule.** One box per entity, one arrow per flow, each labelled with who decides purposes and means and who acts on whose instructions. "Both" or "unclear" signals a joint-controller or mislabelled-processor problem. **Check yourself:** entity A's HR team gets read access to B's document site for a transitional payroll task; on what facts is A a processor, a joint controller or a separate controller?
 
 ## 4. Temporary and Day One arrangements for legacy entities
 
@@ -71,23 +71,23 @@ A TSA or Day One arrangement keeps data flowing, often for one to two years, unt
 - **Why "too complicated, out of scope" is a risk.** Leaving the IGSA out does not remove the transfers; it leaves them without a tool. The exporting entity carries the exposure in law, and the group in fine calculation, since fines use the turnover of the whole undertaking (Deutsche Wohnen, C-807/21).
 - **Other regimes.** UK: IDTA or the UK Addendum, and a "data protection test" asking whether protection is "not materially lower" under the Data (Use and Access) Act. China's PIPL routes exporters to a security assessment, standard contract filing or certification depending on volume and sensitivity. Saudi Arabia's Transfer Regulation (1 Sept 2024) has its own standard clauses and binding common rules (Baker McKenzie; PwC). Treat each as a separate overlay.
 - **EU-US framework.** The General Court upheld the DPF on 3 Sept 2025 (T-553/23). Latombe appealed on 31 Oct 2025 (C-703/25 P, OJ C/2025/6610). **The appeal's outcome was not confirmed; check the Curia register.**
-- **Verification notes.** A secondary source reports EDPB Opinions 14/2026 and 15/2026 approving the Europrivacy certification as an Art. 46(2)(f) tool (InfoLawGroup, June 2026); this was **not verified** on the EDPB site, and the EDPB's SCC page checked listed no "Statement 3/2026". Read primary texts before relying on either. **Check yourself:** draw the transfer map for an EU entity sending HR data to a Canadian entity that passes it to a Chinese shared-service centre; which tool applies to each hop?
+- **Verification notes.** A secondary source reports EDPB Opinions 14/2026 and 15/2026 approving the Europrivacy certification as an Art. 46(2)(f) tool (InfoLawGroup, June 2026); this was **not verified** on the EDPB site, and the EDPB's SCC page checked listed no "Statement 3/2026". Read primary texts before relying on either. **Check yourself:** draw the transfer map for an EU entity sending HR data to a non-EU affiliate that passes it to a shared-service centre in another third country; which tool applies to each hop?
 
 ## 6. Joint controllership when the Art. 26 arrangement is not yet in place
 
 Art. 26 requires a transparent arrangement on who does what, especially on rights and transparency, with its essence available to data subjects, who can act against each controller. Joint controllership can arise with minimal decision-making and without data access, per operation, and with unequal responsibility. Missing paper does not suspend the status. Risks: a standalone Art. 26(1) breach; gaps in transparency and in who answers requests; unclear liability allocation, since data subjects can pursue either entity; weak evidence for accountability (Art. 5(2)). **Interim measures:** sign a short-form arrangement first, naming a contact point, splitting notice and rights-request duties, agreeing a breach-notification chain with timings, and recording each entity's lawful basis. A signed one-page arrangement beats a perfect draft. **Exam angle:** why "no agreement, so not joint controllers" is wrong, and why "same group, so joint controllers" is also wrong. **Check yourself:** two entities use the same HR platform, each setting its own retention but both deciding the shared analytics purposes; for which operations are they joint controllers?
 
-## 7. Special category data: HSE and occupational medical records
+## 7. Special category data: occupational health and safety and medical records
 
-Art. 9(1) prohibits processing health data unless an Art. 9(2) condition applies in addition to an Art. 6 basis; the CJEU confirmed the two-step test in Krankenversicherung Nordrhein (C-667/21, 21 Dec 2023). Art. 9(2)(h) covers occupational medicine and working capacity assessment, but only by or under a professional bound by secrecy (Art. 9(3)). In C-667/21 the Court held a medical service could rely on 9(2)(h) even for its own employee's data and that Art. 9(3) does not itself require blocking colleagues' access, though general security duties apply (Hunton; Heuking). Art. 9(2)(b) (employment and social-security law) is the other common route. A separate contract allows stricter access, narrower purpose, shorter retention and a dedicated security schedule; pair it with a DPIA. Medical files are the data most likely to leak through a broad SharePoint migration: segment them on Day One, restrict to named clinical or HSE roles, log access, and do not move them to shared services until the separate contract and Art. 9 basis are confirmed. **Exam angle:** name the two steps for processing a fitness-for-work report and the case confirming them. **Check yourself:** a buyer's HR team asks for sickness-absence reasons during integration; which Art. 9 route, if any, supports it?
+Art. 9(1) prohibits processing health data unless an Art. 9(2) condition applies in addition to an Art. 6 basis; the CJEU confirmed the two-step test in Krankenversicherung Nordrhein (C-667/21, 21 Dec 2023). Art. 9(2)(h) covers occupational medicine and working capacity assessment, but only by or under a professional bound by secrecy (Art. 9(3)). In C-667/21 the Court held a medical service could rely on 9(2)(h) even for its own employee's data and that Art. 9(3) does not itself require blocking colleagues' access, though general security duties apply (Hunton; Heuking). Art. 9(2)(b) (employment and social-security law) is the other common route. A separate contract allows stricter access, narrower purpose, shorter retention and a dedicated security schedule; pair it with a DPIA. Medical files are the data most likely to leak through a broad migration to shared platforms: segment them on Day One, restrict to named clinical or occupational-health roles, log access, and do not move them to shared services until the separate contract and Art. 9 basis are confirmed. **Exam angle:** name the two steps for processing a fitness-for-work report and the case confirming them. **Check yourself:** a buyer's HR team asks for sickness-absence reasons during integration; which Art. 9 route, if any, supports it?
 
-## 8. Microsoft, sub-processors and incorporated DPAs
+## 8. Cloud providers, sub-processors and incorporated DPAs
 
 - **Art. 28 chain.** A sub-processor needs the controller's authorisation and the same obligations flowed down; the processor remains liable. EDPB Opinion 22/2024: the controller should be able to obtain the identity and role of every processor and sub-processor in the chain.
-- **Microsoft's paper.** The Products and Services Data Protection Addendum is incorporated into volume-licensing terms, and Microsoft states its GDPR terms mirror Art. 28 commitments (Microsoft Learn). The lawyer's job is to confirm whose contract it is: if the legacy entity's tenant sits under the seller's licence, the buyer has no direct Microsoft DPA until tenants merge or licences transfer.
-- **Data location.** Microsoft completed its EU Data Boundary in Feb 2025 for core services, but its documentation still describes flows outside it (operational needs, remote access, customer-initiated flows). Remote access from outside is treated as a transfer, so a Chapter V tool is still needed.
-- **Scrutiny.** The EDPS examined EU institutions' use of Microsoft 365 and required changes; the guide did not fetch the decision, so treat it as a pointer.
-- **SharePoint access.** The tenant, not the contract, decides who can read what; cross-tenant access and guest accounts can create unpapered processor and transfer relationships. **Check yourself:** entity A gives B's staff guest access to a SharePoint site in A's EU tenant; list every controller, processor and sub-processor now involved, and the transfer.
+- **The provider's paper.** Large cloud and collaboration providers usually incorporate a standard data protection addendum into their licensing terms and state that its terms mirror Art. 28 commitments. Incorporation by reference is normal. The lawyer's job is to confirm whose contract it is: if the legacy entity's tenant sits under the seller's licence, the buyer has no direct addendum with the provider until tenants merge or licences transfer.
+- **Data location.** Regional data-location commitments rarely cover everything. Provider documentation typically still describes flows outside the region (operational needs, remote access, customer-initiated flows). Remote access from outside the region can be a transfer, so a Chapter V tool may still be needed; read the provider's own documentation, not marketing claims.
+- **Regulatory scrutiny.** Supervisors have examined public bodies' use of cloud productivity suites and required changes. The guide did not fetch any such decision, so treat this as a pointer, not a finding.
+- **Access design.** The tenant configuration, not the contract, decides who can read what; cross-tenant access and guest accounts can create unpapered processor and transfer relationships. **Check yourself:** entity A gives B's staff guest access to a document site in A's EU-hosted cloud tenant; list every controller, processor and sub-processor now involved, and the transfer, if any.
 
 ## 9. Data subject rights across entities and jurisdictions
 
@@ -97,7 +97,7 @@ Arts. 12 to 22 give access, rectification, erasure, restriction, portability and
 
 Art. 32 requires measures appropriate to the risk; Art. 33 notice to the authority within 72 hours where feasible; Art. 34 notice to individuals. Frameworks to know: ISO/IEC 27001 and 27701 (a 2025 revision exists, to be confirmed); NIST CSF 2.0 (understand current-state identity controls before combining environments); NIST SP 800-207 and practice guide SP 1800-35 (June 2025) on zero trust; NIS2 for essential and important entities. Combining identity stores creates temporary exceptions, overlapping permissions and incomplete segmentation, so treat integration as a control-risk period: separate inherited tenants, limit cross-tenant trust, require approval for each temporary exception, keep logs.
 
-**Lawyer's checklist:** (1) cyber diligence before signing: incident history, pen-test results, vendor list; (2) a Day One access matrix by role with justification; (3) segment special category data; (4) a joint breach playbook: who detects, decides, notifies, with times; (5) an evidence trail for Arts. 5(2) and 32; (6) revoke temporary access on the sunset date and prove it. **Exam angle:** why a legacy-entity breach found after closing can hit the buyer, and when the 72-hour clock starts. **Check yourself:** inherited permissions give 400 buyer-side staff access to payroll files; is that a breach, a risk or both, and who must act?
+**Lawyer's checklist:** (1) cyber diligence before signing: incident history, pen-test results, vendor list; (2) a Day One access matrix by role with justification; (3) segment special category data; (4) a joint breach playbook: who detects, decides, notifies, with times; (5) an evidence trail for Arts. 5(2) and 32; (6) revoke temporary access on the sunset date and prove it. **Exam angle:** why a legacy-entity breach found after closing can hit the buyer, and when the 72-hour clock starts. **Check yourself:** inherited permissions give several hundred buyer-side staff access to payroll files; is that a breach, a risk or both, and who must act?
 
 ## 11. IP ownership and data rights
 
@@ -116,7 +116,7 @@ A checklist, not clause text: parties and roles per flow; scope and purposes wit
 | Deutsche Wohnen (C-807/21) and Nacionalinis (C-683/21) | Fines need fault; calculated on group undertaking turnover |
 | Schrems II (C-311/18) and Latombe (T-553/23; appeal C-703/25 P) | Transfers need real protection; DPF survived first challenge, appeal pending as far as confirmed |
 | Marriott/Starwood, ICO, GBP 18.4m (2020) | Inherited breach liability; diligence failures |
-| TikTok, EUR 530m (2025) | Transfers to China and the adequacy of safeguards in practice |
+| TikTok, EUR 530m (2025) | Transfers to a third country and the adequacy of safeguards in practice |
 
 The guide's later verification update confirms: TikTok (Irish DPC, 2 May 2025, EUR 530m: EUR 45m Art. 13(1)(f), EUR 485m Art. 46(1)); Marriott reduced from GBP 99.2m with no finding on the pre-GDPR diligence period; Deutsche Wohnen and Nacionalinis (5 Dec 2023) on intent or negligence and group turnover; EDPB Opinion 22/2024 (7 Oct 2024). **Still unverified:** Latombe appeal outcome; Meta (EUR 1.2bn, 2023) and Uber (EUR 290m, 2024) figures. **Pattern:** regulators repeatedly punish missing transfer tools, weak security after a change of ownership, and unclear roles that leave data subjects without an answer.
 
@@ -124,11 +124,12 @@ The guide's later verification update confirms: TikTok (Irish DPC, 2 May 2025, E
 
 Local law applies on Day One whatever the arrangement's length. Local counsel confirms that the law applies to the flow, that the group template meets local formalities, and whether a filing, approval or localisation rule bites; "temporary" can lower the cost of compliance but not remove it. Instruct before Day One where the entity has employees or customers, health or special category data moves, data leaves the country, or a regulator filing or consent is possible. Leads to verify, not conclusions:
 
+*Illustrative jurisdictions and leads to verify, not conclusions; an example set, not the jurisdictions of any real deal.*
+
 | Jurisdiction | Question for local counsel | Lead from the author's research |
 |---|---|---|
 | Saudi Arabia | Does the PDPL reach the flow; which transfer route | PDPL fully enforceable from 14 Sept 2024; Transfer Regulation of 1 Sept 2024 with standard clauses; draft amendments published Oct 2026 |
 | China | Which PIPL export route; localisation | Security assessment, standard contract or certification by volume and sensitivity |
-| Canada | Federal and provincial regimes; transfer and breach duties | Provincial laws differ; confirm Quebec's assessment duty |
 | UAE | Mainland PDPL versus ADGM and DIFC; transfer route | Executive regulations status to confirm |
 | UK | UK GDPR and the 2025 Act changes | Intragroup transmission and the "not materially lower" test |
 
@@ -137,7 +138,7 @@ Give local counsel the flow map and closed questions: does this law apply, what 
 ## 15. Study plan
 
 - **Week 1, scope and roles:** GDPR Arts. 3, 4, 26, 28; EDPB 3/2018, 05/2021, 07/2020; the three joint-controller cases.
-- **Week 2, transfers:** Chapter V, Decision 2021/914, Schrems II, the DPF challenge; then UK, China and Saudi overlays.
+- **Week 2, transfers:** Chapter V, Decision 2021/914, Schrems II, the DPF challenge; then the UK and other local overlays.
 - **Week 3, M&A and security:** diligence, TSAs, gun-jumping, Marriott; Art. 32, ISO 27001 and 27701, NIST CSF 2.0, SP 800-207, NIS2.
 - **Week 4, IP, drafting, drills:** Data Act, database and trade-secret rights; redraft a Day One DPA and an Art. 26 arrangement.
 - **Certifications:** IAPP CIPP/E (law) first, then CIPM and CIPT; check the current syllabus on the IAPP site.
@@ -155,7 +156,7 @@ Give local counsel the flow map and closed questions: does this law apply, what 
 | Does it act only on another entity's documented instructions? | Processor; Art. 28 contract needed | Not a processor |
 | Do two entities jointly determine purposes and means, even by converging decisions? | Joint controllers; Art. 26 arrangement needed | Separate controllers; data-sharing terms needed |
 
-**Schematics to redraw from memory:** (1) GDPR baseline everywhere with local overlays (UK, PIPL, Saudi PDPL, UAE); (2) no processor and remote access: an employee of the same entity accessing from abroad is not a transfer, a separate entity usually is; (3) transfer or not: exporter subject to the GDPR, importer a separate controller or processor, data made available, all three met; (4) Day One master schematic: legacy systems stay with the seller, the TSA makes the seller a processor for the buyer, the IGSA covers intragroup flows, each leg with its own role and tool; (5) DSAR routing: one intake point, a map of the controller for each system, one-month clock from receipt; (6) 72-hour breach timeline: awareness, processor notice to controller without undue delay, authority notice within 72 hours, individual notice if high risk; (7) enforcement heatmap (section 13). The playbook slide titled "Art. 3 Interplay" actually shows the processor and remote-access point, so treat it as schematic 2.
+**Schematics to redraw from memory:** (1) GDPR baseline everywhere with local overlays (for example UK, PIPL, Saudi PDPL, UAE); (2) no processor and remote access: an employee of the same entity accessing from abroad is not a transfer, a separate entity usually is; (3) transfer or not: exporter subject to the GDPR, importer a separate controller or processor, data made available, all three met; (4) Day One master schematic: legacy systems stay with the seller, the TSA makes the seller a processor for the buyer, the IGSA covers intragroup flows, each leg with its own role and tool; (5) DSAR routing: one intake point, a map of the controller for each system, one-month clock from receipt; (6) 72-hour breach timeline: awareness, processor notice to controller without undue delay, authority notice within 72 hours, individual notice if high risk; (7) enforcement heatmap (section 13).
 
 ## 17. Further reading
 
@@ -163,8 +164,8 @@ IAPP: data privacy and security issues in M&A (Parts one and two); the privacy i
 
 ## 18. Sources and verification notes
 
-**Primary and near-primary:** EDPB Guidelines 05/2021; Latombe appeal C-703/25 P (OJ C/2025/6610); the EDPB guidelines list incl. Guidelines 01/2025; CURIA press release on Fashion ID; Bundesarbeitsgericht, 20 June 2024, following C-667/21; Microsoft EU Data Boundary completion (Feb 2025), EU Data Boundary transfers and GDPR commitments pages; NIST SP 1800-35. **Secondary:** Osborne Clarke (Data (Use and Access) Act); InfoLawGroup (Europrivacy); Hunton (C-667/21); Arthur Cox (joint controllers); Baker McKenzie and King & Spalding (Saudi transfers); Clyde & Co (Saudi draft amendments, Oct 2026); Cambridge Core chapter on data ownership; BEUC study on data access and control.
+**Primary and near-primary:** EDPB Guidelines 05/2021; Latombe appeal C-703/25 P (OJ C/2025/6610); the EDPB guidelines list incl. Guidelines 01/2025; CURIA press release on Fashion ID; Bundesarbeitsgericht, 20 June 2024, following C-667/21; provider documentation on data-location and GDPR commitments (to be read for the specific provider); NIST SP 1800-35. **Secondary:** Osborne Clarke (Data (Use and Access) Act); InfoLawGroup (Europrivacy); Hunton (C-667/21); Arthur Cox (joint controllers); Baker McKenzie and King & Spalding (Saudi transfers); Clyde & Co (Saudi draft amendments, Oct 2026); Cambridge Core chapter on data ownership; BEUC study on data access and control.
 
-**Not yet verified against primary text (the author's list):** the Europrivacy opinions (14/2026, 15/2026); the outcome of C-703/25 P; the EDPS Microsoft 365 decisions; ISO/IEC 27701:2025 details; Canada, China, UAE and Quebec specifics; TikTok, Meta and Uber fine details; Deutsche Wohnen and Nacionalinis wording; the Marriott figure. Verify each before it goes into advice or an exam answer.
+**Not yet verified against primary text (the author's list):** the Europrivacy opinions (14/2026, 15/2026); the outcome of C-703/25 P; any supervisory decisions on cloud productivity suites; ISO/IEC 27701:2025 details; local-law specifics for each overlay jurisdiction; TikTok, Meta and Uber fine details; Deutsche Wohnen and Nacionalinis wording; the Marriott figure. Verify each before it goes into advice or an exam answer.
 
 Training material, not legal advice on any matter.
