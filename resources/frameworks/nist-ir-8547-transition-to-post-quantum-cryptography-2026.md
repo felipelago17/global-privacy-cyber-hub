@@ -2,7 +2,7 @@
 
 `US · NIST · Post-quantum cryptography · Cryptographic migration · Harvest now, decrypt later · Source: NIST Internal Report, full text read`
 
-Status as of 3 Dec 2026. I read the full 34-page report supplied by the user (NIST IR 8547, approved by the NIST Editorial Review Board on 2026-10-21, DOI 10.6028/NIST.IR.8547). I did not open the executive order or the OMB memorandum it relies on, so the federal deadlines below are NIST's description of them. A LinkedIn post that prompted this page says several large technology companies signed a two-sentence statement on migrating to post-quantum standards "last night". I could not find that statement in a search (results showed earlier company announcements and an August 2026 cyber-defence letter, not this), so treat it as **unverified**. The report is a technical planning document for federal agencies and vendors; it is not a legal obligation for private organisations.
+Status as of 3 Dec 2026. I read the full 34-page report supplied by the user (NIST IR 8547, approved by the NIST Editorial Review Board on 2026-10-21, DOI 10.6028/NIST.IR.8547). I did not open the executive order or the OMB memorandum it relies on, so the federal deadlines below are NIST's description of them. A LinkedIn post that prompted this page says several large technology companies signed a short statement on migrating to post-quantum standards. My first search did not find it, but a later [CFR commentary](../../analyses/cfr-nsa-post-quantum-warning-segal-2026.md) reports a joint statement by Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle backing a new NSA warning (early Dec 2026). I have not read the statement itself, so its wording is **unverified**. The report is a technical planning document for federal agencies and vendors; it is not a legal obligation for private organisations.
 
 ## What the report does
 
@@ -48,6 +48,6 @@ The 2030 to 2035 window is for lower-risk and legacy systems. The report states 
 ## Gaps and cautions
 
 - **Federal scope.** The deadlines bind federal agencies. For everyone else the report is a benchmark, and any contractual or regulatory duty has to come from elsewhere.
-- **Not checked:** the text of EO 14412 and OMB M-26-15; the CMVP revisions mentioned; the "last night" industry statement.
+- **Not checked:** the text of EO 14412 and OMB M-26-15; the CMVP revisions mentioned; the industry statement (reported by CFR, not read).
 - **Table layout.** The PDF text of the key-establishment table was jumbled around the RSA row; I relied on the surrounding text, which says all quantum-vulnerable key-establishment schemes follow the same 2030 and 2035 dates.
 - **Original source:** <https://doi.org/10.6028/NIST.IR.8547>; further details at <https://csrc.nist.gov/pubs/ir/8547/final>.
