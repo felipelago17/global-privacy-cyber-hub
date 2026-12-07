@@ -1,0 +1,245 @@
+[
+ {
+  "uid": "https://iapp.org/news/a/thought-for-the-week-thinking-outside-the-box-on-public-policy-to-address-ai-fueled-cyberattacks",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "Thought for the week: Thinking 'outside the box' on public policy to address AI-fueled cyberattacks",
+  "link": "https://iapp.org/news/a/thought-for-the-week-thinking-outside-the-box-on-public-policy-to-address-ai-fueled-cyberattacks",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://iapp.org/news/a/what-to-expect-when-youre-expecting-the-global-privacy-control",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "What to expect when you’re expecting the Global Privacy Control",
+  "link": "https://iapp.org/news/a/what-to-expect-when-youre-expecting-the-global-privacy-control",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://cybersecuritynews.com/?p=179925",
+  "source": "Cyber Security News",
+  "category": "Cyber incidents & threat intel",
+  "title": "Panorays Research: 94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure",
+  "link": "https://cybersecuritynews.com/panorays-research-94-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure/",
+  "date": "2026-12-07",
+  "summary": "NEW YORK, USA, December 7th, 2026, CyberNewswire Panorays, a global provider of third-party security risk management software, has released new research examining the extent of enterprise supply chain exposure to PHP2Shell, one month after the disclosure of two critical remote c…"
+ },
+ {
+  "uid": "https://cybersecuritynews.com/?p=179788",
+  "source": "Cyber Security News",
+  "category": "Cyber incidents & threat intel",
+  "title": "Hackers Use AI to Breach Interac and Access Customer Data and Payment Card Numbers",
+  "link": "https://cybersecuritynews.com/interac-data-breach/",
+  "date": "2026-12-07",
+  "summary": "Interac detected an AI-assisted breach of its back-office reporting tools on November 23, exposing customer contact details and partial card numbers, and contained it within 24 hours. Interac Debit, Interac e-Transfer and Interac Verified were not affected. In its December 5 dis…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=213333",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Panorays Research: 94% of Enterprises Still Have Vendors Exposed to PHP2Shell One Month After Disclosure",
+  "link": "https://gbhackers.com/panorays-research-94-of-enterprises-still-have-vendors-exposed-to-php2shell-one-month-after-disclosure/",
+  "date": "2026-12-07",
+  "summary": "NEW YORK, USA, December 7th, 2026, CyberNewswire Panorays, a global provider of third-party security risk management software, has released new research examining the extent of enterprise supply chain exposure to PHP2Shell, one month after the disclosure of two critical remote c…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=213275",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Hackers Exploit NVIDIA GPU Driver Vulnerability to Breach NHN Cloud Data Center",
+  "link": "https://gbhackers.com/hackers-exploit-nvidia-gpu-driver-vulnerability/",
+  "date": "2026-12-07",
+  "summary": "NHN Cloud confirmed that an attacker exploited a vulnerability in an NVIDIA graphics processing unit driver to breach its Gwangju, South Korea, data center. The attacker gained unauthorized access to a container, and investigators later found malware on some hypervisors and evid…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=213254",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Cyberattack Forces LG Energy Solution to Shut Down All Global Production Facilities",
+  "link": "https://gbhackers.com/cyberattack-forces-lg-energy-solution-to-shut-down/",
+  "date": "2026-12-07",
+  "summary": "LG Energy Solution temporarily halted production at all its manufacturing facilities worldwide after confirming an external cyberattack in the early hours of December 6, 2026. The South Korean battery maker announced the suspension on December 7, saying it had blocked network sy…"
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51258",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+  "link": "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/",
+  "date": "2026-12-07",
+  "summary": "Prosecutors will weigh AI access controls, third-party risk, record retention and security testing when judging compliance programs. The post DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51255",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "US Power Giant NRG Reveals Customer Data Theft",
+  "link": "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
+  "date": "2026-12-07",
+  "summary": "The LockBit ransomware group claimed it hacked the systems of NRG subsidiary Direct Energy just days earlier. The post US Power Giant NRG Reveals Customer Data Theft appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51253",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Mixpanel Resets Credentials in Response to Cyberattack",
+  "link": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
+  "date": "2026-12-07",
+  "summary": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51251",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+  "link": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+  "date": "2026-12-07",
+  "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/",
+  "source": "Infosecurity Magazine",
+  "category": "Cyber incidents & threat intel",
+  "title": "HashiCorp CI Breach Exposes Signing Keys for Terraform and Vault",
+  "link": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/",
+  "date": "2026-12-07",
+  "summary": "HashiCorp bot accounts were abused to pull release signing keys out of its build pipelines"
+ },
+ {
+  "uid": "https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/",
+  "source": "Infosecurity Magazine",
+  "category": "Cyber incidents & threat intel",
+  "title": "Reddit Withdraws Appeal Over £14.5m Data Privacy Fine",
+  "link": "https://www.infosecurity-magazine.com/news/reddit-withdraws-appeal-145m-data/",
+  "date": "2026-12-07",
+  "summary": "Reddit has withdrawn its appeal against a £14.5m ICO fine after regulators found the platform failed to lawfully process children’s personal data and verify users' age"
+ },
+ {
+  "uid": "CBMif0FVX3lxTFB2ZzAwNUFQS3BiV1ZqenVFWXk0NEJGdEdDaFhpYUlDdV93YmRhM29PV0xYNnZVTEVma2l5d1pjU0VGbEdHc0dScExVRDlSVXVTY05ZdTJ1TGJySC02SXBySTluY3huUmZmMEo5VW1BWHVQV2tuRWdFX2RCRk1idzg",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "Impact of AI on Post Quantum Cryptography",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB2ZzAwNUFQS3BiV1ZqenVFWXk0NEJGdEdDaFhpYUlDdV93YmRhM29PV0xYNnZVTEVma2l5d1pjU0VGbEdHc0dScExVRDlSVXVTY05ZdTJ1TGJySC02SXBySTluY3huUmZmMEo5VW1BWHVQV2tuRWdFX2RCRk1idzg?oc=5",
+  "date": "2026-12-07",
+  "summary": "Impact of AI on Post Quantum Cryptography ENISA"
+ },
+ {
+  "uid": "CBMieEFVX3lxTE8yU1R0bDc4LWFtbW9JdXJ1NW53WElrYjA2dEdSQ09wM3N0NzhTcHJpbE1pVjhOcjQ3Y1A2Q2ZINkdIeWp5XzFNX3hKUGxUZDYyNm9oc2FSM3FNWEdBN2JYQWZPTGRvNHhMV3ozVVhMWW9JaDZDNHFlaw",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "- ENISA",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8yU1R0bDc4LWFtbW9JdXJ1NW53WElrYjA2dEdSQ09wM3N0NzhTcHJpbE1pVjhOcjQ3Y1A2Q2ZINkdIeWp5XzFNX3hKUGxUZDYyNm9oc2FSM3FNWEdBN2JYQWZPTGRvNHhMV3ozVVhMWW9JaDZDNHFlaw?oc=5",
+  "date": "2026-12-07",
+  "summary": "ENISA"
+ },
+ {
+  "uid": "CBMiZkFVX3lxTE5TejZ4bDA5eFYtazc4OUNvbWVIdjNhME5mTDdtZU5YOE5FOFZqZE5jVTNDTGF1ZzBzWXJieDg3WkN1YTlVZlNUbnhvMGpaYVlwT2N3WUVNUWhJNHp2TmtJSHpOekZyQQ",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "Search",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TejZ4bDA5eFYtazc4OUNvbWVIdjNhME5mTDdtZU5YOE5FOFZqZE5jVTNDTGF1ZzBzWXJieDg3WkN1YTlVZlNUbnhvMGpaYVlwT2N3WUVNUWhJNHp2TmtJSHpOekZyQQ?oc=5",
+  "date": "2026-12-06",
+  "summary": "Search EUVD"
+ },
+ {
+  "uid": "CBMiZkFVX3lxTE5OT2FNTTR5aTBIWXBpMEtSR2ItQ3dRUkZGdWw3RU9TZGVkbE93RXFQdE9qbTdNdkQzbExqaWZVR3RGZ3pBdl8tNU92UlNSU2prZ0l1N1BvbVQ3Mjl3VnhnNjlOR1ZGQQ",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "Search",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OT2FNTTR5aTBIWXBpMEtSR2ItQ3dRUkZGdWw3RU9TZGVkbE93RXFQdE9qbTdNdkQzbExqaWZVR3RGZ3pBdl8tNU92UlNSU2prZ0l1N1BvbVQ3Mjl3VnhnNjlOR1ZGQQ?oc=5",
+  "date": "2026-12-07",
+  "summary": "Search EUVD"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE5TUDFNX1JNS25UMDFKZ1liemFSXzRRMXkwVDNCOVRsdDA0bHk3NW1xVG9abjZRdW9XSmgwSG84Q2pRRjFGb2FfdGVOdS1vdEluTUhBY1Z6SV8",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Redhill Farm (Free Range Pork) Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TUDFNX1JNS25UMDFKZ1liemFSXzRRMXkwVDNCOVRsdDA0bHk3NW1xVG9abjZRdW9XSmgwSG84Q2pRRjFGb2FfdGVOdS1vdEluTUhBY1Z6SV8?oc=5",
+  "date": "2026-12-07",
+  "summary": "Redhill Farm (Free Range Pork) Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE9VSmNhRFEwRlZ1RmdxTHc0M01XeVJJTHBQRFA5ZW8xUXBfR2hkdlJvRmlWaFJmX1RENTNsMHlLN0N4Wl9SZ2E1a3NIQUJ1Z2lPUlh2QmNoMTM",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Grey Matters Ai Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VSmNhRFEwRlZ1RmdxTHc0M01XeVJJTHBQRFA5ZW8xUXBfR2hkdlJvRmlWaFJmX1RENTNsMHlLN0N4Wl9SZ2E1a3NIQUJ1Z2lPUlh2QmNoMTM?oc=5",
+  "date": "2026-12-06",
+  "summary": "Grey Matters Ai Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE80T1IycWRUbUFuQi1xQXk5VlJ6UVhvcFhDUXRLZ1NINmM4cXM1Rm4tYXREWXlSQmtXS0docENaQWdHY1I5V04yTEVfM3lrRTlWOUtKajlMTVc",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Bello London consultancy limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80T1IycWRUbUFuQi1xQXk5VlJ6UVhvcFhDUXRLZ1NINmM4cXM1Rm4tYXREWXlSQmtXS0docENaQWdHY1I5V04yTEVfM3lrRTlWOUtKajlMTVc?oc=5",
+  "date": "2026-12-06",
+  "summary": "Bello London consultancy limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE9CWXpOTDlQRFlIdzNJVjNZdlBpWXVpMk9RcDBXVWgtWlNpNnV4R19LRXE0TjhzS1ZPbVM1dU4zQjVyS3ZkdU10NmFNX1UtdTA0SzkxejFUeTc",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "NN ADORNMENTS LTD",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9CWXpOTDlQRFlIdzNJVjNZdlBpWXVpMk9RcDBXVWgtWlNpNnV4R19LRXE0TjhzS1ZPbVM1dU4zQjVyS3ZkdU10NmFNX1UtdTA0SzkxejFUeTc?oc=5",
+  "date": "2026-12-06",
+  "summary": "NN ADORNMENTS LTD ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFBtbkdpVlJWRU80RVdhd0h1QTVsZ1JOdUM3N2hpQ25ZVXhXZU9OWHFLbFFvZ1UxQ0diWGhONENvZEtGdkZ5ZjlGcHVtNXA3ZkxBZXo4NlhMb3o",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Prorite Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtbkdpVlJWRU80RVdhd0h1QTVsZ1JOdUM3N2hpQ25ZVXhXZU9OWHFLbFFvZ1UxQ0diWGhONENvZEtGdkZ5ZjlGcHVtNXA3ZkxBZXo4NlhMb3o?oc=5",
+  "date": "2026-12-05",
+  "summary": "Prorite Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE9LZnM0bUR5YTlPZ3VmbE1nUEVVbzNhVm85MUs1S1Z2Z2s5S2JEVURCWENCQ0RZN0FGdktvaWR2TVhTYVBVRFBfSUVUZE8zRndmU3FRb0phUTk",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Kc Procurement Kars Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LZnM0bUR5YTlPZ3VmbE1nUEVVbzNhVm85MUs1S1Z2Z2s5S2JEVURCWENCQ0RZN0FGdktvaWR2TVhTYVBVRFBfSUVUZE8zRndmU3FRb0phUTk?oc=5",
+  "date": "2026-12-07",
+  "summary": "Kc Procurement Kars Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE5SVWZTOFRnM1V0QlBEUkZEa0JtMUxteFV2cEFwQWdwVUpJLVBzSldnQTlkUk1XamxnUXF5SFQ5QVNJd2JmQUVfcWxNZVJMX1J2WEJzcUpBcnQ",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Jb&Lvk Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SVWZTOFRnM1V0QlBEUkZEa0JtMUxteFV2cEFwQWdwVUpJLVBzSldnQTlkUk1XamxnUXF5SFQ5QVNJd2JmQUVfcWxNZVJMX1J2WEJzcUpBcnQ?oc=5",
+  "date": "2026-12-05",
+  "summary": "Jb&Lvk Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE9ONFdraUVRVk1lYVJLXzhPeFBIX3BBdDRsNWxmS205R1I1VEVNRG05Q0R6MzBSUUZfemFCOXhoeXZ1d0hVd1VZckpYVGticGtBTlltLWozdU0",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Jems Bookkeeping & Accountancy Services Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ONFdraUVRVk1lYVJLXzhPeFBIX3BBdDRsNWxmS205R1I1VEVNRG05Q0R6MzBSUUZfemFCOXhoeXZ1d0hVd1VZckpYVGticGtBTlltLWozdU0?oc=5",
+  "date": "2026-12-06",
+  "summary": "Jems Bookkeeping & Accountancy Services Ltd ICO"
+ },
+ {
+  "uid": "CBMisAJBVV95cUxNZVUtU3lkdDk0bElhaVdEbXhTQXVSUUZVZVcwYVl1NmFOQmQtMjViM0dDZERIQWNhYWREbVVlX3Nva3JjZzFyb18xbHkyMkU0ZjhRTm5CMHIxN3Z4NmpvbFNLckU0dW96VGRVc3lCU2h3QmhqSDR6YjY5R2wxYzkzX1pHTWUwcndVREdyc3QtOEgza01tMDhncjFwRDUyMEhBSURIeW85ZUg5dGREaHJrdlZYTksxYXR3TEhvT2tpTTZwUVdPVGlnSXBkNTgzc3h4YXlUYkpQMUdDN2djLVN6UUhLb0NLMGIxNFB6NEdhUVh1S3FJdE5rUTNnZTdLdXFEU1lfMldjUUg0VGhnOXQ5c1RBYy1MT0FZeUtMamotdk5ZS1FMYXc1R1RfTzNSOEVj",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Resources",
+  "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNZVUtU3lkdDk0bElhaVdEbXhTQXVSUUZVZVcwYVl1NmFOQmQtMjViM0dDZERIQWNhYWREbVVlX3Nva3JjZzFyb18xbHkyMkU0ZjhRTm5CMHIxN3Z4NmpvbFNLckU0dW96VGRVc3lCU2h3QmhqSDR6YjY5R2wxYzkzX1pHTWUwcndVREdyc3QtOEgza01tMDhncjFwRDUyMEhBSURIeW85ZUg5dGREaHJrdlZYTksxYXR3TEhvT2tpTTZwUVdPVGlnSXBkNTgzc3h4YXlUYkpQMUdDN2djLVN6UUhLb0NLMGIxNFB6NEdhUVh1S3FJdE5rUTNnZTdLdXFEU1lfMldjUUg0VGhnOXQ5c1RBYy1MT0FZeUtMamotdk5ZS1FMYXc1R1RfTzNSOEVj?oc=5",
+  "date": "2026-12-04",
+  "summary": "Resources CISA (.gov)"
+ },
+ {
+  "uid": "CBMif0FVX3lxTFBzcDlyejJ0NDloWFpEUEt1ZXM2dGw2aTJzZ3BNSlNQTTNid0xZR0dqZU8zajBwOEVJdVBRYWpCS212aWMwODBmVXBXYUdENVhOWHpkbF9UbTg3cFRXb01aR2xFVm9ZSmFPRUV4Yk1WWldwOUk3YllQUi1wa0FxcDA",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "ChemLock: Detection Security Goal",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzcDlyejJ0NDloWFpEUEt1ZXM2dGw2aTJzZ3BNSlNQTTNid0xZR0dqZU8zajBwOEVJdVBRYWpCS212aWMwODBmVXBXYUdENVhOWHpkbF9UbTg3cFRXb01aR2xFVm9ZSmFPRUV4Yk1WWldwOUk3YllQUi1wa0FxcDA?oc=5",
+  "date": "2026-12-06",
+  "summary": "ChemLock: Detection Security Goal CISA (.gov)"
+ }
+]
