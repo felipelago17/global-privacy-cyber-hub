@@ -155,6 +155,7 @@ nav:
       - FBI NCIC apparent breach (Nov 2026): case-studies/fbi-ncic-apparent-breach-2026.md
       - Samsung smart TV data leak, alleged (2026): case-studies/samsung-smart-tv-viewing-data-leak-n0n-2026.md
       - NCSC agentic attacks on forgotten assets (Nov 2026): case-studies/ncsc-agentic-offensive-frameworks-forgotten-assets-2026.md
+      - LG Energy Solution plant shutdown (Dec 2026): case-studies/lg-energy-solution-cyberattack-plant-shutdown-2026.md
   - Training labs:
       - Overview: training-labs/README.md
       - AI security and red-teaming labs: training-labs/ai-security-labs.md
