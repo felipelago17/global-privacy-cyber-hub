@@ -1,0 +1,362 @@
+[
+ {
+  "uid": "https://iapp.org/news/a/notas-de-la-iapp-am-rica-latina-de-seattle-a-bruselas-agentes-de-ia-una-anpd-en-transici-n-y-el-aplazamiento-de-la-ley-chilena",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "Notas de la IAPP América Latina: De Seattle a Bruselas: agentes de IA, una ANPD en transición y el aplazamiento de la ley chilena",
+  "link": "https://iapp.org/news/a/notas-de-la-iapp-am-rica-latina-de-seattle-a-bruselas-agentes-de-ia-una-anpd-en-transici-n-y-el-aplazamiento-de-la-ley-chilena",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://iapp.org/news/a/se-propone-un-aumento-de-multas-por-infracciones-a-la-normativa-de-protecci-n-de-datos-en-argentina",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "Se propone un aumento de multas por infracciones a la normativa de protección de datos en Argentina",
+  "link": "https://iapp.org/news/a/se-propone-un-aumento-de-multas-por-infracciones-a-la-normativa-de-protecci-n-de-datos-en-argentina",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://iapp.org/news/a/el-reglamento-de-repositorios-digitales-en-chile-acceso-sin-exponer-datos-personales-",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "El reglamento de repositorios digitales en Chile: ¿acceso sin exponer datos personales?",
+  "link": "https://iapp.org/news/a/el-reglamento-de-repositorios-digitales-en-chile-acceso-sin-exponer-datos-personales-",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://iapp.org/news/a/clinical-trials-cros-and-the-end-of-privacy-as-paperwork",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "Clinical trials, CROs and the end of 'privacy as paperwork'",
+  "link": "https://iapp.org/news/a/clinical-trials-cros-and-the-end-of-privacy-as-paperwork",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "112581 at https://www.eff.org",
+  "source": "EFF Deeplinks",
+  "category": "Privacy & digital rights",
+  "title": "EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to Protect Competition",
+  "link": "https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition",
+  "date": "2026-12-08",
+  "summary": "When you buy a phone, even an iPhone, you should be able to learn about cheaper ways to purchase digital content, including subscriptions, premium app features, ebooks, and games. But for years, Apple* has banned app developers from telling users about alternative payment option…"
+ },
+ {
+  "uid": "112584 at https://www.eff.org",
+  "source": "EFF Deeplinks",
+  "category": "Privacy & digital rights",
+  "title": "Apps for Detecting Hidden Cameras Generally Don't Work, EFF Report Finds",
+  "link": "https://www.eff.org/press/releases/apps-detecting-hidden-cameras-generally-dont-work-eff-report-finds",
+  "date": "2026-12-07",
+  "summary": "Poor-performing Apps Could Lull Vulnerable People into False Sense of Security SAN FRANCISCO – The top 20 hidden camera detector apps on the market are highly unreliable, potentially creating a dangerous false sense of security for users, a new report by the Electronic Frontier …"
+ },
+ {
+  "uid": "112585 at https://www.eff.org",
+  "source": "EFF Deeplinks",
+  "category": "Privacy & digital rights",
+  "title": "We Tested 20 Apps That Claim to Find Hidden Cameras: They Were Confusing, Often Unreliable, and Sometimes Useless",
+  "link": "https://www.eff.org/deeplinks/2026/12/we-tested-20-apps-claim-find-hidden-cameras-they-were-confusing-often-unreliable",
+  "date": "2026-12-07",
+  "summary": "While surveillance is widespread in public spaces , most people expect privacy in their own homes, or in places they stay temporarily. Yet people have reported finding hidden cameras in Airbnbs, disguised as or within smoke detectors , clocks , alarm clocks , cell phone chargers…"
+ },
+ {
+  "uid": "https://cybersecuritynews.com/?p=180500",
+  "source": "Cyber Security News",
+  "category": "Cyber incidents & threat intel",
+  "title": "Woolworths Takes Online Shopping Offline as Hackers Target Additional Systems After Data Breach",
+  "link": "https://cybersecuritynews.com/woolworths-takes-online-shopping-offline/",
+  "date": "2026-12-08",
+  "summary": "Woolworths Group temporarily shut down online shopping and Everyday Rewards services on December 8 after detecting possible unauthorized activity across additional systems. The shutdown affects Woolworths supermarkets in Australia and New Zealand, as well as BIG W and rapid deli…"
+ },
+ {
+  "uid": "https://cybersecuritynews.com/?p=180346",
+  "source": "Cyber Security News",
+  "category": "Cyber incidents & threat intel",
+  "title": "Hackers Breach US State Department Payment Tool ‘SHIFTS’, Forcing Global Shutdown",
+  "link": "https://cybersecuritynews.com/shifts-payment-tool-breach/",
+  "date": "2026-12-08",
+  "summary": "The US State Department shut down a payment tool used by embassies worldwide after hackers breached the system in late November. The Secure HTTP Internet File Transfer System, known as SHIFTS, remained offline on December 7 as the department worked to fix security vulnerabilitie…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=213730",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Claude and OpenClaw AI Agent Accounts Targeted in Massive SSH Brute-Force Campaign",
+  "link": "https://gbhackers.com/claude-and-openclaw-ai-agent-accounts-targeted/",
+  "date": "2026-12-08",
+  "summary": "Automated SSH bots are attempting to guess passwords for Linux accounts named “claude” and “openclaw,” which puts internet-facing servers that host AI agents at risk. This activity targets local operating system accounts rather than cloud accounts or vulnerabilities in the AI pr…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=213628",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Hackers Use ARTEX AI in Rapid Cyberattacks That Target Payment Data and Login Credentials",
+  "link": "https://gbhackers.com/artex-ai-powered-attacks/",
+  "date": "2026-12-08",
+  "summary": "Threat actors are using ARTEX, an open-source, LLM-driven penetration-testing framework, to run fast, noisy intrusions. Recent cases involve stolen payment data, harvested credentials, and tampered build pipelines. Huntress says it has linked at least four incidents to the frame…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=213660",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Australia Post Data Breach Exposes Personal Information of Over 5 Million Australians",
+  "link": "https://gbhackers.com/australia-post-data-breach/",
+  "date": "2026-12-08",
+  "summary": "Australia Post has reported a cyberattack that compromised the personal information of approximately 5 million customers, including both sender and recipient details, as well as employment records for 335,000 current and former employees. The government-owned postal service reve…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=213581",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "AI Agent Exploits Hex.pm Vulnerability to Gain Remote Access to Web Servers",
+  "link": "https://gbhackers.com/ai-agent-exploits-hex-pm-vulnerability/",
+  "date": "2026-12-08",
+  "summary": "A security researcher used an AI agent to exploit a vulnerability in Hex.pm. The agent executed commands on six production web servers by targeting the live service instead of a local test instance. In a follow-up statement on December 7, Hex maintainer Eric Meadows-Jönsson said…"
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51316",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+  "link": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+  "date": "2026-12-08",
+  "summary": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51274",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+  "link": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
+  "date": "2026-12-08",
+  "summary": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared firs…"
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51266",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+  "link": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/",
+  "date": "2026-12-08",
+  "summary": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51263",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+  "link": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/",
+  "date": "2026-12-08",
+  "summary": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+  "source": "Dark Reading",
+  "category": "Cyber incidents & threat intel",
+  "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+  "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+  "date": "2026-12-08",
+  "summary": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem."
+ },
+ {
+  "uid": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+  "source": "Dark Reading",
+  "category": "Cyber incidents & threat intel",
+  "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+  "link": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+  "date": "2026-12-07",
+  "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable."
+ },
+ {
+  "uid": "https://www.infosecurity-magazine.com/news/australia-post-breach/",
+  "source": "Infosecurity Magazine",
+  "category": "Cyber incidents & threat intel",
+  "title": "Australia Post Breach Hits Five Million Customers and Staff",
+  "link": "https://www.infosecurity-magazine.com/news/australia-post-breach/",
+  "date": "2026-12-08",
+  "summary": "Australia Post said details on about five million customers and 335,000 staff were accessed"
+ },
+ {
+  "uid": "https://www.infosecurity-magazine.com/news/lg-energy-recovers-cyberattack/",
+  "source": "Infosecurity Magazine",
+  "category": "Cyber incidents & threat intel",
+  "title": "LG Energy Recovers After Cyber-Attack Forced Global Shutdown",
+  "link": "https://www.infosecurity-magazine.com/news/lg-energy-recovers-cyberattack/",
+  "date": "2026-12-08",
+  "summary": "LG Energy says it has restarted production at 10 out of 15 plants following a cyber-attack"
+ },
+ {
+  "uid": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+  "source": "Trail of Bits",
+  "category": "AI & agent security",
+  "title": "A patching playbook built from 500+ merged fixes",
+  "link": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+  "date": "2026-12-08",
+  "summary": "Agents can rapidly exploit unpatched vulnerabilities to compromise the systems you depend on. Today we’re sharing a patching playbook that helps you build, test, and review fixes more quickly, leading to faster merges that narrow the window for exploitation. We created the playb…"
+ },
+ {
+  "uid": "169266fr",
+  "source": "CNIL",
+  "category": "EU data protection",
+  "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+  "link": "https://www.cnil.fr/fr/paname",
+  "date": "2026-12-08",
+  "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7&nbsp;décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données personnelles pour les…"
+ },
+ {
+  "uid": "CBMiZkFVX3lxTE81VnhvYzFMdTV4TUJWZE9EU1I2ODZnSXZQaFVJT0dUTjE5OU9GclY4d1JsNmJRVmlQeW1haU5McWNnNVBaTTNoUVRTZkhLODZuRTBvby1RT3pxbVFMR1Z2UUdMQUUtUQ",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "Search",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81VnhvYzFMdTV4TUJWZE9EU1I2ODZnSXZQaFVJT0dUTjE5OU9GclY4d1JsNmJRVmlQeW1haU5McWNnNVBaTTNoUVRTZkhLODZuRTBvby1RT3pxbVFMR1Z2UUdMQUUtUQ?oc=5",
+  "date": "2026-12-08",
+  "summary": "Search EUVD"
+ },
+ {
+  "uid": "CBMiZkFVX3lxTE9LdXF5aldlbXhnanZNLU1naHBncURub3pmY2tUQWh1X2hfd21iLWhETUxjeWQ4QmhkaHhvb0Q0TGw0VF9JNWJLeWJ3aHRqUUdrUXJGQlVJbDVHSUVzQWFBaWVCWk04dw",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "Search",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LdXF5aldlbXhnanZNLU1naHBncURub3pmY2tUQWh1X2hfd21iLWhETUxjeWQ4QmhkaHhvb0Q0TGw0VF9JNWJLeWJ3aHRqUUdrUXJGQlVJbDVHSUVzQWFBaWVCWk04dw?oc=5",
+  "date": "2026-12-06",
+  "summary": "Search EUVD"
+ },
+ {
+  "uid": "CBMiZkFVX3lxTFBVVUE2aWFLNVhJLWJhc0JVb0ZLTUtTQjdQSzFWUTNBTW5HeVlfNTFNZ0ZuaTBHSTRWMmtxUUgtM1JLN0RvZHF3a25TMkFmOHpqS0Qzd1kxWmt3YzlHNzgzbk83cFl5dw",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "Search",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVVUE2aWFLNVhJLWJhc0JVb0ZLTUtTQjdQSzFWUTNBTW5HeVlfNTFNZ0ZuaTBHSTRWMmtxUUgtM1JLN0RvZHF3a25TMkFmOHpqS0Qzd1kxWmt3YzlHNzgzbk83cFl5dw?oc=5",
+  "date": "2026-12-07",
+  "summary": "Search EUVD"
+ },
+ {
+  "uid": "17848 at https://digital-strategy.ec.europa.eu",
+  "source": "EU Digital Strategy",
+  "category": "EU digital policy",
+  "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+  "link": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+  "date": "2026-12-08",
+  "summary": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect t…"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE1jMVVwR29meEFpdkZDWkIyTW9xVHVMOW5OOWgtekJNNG9aMmpWa1QwVGxnbVBFTV9wQ2ZFNDA5RTlWVkJuZ3hXODhtNVZKak9LQU1OOGhaaTY",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Apexquantum Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jMVVwR29meEFpdkZDWkIyTW9xVHVMOW5OOWgtekJNNG9aMmpWa1QwVGxnbVBFTV9wQ2ZFNDA5RTlWVkJuZ3hXODhtNVZKak9LQU1OOGhaaTY?oc=5",
+  "date": "2026-12-07",
+  "summary": "Apexquantum Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE53dVgyMmwtZWZxSXBudmRoaWliUWs2MXFxcjBXZEphb25IVzkyc1dLNHA2NUJHV2RGUm95N1ZLSDJPR0xyMkZUXzVaMkdwd1VxdmJkOUVtUVo",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Reason Care (UK) Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53dVgyMmwtZWZxSXBudmRoaWliUWs2MXFxcjBXZEphb25IVzkyc1dLNHA2NUJHV2RGUm95N1ZLSDJPR0xyMkZUXzVaMkdwd1VxdmJkOUVtUVo?oc=5",
+  "date": "2026-12-07",
+  "summary": "Reason Care (UK) Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE9DeGlGWExtNGduWHBmQ3prdEdWUXY1ZHdhV19oR2gwalBQcU1oWHYtNEdlYnNLTjZwejhzcDB0ZU1lVzRQOWxxTV9tSzRDdUdsZkhXU2E3b00",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "The Construction Circle Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DeGlGWExtNGduWHBmQ3prdEdWUXY1ZHdhV19oR2gwalBQcU1oWHYtNEdlYnNLTjZwejhzcDB0ZU1lVzRQOWxxTV9tSzRDdUdsZkhXU2E3b00?oc=5",
+  "date": "2026-12-07",
+  "summary": "The Construction Circle Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE1oeWZCSUVvNzl4RTBkLXFiM04yNDFOTDNCRHVic2Q4OXBsaFpNS3Ezdmw0ei1lTkFaVDFHSklDSkR1cHI1ZDhfUkFiU3N5aGxjTVdCbGNiXzU",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Accutax Accountants Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oeWZCSUVvNzl4RTBkLXFiM04yNDFOTDNCRHVic2Q4OXBsaFpNS3Ezdmw0ei1lTkFaVDFHSklDSkR1cHI1ZDhfUkFiU3N5aGxjTVdCbGNiXzU?oc=5",
+  "date": "2026-12-06",
+  "summary": "Accutax Accountants Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFBTenBYUXdaNTVhYVJjWTFJR3A5dmVYTnhSTk51ZzhHMk9zSXpaSjk3WnFrRkZSTWh1LVR4TV9yTkZIb25QazkzYVF6WkczNkdpSnprZU50NkQ",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Marylebone Lab Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTenBYUXdaNTVhYVJjWTFJR3A5dmVYTnhSTk51ZzhHMk9zSXpaSjk3WnFrRkZSTWh1LVR4TV9yTkZIb25QazkzYVF6WkczNkdpSnprZU50NkQ?oc=5",
+  "date": "2026-12-07",
+  "summary": "Marylebone Lab Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE9leU5ZYjlZbms0NmxIRUtWRmQwNEJqRGo2bUY2MlJBTHRDWWVub1lpek5sQnVJa3ltZkI3a1Y5NlUtUGZmWU45S0tVX2RpX0NnVGl4dzZ3M3o",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Garlic Property Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9leU5ZYjlZbms0NmxIRUtWRmQwNEJqRGo2bUY2MlJBTHRDWWVub1lpek5sQnVJa3ltZkI3a1Y5NlUtUGZmWU45S0tVX2RpX0NnVGl4dzZ3M3o?oc=5",
+  "date": "2026-12-06",
+  "summary": "Garlic Property Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE5BVDJ6X2JoVUJTTlRDaG1iUTZKRldGWndKZGpGeGZza2M3VTNvdThuZEdlNWZKbWlHQXNsRHlrUjRUQ1QxNGRjcFVXNUd0UGlhNGlsdVUtZU0",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Whitehousejames Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BVDJ6X2JoVUJTTlRDaG1iUTZKRldGWndKZGpGeGZza2M3VTNvdThuZEdlNWZKbWlHQXNsRHlrUjRUQ1QxNGRjcFVXNUd0UGlhNGlsdVUtZU0?oc=5",
+  "date": "2026-12-06",
+  "summary": "Whitehousejames Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE42STl4UHRnVlFmQTBIdTRGUE04YXd5VlJKQmFTcVBDT0xYR3ZpQ0dJcDlxaV91NHpXTE03SVZuTGRGR2RGTENBc0N2MjhldTVUcGdzRV9meFA",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "ACL01 LIMITED",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42STl4UHRnVlFmQTBIdTRGUE04YXd5VlJKQmFTcVBDT0xYR3ZpQ0dJcDlxaV91NHpXTE03SVZuTGRGR2RGTENBc0N2MjhldTVUcGdzRV9meFA?oc=5",
+  "date": "2026-12-07",
+  "summary": "ACL01 LIMITED ICO"
+ },
+ {
+  "uid": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
+  "source": "UK NCSC",
+  "category": "UK cybersecurity",
+  "title": "SIM swap fraud: how criminals use phone numbers to access your online accounts",
+  "link": "https://www.ncsc.gov.uk/blogs/sim-swap-fraud-how-criminals-use-phone-numbers-to-access-your-online-accounts",
+  "date": "2026-12-08",
+  "summary": "Learn how SIM swap fraud works, the warning signs to watch for, and why using passkeys can help protect you"
+ },
+ {
+  "uid": "https://www.nist.gov/node/1911871",
+  "source": "NIST",
+  "category": "Standards",
+  "title": "NIST Finalizes Update to Privacy Framework, Releases Version 1.1",
+  "link": "https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11",
+  "date": "2026-12-08",
+  "summary": "The finalized update to the NIST Privacy Framework will support organizations’ use of the framework alongside NIST’s Cybersecurity Framework."
+ },
+ {
+  "uid": "CBMipAFBVV95cUxOOG43YUZjQTljcUQzSGVDdER0MktvWDJNc2xOR1ZDeDdqNHMwREZaNmZwYjdzRnRfZDdUSld2cHhNMHlwbGhtUUhYTS1FNjJLd19WNWthN1lZRWl2dl9xSHVBdVVtemFzaVJhMWd0Qjg0Y01TZ1paV3A0N2M4WU54czdDNXRlUkRFbGtSZF9xQ0RncUo4NTJPeHdVUTFpUDFsYlJMWQ",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOG43YUZjQTljcUQzSGVDdER0MktvWDJNc2xOR1ZDeDdqNHMwREZaNmZwYjdzRnRfZDdUSld2cHhNMHlwbGhtUUhYTS1FNjJLd19WNWthN1lZRWl2dl9xSHVBdVVtemFzaVJhMWd0Qjg0Y01TZ1paV3A0N2M4WU54czdDNXRlUkRFbGtSZF9xQ0RncUo4NTJPeHdVUTFpUDFsYlJMWQ?oc=5",
+  "date": "2026-12-07",
+  "summary": "CISA Adds One Known Exploited Vulnerability to Catalog CISA (.gov)"
+ },
+ {
+  "uid": "CBMi3AFBVV95cUxNT2xHTkFmdl9VQzlEVV8ybHRGUmhuS1JVZUhPbW9LeGs5Wm5FbnlsUVVXeUhGc3pwV1JCNldiTFpsOG5FN2pKbmgyb3AwUlM5VFF3S3JRQVFQb1NGSl9tME5WYmlJT25CSUJZT3RLZWlyVWJGb2VXc3c5X0dWZXEwUG9ZR0k0b1JxdDI4T3V0TUZ1OXBwRFh5NWhXZGh0ZmozRlI0cmsxZDQxUkdMSktkbjkwWVNmVFZDX05xZU1nVVhpS2duQkwyTF9rS1dKWjdnamNoLTVQc3VlSDZZ",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "All Resources & Tools",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT2xHTkFmdl9VQzlEVV8ybHRGUmhuS1JVZUhPbW9LeGs5Wm5FbnlsUVVXeUhGc3pwV1JCNldiTFpsOG5FN2pKbmgyb3AwUlM5VFF3S3JRQVFQb1NGSl9tME5WYmlJT25CSUJZT3RLZWlyVWJGb2VXc3c5X0dWZXEwUG9ZR0k0b1JxdDI4T3V0TUZ1OXBwRFh5NWhXZGh0ZmozRlI0cmsxZDQxUkdMSktkbjkwWVNmVFZDX05xZU1nVVhpS2duQkwyTF9rS1dKWjdnamNoLTVQc3VlSDZZ?oc=5",
+  "date": "2026-12-06",
+  "summary": "All Resources & Tools CISA (.gov)"
+ },
+ {
+  "uid": "CBMi3gFBVV95cUxPVFpnMmhqVEdPdC12amZybWZaVkxnUnNkYjNMQ1BLUnlFMTQzcVdVMHJ1eElBanRoWGNPVlNta1dFV3lkSkR2V3JYOU1NSFpkcFZaaWxUUU5DOTB2eUc4SVpxaWl6d01OdW1lTGNONVJ3dk5HclpPbzdRU3ZHSVRNcmRyNFJXU1d1cGVUc2lFRl9Manh3N0dUZi1WMTN2ZU4xWlpFNkVKMFdlckFfNW0weHdhOVNpZkdpcWctX19ZbWJQNG1acDQzV2RlbmR2YTQ3RTJFakVYdnI1cDcxa1E",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Resources",
+  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVFpnMmhqVEdPdC12amZybWZaVkxnUnNkYjNMQ1BLUnlFMTQzcVdVMHJ1eElBanRoWGNPVlNta1dFV3lkSkR2V3JYOU1NSFpkcFZaaWxUUU5DOTB2eUc4SVpxaWl6d01OdW1lTGNONVJ3dk5HclpPbzdRU3ZHSVRNcmRyNFJXU1d1cGVUc2lFRl9Manh3N0dUZi1WMTN2ZU4xWlpFNkVKMFdlckFfNW0weHdhOVNpZkdpcWctX19ZbWJQNG1acDQzV2RlbmR2YTQ3RTJFakVYdnI1cDcxa1E?oc=5",
+  "date": "2026-12-05",
+  "summary": "Resources CISA (.gov)"
+ }
+]
