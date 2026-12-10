@@ -1,0 +1,317 @@
+[
+ {
+  "uid": "https://iapp.org/news/a/when-the-agent-is-the-incident-rethinking-incident-response-for-autonomous-systems",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "When the agent is the incident: Rethinking incident response for autonomous systems",
+  "link": "https://iapp.org/news/a/when-the-agent-is-the-incident-rethinking-incident-response-for-autonomous-systems",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://iapp.org/news/a/beyond-enforcement-what-it-will-take-to-make-india-s-data-protection-laws-work",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "Beyond enforcement: What it will take to make India's data protection laws work",
+  "link": "https://iapp.org/news/a/beyond-enforcement-what-it-will-take-to-make-india-s-data-protection-laws-work",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://iapp.org/news/a/a-view-from-brussels-a-steadfast-end-of-year-for-ai-governance-in-europe",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "A view from Brussels: A steadfast end of year for AI governance in Europe",
+  "link": "https://iapp.org/news/a/a-view-from-brussels-a-steadfast-end-of-year-for-ai-governance-in-europe",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://iapp.org/news/a/notes-from-the-asia-pacific-region-humans-at-the-helm-of-the-haka",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "Notes from the Asia-Pacific region: Humans at the 'helm of the waka'",
+  "link": "https://iapp.org/news/a/notes-from-the-asia-pacific-region-humans-at-the-helm-of-the-haka",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://cybersecuritynews.com/?p=181414",
+  "source": "Cyber Security News",
+  "category": "Cyber incidents & threat intel",
+  "title": "MopMonk AI Unveils Cybersecurity LLM, Boosting DeepSeek’s Exploit Capabilities by Nearly 60%",
+  "link": "https://cybersecuritynews.com/mopmonk-ai-cybersecurity-llm-deepseek-exploit/",
+  "date": "2026-12-10",
+  "summary": "MopMonk AI, an independent AI security research team, has released MopMonk-DS-1.0-Preview, a large language model built specifically for offensive security. Its focus is binary and web vulnerability exploitation. The model is built on DeepSeek-V4.1-Flash. On ExploitGym, one of t…"
+ },
+ {
+  "uid": "https://cybersecuritynews.com/?p=181764",
+  "source": "Cyber Security News",
+  "category": "Cyber incidents & threat intel",
+  "title": "Nestlé Confirms Data Breach Affecting Employee, Consumer and Partner Records",
+  "link": "https://cybersecuritynews.com/nestle-data-breach/",
+  "date": "2026-12-10",
+  "summary": "Nestlé confirmed on December 10 that unauthorized third parties accessed company data containing employee information and certain consumer and business partner records. The Swiss food and beverage giant said in its official breach disclosure that it took steps to contain the inc…"
+ },
+ {
+  "uid": "https://cybersecuritynews.com/?p=181457",
+  "source": "Cyber Security News",
+  "category": "Cyber incidents & threat intel",
+  "title": "Hackers Breach Bunnings, Exposing Personal Data of 70,000 Customers and Suppliers",
+  "link": "https://cybersecuritynews.com/bunnings-data-breach/",
+  "date": "2026-12-10",
+  "summary": "Bunnings has disclosed a data breach after an unauthorized party accessed a database holding customer and supplier information. Parent company Wesfarmers said in a December 10 market update that its initial investigation found about 70,000 records had been accessed. The exposed …"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=214898",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Hackers Use Cairn AI to Breach Government Systems and Exploit Zero-Day Vulnerability",
+  "link": "https://gbhackers.com/cairn-ai-cyberattacks/",
+  "date": "2026-12-10",
+  "summary": "An unidentified Chinese-speaking threat actor used the open-source Cairn agentic offensive framework to compromise government systems and exploit a previously unknown vulnerability during a campaign targeting more than 50 organizations. Discovered in November 2026, the operation…"
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51377",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+  "link": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+  "date": "2026-12-10",
+  "summary": "The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges. The post Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51367",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+  "link": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+  "date": "2026-12-10",
+  "summary": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51361",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform",
+  "link": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
+  "date": "2026-12-10",
+  "summary": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+  "source": "Dark Reading",
+  "category": "Cyber incidents & threat intel",
+  "title": "Emperador Ransomware Attack Spills From One Company to Another",
+  "link": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+  "date": "2026-12-10",
+  "summary": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack."
+ },
+ {
+  "uid": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+  "source": "Dark Reading",
+  "category": "Cyber incidents & threat intel",
+  "title": "Glucose Monitor Bugs Could Open Door to Fatal Overdoses",
+  "link": "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
+  "date": "2026-12-10",
+  "summary": "Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps."
+ },
+ {
+  "uid": "https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/",
+  "source": "Infosecurity Magazine",
+  "category": "Cyber incidents & threat intel",
+  "title": "Data Breaches Drive Price Hikes at 44% of Small Businesses",
+  "link": "https://www.infosecurity-magazine.com/news/twofifths-smbs-pass-breach-costs/",
+  "date": "2026-12-10",
+  "summary": "ITRC data finds SMB breach volumes decreased in 2026 but customers are still paying the price"
+ },
+ {
+  "uid": "https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/",
+  "source": "Infosecurity Magazine",
+  "category": "Cyber incidents & threat intel",
+  "title": "Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information",
+  "link": "https://www.infosecurity-magazine.com/news/nestl-confirms-cyber-incident/",
+  "date": "2026-12-10",
+  "summary": "Nestlé has confirmed a data breach involving unauthorized third-party access to company data, impacting employee, consumer and partner information"
+ },
+ {
+  "uid": "https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/",
+  "source": "Infosecurity Magazine",
+  "category": "Cyber incidents & threat intel",
+  "title": "NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse",
+  "link": "https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/",
+  "date": "2026-12-10",
+  "summary": "Critical vulnerability in .NET Framework dubbed “NemesIIS” is being exploited in the wild"
+ },
+ {
+  "uid": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+  "source": "Trail of Bits",
+  "category": "AI & agent security",
+  "title": "Unpatched critical vulnerabilities in orjson",
+  "link": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+  "date": "2026-12-10",
+  "summary": "Unpatched vulnerabilities in orjson , a Python library for working with JSON, can allow arbitrary code execution when serializing untrusted data and allow attackers to alter what an application reads when parsing untrusted JSON. Trail of Bits and OpenAI independently found vulne…"
+ },
+ {
+  "uid": "169281fr",
+  "source": "CNIL",
+  "category": "EU data protection",
+  "title": "Ordre du jour de la séance plénière du 10 décembre 2026",
+  "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026",
+  "date": "2026-12-10",
+  "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 10 décembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:"
+ },
+ {
+  "uid": "169278fr",
+  "source": "CNIL",
+  "category": "EU data protection",
+  "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+  "link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+  "date": "2026-12-10",
+  "summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers."
+ },
+ {
+  "uid": "CBMi2gFBVV95cUxPM1JoMWx3RHJoNVN4N2dWbmZDTTZiMm5qQ3BaM0FrZGhCVGpKc0pHVjlDU01Udi1XZEppYUROOFhZU2xJZ21tcHFaZUY3dHNDdWN2UjlIblMzWVhNM0xQcGg2bXBVcklIM1FYXzN1UzZKRDI2X19UVGJDbzdmazBfYWIwbzFlSWZ1N1dEZXJRZldJTENiMmtxdjRhSTd4ZkYzX1YxU05BRFo2TUpUU0lJSzBkeDl6VXhEWmpLVTlKb0NJOGVhSlJnaWJXRU1KcldWSWlMZG83LTJPZw",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "ico.org.uk unavailable this weekend due to essential scheduled maintenance",
+  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPM1JoMWx3RHJoNVN4N2dWbmZDTTZiMm5qQ3BaM0FrZGhCVGpKc0pHVjlDU01Udi1XZEppYUROOFhZU2xJZ21tcHFaZUY3dHNDdWN2UjlIblMzWVhNM0xQcGg2bXBVcklIM1FYXzN1UzZKRDI2X19UVGJDbzdmazBfYWIwbzFlSWZ1N1dEZXJRZldJTENiMmtxdjRhSTd4ZkYzX1YxU05BRFo2TUpUU0lJSzBkeDl6VXhEWmpLVTlKb0NJOGVhSlJnaWJXRU1KcldWSWlMZG83LTJPZw?oc=5",
+  "date": "2026-12-10",
+  "summary": "ico.org.uk unavailable this weekend due to essential scheduled maintenance ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE5IVmkxVGJkYXBtV04ycldVaVNmaDFPT1pibDVDY2tETVhEVmk5dkpTcFJzWW5WTmFIZ21HUElSNlhGUHBMMHlhNTgxZWdRT2dRRFR1elVBWmc",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Chapel Road Property Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IVmkxVGJkYXBtV04ycldVaVNmaDFPT1pibDVDY2tETVhEVmk5dkpTcFJzWW5WTmFIZ21HUElSNlhGUHBMMHlhNTgxZWdRT2dRRFR1elVBWmc?oc=5",
+  "date": "2026-12-09",
+  "summary": "Chapel Road Property Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFBXb2NvTHVIN3BfdEliTER6WjJNd2d6ZGo0QnhJWmpkOW9BQWc3U3Y1LWo3WEF3RXRqaGcwS0NsWDhXTEhrZkZsZkRQNW5aSUstdWhvNHVaMTc",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Mr kieran thomas wright",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXb2NvTHVIN3BfdEliTER6WjJNd2d6ZGo0QnhJWmpkOW9BQWc3U3Y1LWo3WEF3RXRqaGcwS0NsWDhXTEhrZkZsZkRQNW5aSUstdWhvNHVaMTc?oc=5",
+  "date": "2026-12-08",
+  "summary": "Mr kieran thomas wright ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE5Bc3ZMU1ZpUEl1TGliWm5BdlNOaG9mNUxMTzU5WVBjTGJld2ZWTFRGT2txRjRzSTRxSTIzbXVKSkozQVJ5cXItVVY3dXZMZ2FXYkg5NndSY3A",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Destiny Couriers Sameday Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Bc3ZMU1ZpUEl1TGliWm5BdlNOaG9mNUxMTzU5WVBjTGJld2ZWTFRGT2txRjRzSTRxSTIzbXVKSkozQVJ5cXItVVY3dXZMZ2FXYkg5NndSY3A?oc=5",
+  "date": "2026-12-08",
+  "summary": "Destiny Couriers Sameday Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFBQelh3NjRTdUNPSEp2ZnVlS0FxcjVPNFFHTWF6SVgwN2VUcks2NWNIZ0tMZVN3MmJ1LUNKS0tBeFZUX2xpZDlLbXNxZ1IyajNVRGRXYVp3d2k",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Byp Associates Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQelh3NjRTdUNPSEp2ZnVlS0FxcjVPNFFHTWF6SVgwN2VUcks2NWNIZ0tMZVN3MmJ1LUNKS0tBeFZUX2xpZDlLbXNxZ1IyajNVRGRXYVp3d2k?oc=5",
+  "date": "2026-12-10",
+  "summary": "Byp Associates Ltd ICO"
+ },
+ {
+  "uid": "CBMivgFBVV95cUxNX1Rwa2RkbDNMNHZtbjNyNEJXV3FvUndaeE5wVUx2U2NiUl9lUzBKNzlwYWJfTHo2ZDRZME5jNjVoakRsZThzU0h5NTBwNFd1eXJOeVNsaFJEc3VrZUpldDcxRlVSU2ZEdWtwZHhkV2JBQkJCWW1fNFZQWWtobXEtS1BFUFNCUzVtNEpuM29rRUxiLTlYWjQwbTZBQlJRV3JpYXFpMmFHSkJIeGdsc2ZvUXFZX2pUcVh0T0ZyOFl3",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "ICO review finds age checks can be privacy friendly",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNX1Rwa2RkbDNMNHZtbjNyNEJXV3FvUndaeE5wVUx2U2NiUl9lUzBKNzlwYWJfTHo2ZDRZME5jNjVoakRsZThzU0h5NTBwNFd1eXJOeVNsaFJEc3VrZUpldDcxRlVSU2ZEdWtwZHhkV2JBQkJCWW1fNFZQWWtobXEtS1BFUFNCUzVtNEpuM29rRUxiLTlYWjQwbTZBQlJRV3JpYXFpMmFHSkJIeGdsc2ZvUXFZX2pUcVh0T0ZyOFl3?oc=5",
+  "date": "2026-12-08",
+  "summary": "ICO review finds age checks can be privacy friendly ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE43Tmw4amRaeFdOZ1Byblc4b1VrbVZjUklVTUJaMGtRdHpvWnZaLTNMaTNRdG9scmlMTGJDaWVSb09ydUUyMXdTbzVENE5ySVlIZnM2Nl9yMzc",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "JM Prosthodontics Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43Tmw4amRaeFdOZ1Byblc4b1VrbVZjUklVTUJaMGtRdHpvWnZaLTNMaTNRdG9scmlMTGJDaWVSb09ydUUyMXdTbzVENE5ySVlIZnM2Nl9yMzc?oc=5",
+  "date": "2026-12-10",
+  "summary": "JM Prosthodontics Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE1LYlhtNVpNOFQ2TlpFY000UTJNdEtldERreV91NFBMMTlmMWYyWkl4NGJBSnBudU02OVNvTWRXTUlMbXZZYVdyR0hLVWRzR2FPZGdpdmNmeng",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "RH45 Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1LYlhtNVpNOFQ2TlpFY000UTJNdEtldERreV91NFBMMTlmMWYyWkl4NGJBSnBudU02OVNvTWRXTUlMbXZZYVdyR0hLVWRzR2FPZGdpdmNmeng?oc=5",
+  "date": "2026-12-08",
+  "summary": "RH45 Limited ICO"
+ },
+ {
+  "uid": "CBMi0gFBVV95cUxNRjdKSEFWTlJIQ2M1cE9zb21QdUhLQWxaV3gyc19rVHhGZ3BubHRUaTVKUXBXbzdkUEpuNVo2WFdvbnZjdWRtT002SmRGWWk2MHA2YTV4VThNMnFKQ3U1MU1JdFdNUWhFWEJrSExJcHAwaVJ6S21GQ01jeVZ6R1JqQmpKcjB4MElLV2pQQnNYaDVzS0xvSlgzQUEycUdrTWJjc01rXzdKUW5kNTVYT2JzZ0U1Mm1KNHhkLXY5TWpNOGphWWpibkxWaXVyMG9UdEhOSUE",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRjdKSEFWTlJIQ2M1cE9zb21QdUhLQWxaV3gyc19rVHhGZ3BubHRUaTVKUXBXbzdkUEpuNVo2WFdvbnZjdWRtT002SmRGWWk2MHA2YTV4VThNMnFKQ3U1MU1JdFdNUWhFWEJrSExJcHAwaVJ6S21GQ01jeVZ6R1JqQmpKcjB4MElLV2pQQnNYaDVzS0xvSlgzQUEycUdrTWJjc01rXzdKUW5kNTVYT2JzZ0U1Mm1KNHhkLXY5TWpNOGphWWpibkxWaXVyMG9UdEhOSUE?oc=5",
+  "date": "2026-12-10",
+  "summary": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching CISA (.gov)"
+ },
+ {
+  "uid": "CBMipwFBVV95cUxPTTRGV0hqUWFUYmZ2WWtmODJ0S3kxYnpOM3g4TUkyaHhKOUc1OXdxNXZwbWhSVngyUkhud2JvZ2k0WUJtUkdMX3ZPM0lya05RVl9lM2xBYkZVamxlMlRQdElZdGc4TkZTazYtV3preTJnejlWejA5NmZGNUpQd0hIQ0pqaC1nQWp0Z1NmQkZRbzNiSWJNVWdFNi10TzkzdzAxMkQ0X0JuYw",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTTRGV0hqUWFUYmZ2WWtmODJ0S3kxYnpOM3g4TUkyaHhKOUc1OXdxNXZwbWhSVngyUkhud2JvZ2k0WUJtUkdMX3ZPM0lya05RVl9lM2xBYkZVamxlMlRQdElZdGc4TkZTazYtV3preTJnejlWejA5NmZGNUpQd0hIQ0pqaC1nQWp0Z1NmQkZRbzNiSWJNVWdFNi10TzkzdzAxMkQ0X0JuYw?oc=5",
+  "date": "2026-12-09",
+  "summary": "CISA Adds Six Known Exploited Vulnerabilities to Catalog CISA (.gov)"
+ },
+ {
+  "uid": "CBMib0FVX3lxTE00T21za1o2Z2FJRFBRNzZTUzc5MUwtRlQ2aldKRmcyQ2Q0dndIUEU2YWUzcWJrT2lUaEtXb3YxRFdhdXZYYTF2Vy02QUNTVm5PWGlROE5KWUNxUnlscEQ0MWNRdTd3ay1scXlhRTItUQ",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Systerel S2OPC",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00T21za1o2Z2FJRFBRNzZTUzc5MUwtRlQ2aldKRmcyQ2Q0dndIUEU2YWUzcWJrT2lUaEtXb3YxRFdhdXZYYTF2Vy02QUNTVm5PWGlROE5KWUNxUnlscEQ0MWNRdTd3ay1scXlhRTItUQ?oc=5",
+  "date": "2026-12-10",
+  "summary": "Systerel S2OPC CISA (.gov)"
+ },
+ {
+  "uid": "CBMib0FVX3lxTFB1bjh2OHVfRU90MnlLODkzS1NLTHZKQzJZY05jTENJbEd6RUhEUkRmLWhUUldTZElMZ3JWVXNiT1N4U1h2NFhVekJESGxMS1pISlhheVFrOU4tYURQeS12bUNwekZ6a2o4c3QzLURkZw",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1bjh2OHVfRU90MnlLODkzS1NLTHZKQzJZY05jTENJbEd6RUhEUkRmLWhUUldTZElMZ3JWVXNiT1N4U1h2NFhVekJESGxMS1pISlhheVFrOU4tYURQeS12bUNwekZ6a2o4c3QzLURkZw?oc=5",
+  "date": "2026-12-10",
+  "summary": "CyberPower Systems PowerPanel Business Edition (PPBE) CISA (.gov)"
+ },
+ {
+  "uid": "CBMidEFVX3lxTE1hMHR0YTYyb2ZZZ1IxU2YzYks1cnhJSkhsTU9nY0NKSml0cTR2RHdLWkx6S2M2OFBWUGY2RjNkcVBDcHJrREJfSV85Z3FsRzV4ckt6c0RNR0VtTDJUZUJ3UjFVY0U2SGF1M29mQ2xYRndFS0wy",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hMHR0YTYyb2ZZZ1IxU2YzYks1cnhJSkhsTU9nY0NKSml0cTR2RHdLWkx6S2M2OFBWUGY2RjNkcVBDcHJrREJfSV85Z3FsRzV4ckt6c0RNR0VtTDJUZUJ3UjFVY0U2SGF1M29mQ2xYRndFS0wy?oc=5",
+  "date": "2026-12-10",
+  "summary": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition CISA (.gov)"
+ },
+ {
+  "uid": "CBMib0FVX3lxTE5WU2NSbVRDeFd4cUNSYTAxWDlLU09KQ0pyZnpjSTZOS090cEgxc0VQZWZTZWJzeEE0ZjFLN3Y0OXR5bjFmam5iU1JBek5RUEVjUHdMZmREa0E5MUNQS0pSSVhIeGVVaVFkVHJnTEloRQ",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Siemens Industrial Edge",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WU2NSbVRDeFd4cUNSYTAxWDlLU09KQ0pyZnpjSTZOS090cEgxc0VQZWZTZWJzeEE0ZjFLN3Y0OXR5bjFmam5iU1JBek5RUEVjUHdMZmREa0E5MUNQS0pSSVhIeGVVaVFkVHJnTEloRQ?oc=5",
+  "date": "2026-12-08",
+  "summary": "Siemens Industrial Edge CISA (.gov)"
+ },
+ {
+  "uid": "CBMib0FVX3lxTFBvbU5nRi1fNnRLYXQ1dEV3V0Q2aXh6QU9rRk9YdUJhd19KZF9zRHJkZ3BPY25wWDkzcnJBVFJ1aVBnNGY0ZXJXYWRlRVVIMnNXMnJJSFc5MVZtS2pPRDdxcmpJeUxhM0k5Y2VWeVBGQQ",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Sungrow Logger1000A",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvbU5nRi1fNnRLYXQ1dEV3V0Q2aXh6QU9rRk9YdUJhd19KZF9zRHJkZ3BPY25wWDkzcnJBVFJ1aVBnNGY0ZXJXYWRlRVVIMnNXMnJJSFc5MVZtS2pPRDdxcmpJeUxhM0k5Y2VWeVBGQQ?oc=5",
+  "date": "2026-12-10",
+  "summary": "Sungrow Logger1000A CISA (.gov)"
+ },
+ {
+  "uid": "CBMib0FVX3lxTFAyWGdOblVQNENUNU1FeEZRbzBNV1JoaE9EZ0xMa05KY2ZxWFF3Wkh5eTRrMDFQSTlNMHpJdlZWZlpOVkZ0QXVpcmUtallDNC1YWjBMZFcyc2pxa3VSOU5DbmY4ZmJZLVNHcVR4RFpqNA",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Sunhillo Sureline",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyWGdOblVQNENUNU1FeEZRbzBNV1JoaE9EZ0xMa05KY2ZxWFF3Wkh5eTRrMDFQSTlNMHpJdlZWZlpOVkZ0QXVpcmUtallDNC1YWjBMZFcyc2pxa3VSOU5DbmY4ZmJZLVNHcVR4RFpqNA?oc=5",
+  "date": "2026-12-10",
+  "summary": "Sunhillo Sureline CISA (.gov)"
+ }
+]
