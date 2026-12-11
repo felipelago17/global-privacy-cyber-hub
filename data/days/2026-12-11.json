@@ -1,0 +1,263 @@
+[
+ {
+  "uid": "https://iapp.org/news/a/notes-from-the-iapp-canada-albertas-23andme-decision-and-relational-privacy-risk",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "Notes from the IAPP Canada: Alberta's 23andMe decision and relational privacy risk",
+  "link": "https://iapp.org/news/a/notes-from-the-iapp-canada-albertas-23andme-decision-and-relational-privacy-risk",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "112618 at https://www.eff.org",
+  "source": "EFF Deeplinks",
+  "category": "Privacy & digital rights",
+  "title": "Certbot 5.11.0, Out Now, Strengthens the Web’s Encryption",
+  "link": "https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption",
+  "date": "2026-12-11",
+  "summary": "Last week we wrote about the changes to the security of popular encryption algorithms and how we were prioritizing getting Certbot users onto stronger certificates . On Tuesday, we followed through with the release of Certbot 5.11.0. Starting with this version, most users’ certi…"
+ },
+ {
+  "uid": "112589 at https://www.eff.org",
+  "source": "EFF Deeplinks",
+  "category": "Privacy & digital rights",
+  "title": "The U.S. Combined Federal Campaign Is Back",
+  "link": "https://www.eff.org/deeplinks/2026/12/cfc-back-year",
+  "date": "2026-12-11",
+  "summary": "In a surprise twist, the U.S. Office of Personnel Management (OPM) has brought the Combined Federal Campaign (CFC) back for 2026 . If you are a government employee or retiree, now is the time to make your pledge and support EFF’s mission to protect your rights online. The pledge…"
+ },
+ {
+  "uid": "112607 at https://www.eff.org",
+  "source": "EFF Deeplinks",
+  "category": "Privacy & digital rights",
+  "title": "Congress Can Learn Lessons From a Video Privacy Law Passed in the 1980s",
+  "link": "https://www.eff.org/deeplinks/2026/12/congress-can-learn-lessons-video-privacy-law-passed-1980s",
+  "date": "2026-12-10",
+  "summary": "The 1988 Video Privacy Protection Act (VPPA) was passed long before the modern internet, but it should serve as a model for a future comprehensive consumer privacy law to protect all personal data. The VPPA Protects the Privacy of Videos You Watch The VPPA is not perfect. But ev…"
+ },
+ {
+  "uid": "https://cybersecuritynews.com/?p=182366",
+  "source": "Cyber Security News",
+  "category": "Cyber incidents & threat intel",
+  "title": "GitHub Confirms Hackers Stole 4,300 Internal Repos and Customer Information",
+  "link": "https://cybersecuritynews.com/github-data-breach-customer/",
+  "date": "2026-12-11",
+  "summary": "GitHub confirmed that an attacker copied approximately 4,300 private repositories owned by the company in May 2026. Some of those repositories held customer information, including names and business contact details. GitHub said it found no evidence that the attacker accessed cus…"
+ },
+ {
+  "uid": "https://cybersecuritynews.com/?p=182264",
+  "source": "Cyber Security News",
+  "category": "Cyber incidents & threat intel",
+  "title": "Powerful Spyware Hacked Thai Opposition Leader’s iPhone and Was Built to Survive Updates",
+  "link": "https://cybersecuritynews.com/powerful-spyware/",
+  "date": "2026-12-11",
+  "summary": "Paragon spyware repeatedly compromised the iPhone of Thai opposition leader Natthaphong Ruengpanyawut during his 2026 campaign for prime minister and in the months that followed. The commercial surveillance tool was configured to keep some functions running after the phone resta…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=215314",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "GitLab 19.2 Adds Hidden Prompt Injection Instructions to Every Self-Hosted Instance",
+  "link": "https://gbhackers.com/gitlab-19-2-adds-hidden-prompt-injection-instructions/",
+  "date": "2026-12-11",
+  "summary": "GitLab 19.2 introduced a hidden block of instructions on work item pages that can steer AI coding agents toward repository files and GitLab’s command-line tool. The block ships by default on self-managed instances and remains present when GitLab Duo is disabled, according to a D…"
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51403",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "GitHub Confirms Customer Data Stolen in May Cyberattack",
+  "link": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+  "date": "2026-12-11",
+  "summary": "A third-party review found names, business contacts and account details in some of the 4,300 internal repositories copied by hackers. The post GitHub Confirms Customer Data Stolen in May Cyberattack appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51394",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Avant Data Breach Impacts Close to 11 Million People",
+  "link": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+  "date": "2026-12-11",
+  "summary": "With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026. The post Avant Data Breach Impacts Close to 11 Million People appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+  "source": "Simon Willison",
+  "category": "AI & agent security",
+  "title": "Unpatched critical vulnerabilities in orjson",
+  "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+  "date": "2026-12-11",
+  "summary": "Unpatched critical vulnerabilities in orjson Trail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. If you use it to handle JSON from untrusted sources (a very common use case …"
+ },
+ {
+  "uid": "169272fr",
+  "source": "CNIL",
+  "category": "EU data protection",
+  "title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
+  "link": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
+  "date": "2026-12-11",
+  "summary": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences importantes pour une personne. Cette FAQ vous aide à déterminer si …"
+ },
+ {
+  "uid": "CBMihgFBVV95cUxNODlaUUFpcFhlRFdkaDBkelk2TENDMEJ3WjJZazVsd2ZyUzR5ajNUa052UEpsZjNWZGd4Ykh3NTZvZEtWM1VyRG41NDM0MEc1dFpkRy0tT1BSR1NRcHoxWG1HX1B0cUxLdUFJSDZ1VkVaQ015Wk1DTXlQQjVaYkZiVDdnVVpXdw",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "Firewall - Cybersecurity Market Analysis",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNODlaUUFpcFhlRFdkaDBkelk2TENDMEJ3WjJZazVsd2ZyUzR5ajNUa052UEpsZjNWZGd4Ykh3NTZvZEtWM1VyRG41NDM0MEc1dFpkRy0tT1BSR1NRcHoxWG1HX1B0cUxLdUFJSDZ1VkVaQ015Wk1DTXlQQjVaYkZiVDdnVVpXdw?oc=5",
+  "date": "2026-12-10",
+  "summary": "Firewall - Cybersecurity Market Analysis ENISA"
+ },
+ {
+  "uid": "CBMiiAFBVV95cUxOWGp3Q2Zabm9nTDhUb25zX2dZSVZOWldjSUFob0lQZkJOdlUwQXdXVHQwZ1VnUWo2d182aGRBYS14cXJidTZjT1VOY2JuMEJ2UEIzOFotcGlOT2NZZFZ3NzBwaWdxRDVpV3RQaFpiazc1T0JBa1oxekpNRDFWQ2pEZFJ1VVZYcnli",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "Firewall",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWGp3Q2Zabm9nTDhUb25zX2dZSVZOWldjSUFob0lQZkJOdlUwQXdXVHQwZ1VnUWo2d182aGRBYS14cXJidTZjT1VOY2JuMEJ2UEIzOFotcGlOT2NZZFZ3NzBwaWdxRDVpV3RQaFpiazc1T0JBa1oxekpNRDFWQ2pEZFJ1VVZYcnli?oc=5",
+  "date": "2026-12-10",
+  "summary": "Firewall ENISA"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFBMcFdKelZROUZ0UVVZUm9NVDhfM1FiZzNIeDV2RFplWkdRRHQ1RFJNeERFUjg4NlZ6V3FOVGdvNjFPUGF3ZV9XckxWTXdmYmtrMnJXbTEwaWM",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "CLAIRE ADAMS TOTAL HEALTH LTD",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMcFdKelZROUZ0UVVZUm9NVDhfM1FiZzNIeDV2RFplWkdRRHQ1RFJNeERFUjg4NlZ6V3FOVGdvNjFPUGF3ZV9XckxWTXdmYmtrMnJXbTEwaWM?oc=5",
+  "date": "2026-12-10",
+  "summary": "CLAIRE ADAMS TOTAL HEALTH LTD ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE1WaS0yb0syOGM0dS1ib01aX1Rnejh3RHpqTWRoNUtoelFjN1ROYWlMNEc2RGtwZGttbG1nYllIN1dpaWgyQmJ4bE55SFdSQWxtVlp2M1ljLV8",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Al-Vow Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1WaS0yb0syOGM0dS1ib01aX1Rnejh3RHpqTWRoNUtoelFjN1ROYWlMNEc2RGtwZGttbG1nYllIN1dpaWgyQmJ4bE55SFdSQWxtVlp2M1ljLV8?oc=5",
+  "date": "2026-12-10",
+  "summary": "Al-Vow Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE9SbTRQbGNLelYyWVdmc0lLUXVIbU45WkpVd1N1dXNZaXp4aW1Dc1lxYnlZTDc3TzlpQTNxMTFYVkstSTNfZHBjYTRjZ2JGSFRJejFWMEpmVHY",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Linsbury Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SbTRQbGNLelYyWVdmc0lLUXVIbU45WkpVd1N1dXNZaXp4aW1Dc1lxYnlZTDc3TzlpQTNxMTFYVkstSTNfZHBjYTRjZ2JGSFRJejFWMEpmVHY?oc=5",
+  "date": "2026-12-10",
+  "summary": "Linsbury Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE0xXzBQS0F3Y0tRVkJoRmFyVUVlanZqT0NXVnRUZkN0c19WcGhSQ0doWkJMYTFJbkhpeGx3N2xKUlRITElhbHFyRDdNVDdncjZONTdyT1Ftd0k",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Manvik Plant & Hire Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xXzBQS0F3Y0tRVkJoRmFyVUVlanZqT0NXVnRUZkN0c19WcGhSQ0doWkJMYTFJbkhpeGx3N2xKUlRITElhbHFyRDdNVDdncjZONTdyT1Ftd0k?oc=5",
+  "date": "2026-12-10",
+  "summary": "Manvik Plant & Hire Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFB6c3Ezamc5OVUtSWo4MnhDQkpQMkhEV3FsQUNGZzZCOVpab0h3ODludGFvdi1ZcVlFX085WFdPQTVSNG83eE5jcEZfNmNrMG5PNGtMbnhLYUc",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Ws Brokers Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6c3Ezamc5OVUtSWo4MnhDQkpQMkhEV3FsQUNGZzZCOVpab0h3ODludGFvdi1ZcVlFX085WFdPQTVSNG83eE5jcEZfNmNrMG5PNGtMbnhLYUc?oc=5",
+  "date": "2026-12-11",
+  "summary": "Ws Brokers Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFBWZVNOcGFoNEVhdVlrdHFoMFNKZUhaN1lwTE9EWV9uLVlWdGFTUTY3WHNTdGNIajNJN24tdW5JaVBPcmFjekczMml1aFZIYTFOa1BfX1lQX3Q",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Truro Physiotherapy Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWZVNOcGFoNEVhdVlrdHFoMFNKZUhaN1lwTE9EWV9uLVlWdGFTUTY3WHNTdGNIajNJN24tdW5JaVBPcmFjekczMml1aFZIYTFOa1BfX1lQX3Q?oc=5",
+  "date": "2026-12-10",
+  "summary": "Truro Physiotherapy Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE1QRmJPNDlLUUZmeFRsOUtKNzVvdVlIdjI3cEd0eU9remV4a3hKZjdneGhQX1NpSEZPc2VqNUkwYjJhWXZzazdBeUwwdndzU1NtTXpqVnctbTE",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Rite Torc Services Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QRmJPNDlLUUZmeFRsOUtKNzVvdVlIdjI3cEd0eU9remV4a3hKZjdneGhQX1NpSEZPc2VqNUkwYjJhWXZzazdBeUwwdndzU1NtTXpqVnctbTE?oc=5",
+  "date": "2026-12-10",
+  "summary": "Rite Torc Services Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE52bTRwLXphM3VVay05V3lHbFNJLTlSNk1qUUFOSmhZQmdya0ZXb3E5REV2SW11QXp5dWlsY29Ea0hMM3o3eklhaXpWeE1iNV9zS3JiaWIySHo",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Valoris Business Mediation Group Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52bTRwLXphM3VVay05V3lHbFNJLTlSNk1qUUFOSmhZQmdya0ZXb3E5REV2SW11QXp5dWlsY29Ea0hMM3o3eklhaXpWeE1iNV9zS3JiaWIySHo?oc=5",
+  "date": "2026-12-10",
+  "summary": "Valoris Business Mediation Group Ltd ICO"
+ },
+ {
+  "uid": "CBMi0wFBVV95cUxNS3BWeHA3aHVtWTFYdEFxU1BiSGtxdjB1LXVQSHlMSW5jNDRkY2pmaGVBcG56Vk5hOTJERFRrQ2ZNOEpFdlpNc0dNZzJ4TVNEb1RGYXlUMHVJLVVlOVJCSmZCckxHWWllcXRhV3Vxeko3Z1dXcF81dGRwWWQzbWNwc1dpMFRFM3l2ZjBfOUVWU01tUDVWdjBiTmZvNkVmd3lvTTNFNzJFaGNWMWNrYlNEbjJMRnhyYWpRcF9vUU1jTm15WE9vR1pBelVMWEZEYWRCMVpR",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS3BWeHA3aHVtWTFYdEFxU1BiSGtxdjB1LXVQSHlMSW5jNDRkY2pmaGVBcG56Vk5hOTJERFRrQ2ZNOEpFdlpNc0dNZzJ4TVNEb1RGYXlUMHVJLVVlOVJCSmZCckxHWWllcXRhV3Vxeko3Z1dXcF81dGRwWWQzbWNwc1dpMFRFM3l2ZjBfOUVWU01tUDVWdjBiTmZvNkVmd3lvTTNFNzJFaGNWMWNrYlNEbjJMRnhyYWpRcF9vUU1jTm15WE9vR1pBelVMWEZEYWRCMVpR?oc=5",
+  "date": "2026-12-11",
+  "summary": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching CISA (.gov)"
+ },
+ {
+  "uid": "CBMiqAFBVV95cUxQdWlta2hIY3RTd3dueEY5YWQ3S1NYelMtS0ljcTFYMWxPNFFQOHdaVWVsQXcxZXpVem93N1paX0pha3h6X1hPcWEyb295WXdGM0dGOTdmdF9GNGFPOVA0Rzh1NXFVU1d3dWpFcEo4bHBCMnhOampTeVNQS2hBb29jR200UlJUU2FjZVQ3R0hZeEQ1dGpyMTdoZWg3aEk3UWc5YXFUd1lFVHM",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdWlta2hIY3RTd3dueEY5YWQ3S1NYelMtS0ljcTFYMWxPNFFQOHdaVWVsQXcxZXpVem93N1paX0pha3h6X1hPcWEyb295WXdGM0dGOTdmdF9GNGFPOVA0Rzh1NXFVU1d3dWpFcEo4bHBCMnhOampTeVNQS2hBb29jR200UlJUU2FjZVQ3R0hZeEQ1dGpyMTdoZWg3aEk3UWc5YXFUd1lFVHM?oc=5",
+  "date": "2026-12-10",
+  "summary": "CISA Adds Four Known Exploited Vulnerabilities to Catalog CISA (.gov)"
+ },
+ {
+  "uid": "CBMib0FVX3lxTE5KM3g0QmZLSEV2b0R4Wl8weE4tQkxILTlaVnA3QVNEeGhNLUdGa3ltSHAwb3RHdDkwUWQ0dldyMXVidS1mWklNUnhqM1BTdmVFVm51WEd5OUxyY2xUQUp0RDFFcnJRZV9YaF9LR3RGZw",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KM3g0QmZLSEV2b0R4Wl8weE4tQkxILTlaVnA3QVNEeGhNLUdGa3ltSHAwb3RHdDkwUWQ0dldyMXVidS1mWklNUnhqM1BTdmVFVm51WEd5OUxyY2xUQUp0RDFFcnJRZV9YaF9LR3RGZw?oc=5",
+  "date": "2026-12-10",
+  "summary": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition CISA (.gov)"
+ },
+ {
+  "uid": "CBMie0FVX3lxTE1JbWRqZnVqS2tBTEc1emx5RVVHWktRSlZiTHowal9nWmlLaGFvTzc2TV9sVGhQV0VTWU1wcnZQdlowOE5oc1R3NnE1R1EtaXg5c1JZcDNhZUZMTGVXSW0yTkE3TU9VM0JUbFAxQjFEXzN0dFRQeGQ4VGlQRQ",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JbWRqZnVqS2tBTEc1emx5RVVHWktRSlZiTHowal9nWmlLaGFvTzc2TV9sVGhQV0VTWU1wcnZQdlowOE5oc1R3NnE1R1EtaXg5c1JZcDNhZUZMTGVXSW0yTkE3TU9VM0JUbFAxQjFEXzN0dFRQeGQ4VGlQRQ?oc=5",
+  "date": "2026-12-10",
+  "summary": "Mindray TE5, TE7, TE7 Max Ultrasound Machines CISA (.gov)"
+ },
+ {
+  "uid": "CBMipAFBVV95cUxNakV2T2xVdHJRVTZ5cHFiZlQ0MXd5dTZHTEhaZ09xWGtMQnBBQUp4VGlpQk9KTFBQMWdPZUtWYzRUMjV0clVOWEFpeUx0NTBtay13ZmZVY3k3N194bE9SUUo4d0huTC0xSkU0ZGRKSFdkQnVrODFDMm1CeWttYWpzT3l0SXpaZDJRb0pMcWVZeXhjMk83VGlnd0Y5cVhrUGRLbDFBSg",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNakV2T2xVdHJRVTZ5cHFiZlQ0MXd5dTZHTEhaZ09xWGtMQnBBQUp4VGlpQk9KTFBQMWdPZUtWYzRUMjV0clVOWEFpeUx0NTBtay13ZmZVY3k3N194bE9SUUo4d0huTC0xSkU0ZGRKSFdkQnVrODFDMm1CeWttYWpzT3l0SXpaZDJRb0pMcWVZeXhjMk83VGlnd0Y5cVhrUGRLbDFBSg?oc=5",
+  "date": "2026-12-11",
+  "summary": "CISA Adds One Known Exploited Vulnerability to Catalog CISA (.gov)"
+ },
+ {
+  "uid": "CBMib0FVX3lxTE5fNFF3RzJZeXNJb2VFNG1Sdk93WXc1Tkk2VVg5UTNkc2pIVVVCekdLVXI2cUt1VTBua3kzZmlDbnM3VUM5Qlh4c0JxTncxMU9lVXM1eGZYckJzMlk5TldXYmlFSWw1Nm0xVXNiOS0zNA",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Dynon SkyView HDX EFIS",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fNFF3RzJZeXNJb2VFNG1Sdk93WXc1Tkk2VVg5UTNkc2pIVVVCekdLVXI2cUt1VTBua3kzZmlDbnM3VUM5Qlh4c0JxTncxMU9lVXM1eGZYckJzMlk5TldXYmlFSWw1Nm0xVXNiOS0zNA?oc=5",
+  "date": "2026-12-10",
+  "summary": "Dynon SkyView HDX EFIS CISA (.gov)"
+ },
+ {
+  "uid": "CBMi_AFBVV95cUxQVXd6X1RSSnRSeC1xU1JadlFrTmJyVzI4b0NLZkVUUm9ZRC1fdGtSSGFPcUNXSFRRcnl4TFZFS1QzZGc1TEpwT05GZkd4NEtaaE5SN2xRSXp6elRhTnhJOGN2UU9pdVQ3NGhlLXhMSm0xR3o2SnByOWJJSjdDY28xR3VHMkF4cVpCWHhLYVF2NkVLRVhKTkF1VG5OVGdIT0pHNFVneWVHd3d3dW1EbHBlTmpUX204dzZJbS1ndGwxTHI1cXZXUDRWSW9WQ3hDZjdUb2IydWFudzZfT2VMV3pDNllOYVlWaU1SY2h1QXZrR2EzOTFENmEzTHhUU0o",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Known Exploited Vulnerabilities Catalog",
+  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQVXd6X1RSSnRSeC1xU1JadlFrTmJyVzI4b0NLZkVUUm9ZRC1fdGtSSGFPcUNXSFRRcnl4TFZFS1QzZGc1TEpwT05GZkd4NEtaaE5SN2xRSXp6elRhTnhJOGN2UU9pdVQ3NGhlLXhMSm0xR3o2SnByOWJJSjdDY28xR3VHMkF4cVpCWHhLYVF2NkVLRVhKTkF1VG5OVGdIT0pHNFVneWVHd3d3dW1EbHBlTmpUX204dzZJbS1ndGwxTHI1cXZXUDRWSW9WQ3hDZjdUb2IydWFudzZfT2VMV3pDNllOYVlWaU1SY2h1QXZrR2EzOTFENmEzTHhUU0o?oc=5",
+  "date": "2026-12-10",
+  "summary": "Known Exploited Vulnerabilities Catalog CISA (.gov)"
+ },
+ {
+  "uid": "CBMigwFBVV95cUxQMC1zNk5OT3FwcXFXTkFQMTZvS0xhZy1XQWJFRk9IMU9LNnVYeldGTGwxZlRpUlQ4azlyT3ZmYmV3emxKRG9sZzhWWGlvenk5Wm9wTmhwV0U4N2VmY2RuRXhkMTM0THR5ekwzajhjMDVPc2Q5YlRtWmdyT0hpTkI2TUl3aw",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Bomb Threat Guide",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMC1zNk5OT3FwcXFXTkFQMTZvS0xhZy1XQWJFRk9IMU9LNnVYeldGTGwxZlRpUlQ4azlyT3ZmYmV3emxKRG9sZzhWWGlvenk5Wm9wTmhwV0U4N2VmY2RuRXhkMTM0THR5ekwzajhjMDVPc2Q5YlRtWmdyT0hpTkI2TUl3aw?oc=5",
+  "date": "2026-12-10",
+  "summary": "Bomb Threat Guide CISA (.gov)"
+ }
+]
