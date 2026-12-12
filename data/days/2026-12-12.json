@@ -1,0 +1,137 @@
+[
+ {
+  "uid": "https://gbhackers.com/?p=215481",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "HashiCorp Confirms Terraform Cloud Security Breach, Suspends Services as Customers Impacted",
+  "link": "https://gbhackers.com/hashicorp-confirms-terraform-cloud-security-breach/",
+  "date": "2026-12-12",
+  "summary": "HashiCorp confirmed that unauthorized access to HCP Terraform, formerly Terraform Cloud, affected a small subset of customers and that it notified them directly. In its December 11 update at 18:25 UTC, the company said the hosted infrastructure automation service remained suspen…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=215474",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Hackers Weaponize ARTEX AI Framework to Breach Organizations in Under 4 Minutes",
+  "link": "https://gbhackers.com/weaponize-artex-ai-framework/",
+  "date": "2026-12-12",
+  "summary": "Threat actors are weaponizing ARTEX, an open-source, multi-agent framework originally built for penetration testing, to accelerate intrusions. In its December 9 analysis, CrowdStrike said responders observed initial access in under four minutes in some agentic intrusion cases. I…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=215433",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Ryanair Data Breach Exposes Personal and Booking Details of 500,000 Passengers",
+  "link": "https://gbhackers.com/ryanair-data-breach/",
+  "date": "2026-12-12",
+  "summary": "Ryanair confirmed on Friday, December 11, 2026, that a breach at third-party payment service provider APEXX exposed personal data belonging to approximately 500,000 passengers. The affected records included passenger names, contact details, and booking reference numbers. Ryanair…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=215427",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Deloitte Data Breach Exposes Sensitive US Employee Payroll Information",
+  "link": "https://gbhackers.com/deloitte-data-breach/",
+  "date": "2026-12-12",
+  "summary": "Deloitte confirmed on December 11 that an unauthorized third party accessed internal data linked to US employee payroll records, exposing personal information about some staff. The accounting and consulting firm said the incident did not affect clients or client systems. Deloitt…"
+ },
+ {
+  "uid": "https://www.microsoft.com/en-us/security/blog/?p=151381",
+  "source": "Microsoft Security Blog",
+  "category": "Vendor threat research",
+  "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+  "date": "2026-12-12",
+  "summary": "Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI …"
+ },
+ {
+  "uid": "CBMiygFBVV95cUxNZmxpMHRhN1RodzI3TGlTQmRBVFlpa2g1WGZXb2s3ckQ0cW4ybnBhRWhTcmFzRGowaTVMWmJuUDV1Q3NGX0pMcERGTEtYTkJEUTRRZ3pjMzZmcFRRaUI2TmFTUzIweFNKcHJpbDZ6VzZpVnBKSlUxT19WVGNNUm9nQUhZaW5ram9wQjk2UVhwT0t3R1FpSGJSaFVwc2dYelBBeHQwUGg3SUFmckFUZVpTVmtmaE9haHRFbDhBaG81WmtDVUlTb1NJNHlR",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "Product cybersecurity: Making CRA a reality",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmxpMHRhN1RodzI3TGlTQmRBVFlpa2g1WGZXb2s3ckQ0cW4ybnBhRWhTcmFzRGowaTVMWmJuUDV1Q3NGX0pMcERGTEtYTkJEUTRRZ3pjMzZmcFRRaUI2TmFTUzIweFNKcHJpbDZ6VzZpVnBKSlUxT19WVGNNUm9nQUhZaW5ram9wQjk2UVhwT0t3R1FpSGJSaFVwc2dYelBBeHQwUGg3SUFmckFUZVpTVmtmaE9haHRFbDhBaG81WmtDVUlTb1NJNHlR?oc=5",
+  "date": "2026-12-11",
+  "summary": "Product cybersecurity: Making CRA a reality ENISA"
+ },
+ {
+  "uid": "CBMi4gFBVV95cUxPOE5ZR1Z6XzlHZDRScXJKaDhUcDZoM3l6NTRaOGlkbVF0RUVqVm53SXcwNnRZRGU5OWVpMXgxZi0zYVdoWVkyX0Q4S1V5c2xsRmVBQkNlcWdOb0lSNnFreTNXMTlvN09lNVJmOUNsZW9KcEVMajl1czlMUXlyZjVhVC11a1dZaTNFN3VPRTVFZ2ZOUGxiSjh4N0NjbnNHUDNNVnI0NzhURGNybEVKbjh5eG5mU1dEOHA0R2w1YzNvSVBWMDBNdG80U1IyMGM1VXlMM2M5TU5POTlRYVR1ZkJ4Z2xR",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "- ENISA",
+  "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOE5ZR1Z6XzlHZDRScXJKaDhUcDZoM3l6NTRaOGlkbVF0RUVqVm53SXcwNnRZRGU5OWVpMXgxZi0zYVdoWVkyX0Q4S1V5c2xsRmVBQkNlcWdOb0lSNnFreTNXMTlvN09lNVJmOUNsZW9KcEVMajl1czlMUXlyZjVhVC11a1dZaTNFN3VPRTVFZ2ZOUGxiSjh4N0NjbnNHUDNNVnI0NzhURGNybEVKbjh5eG5mU1dEOHA0R2w1YzNvSVBWMDBNdG80U1IyMGM1VXlMM2M5TU5POTlRYVR1ZkJ4Z2xR?oc=5",
+  "date": "2026-12-11",
+  "summary": "ENISA"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFAya2tpc0dhRnRSQWxmbk5VeW1kTDNNUDhyOHc1NWNHcU1UdzJZMGNzU1lPUzNQT1NzOS1sM2ZlX1RlMWxMUDIzVmFfdG9xVG1UbG41UHlLZms",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Complex Care Professionals Academy Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAya2tpc0dhRnRSQWxmbk5VeW1kTDNNUDhyOHc1NWNHcU1UdzJZMGNzU1lPUzNQT1NzOS1sM2ZlX1RlMWxMUDIzVmFfdG9xVG1UbG41UHlLZms?oc=5",
+  "date": "2026-12-11",
+  "summary": "Complex Care Professionals Academy Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFBhYnc5RGZyMUp2UnNCS25ZelNsbjV0WXJOY0phM2RQVDlCdG9xbVlKOE5jRThCSU9NSGlKOUpTSS1HbmN1UHd4c3R0VXd4Y2twN0hXcW12NzQ",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "SLM SERVICES LIMITED",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhYnc5RGZyMUp2UnNCS25ZelNsbjV0WXJOY0phM2RQVDlCdG9xbVlKOE5jRThCSU9NSGlKOUpTSS1HbmN1UHd4c3R0VXd4Y2twN0hXcW12NzQ?oc=5",
+  "date": "2026-12-11",
+  "summary": "SLM SERVICES LIMITED ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFA4M3FJMjc5VmktWTl0UDZRVVJJTmFRSFFEMkVYdG1iTlprZ0xFMDBZaWdpdlE2dGhmMkJLWVFuUS1RUzZGdDFxQkFhR0tRWjNXZ2ZMUjRrQTI",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Guilford Street Laboratories Services Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4M3FJMjc5VmktWTl0UDZRVVJJTmFRSFFEMkVYdG1iTlprZ0xFMDBZaWdpdlE2dGhmMkJLWVFuUS1RUzZGdDFxQkFhR0tRWjNXZ2ZMUjRrQTI?oc=5",
+  "date": "2026-12-11",
+  "summary": "Guilford Street Laboratories Services Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE5ZeFdLYlhlZ0RPeW90OUZ5NDdfeWxsRUl1Q1EtTzdPLXY2VUpwbnVaalgxdEx5bHNTTWl3aE0yUnpNSERDcGFROUt5U2pDenFYc3FVN1E0Um4",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "VAPABLE LTD",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZeFdLYlhlZ0RPeW90OUZ5NDdfeWxsRUl1Q1EtTzdPLXY2VUpwbnVaalgxdEx5bHNTTWl3aE0yUnpNSERDcGFROUt5U2pDenFYc3FVN1E0Um4?oc=5",
+  "date": "2026-12-11",
+  "summary": "VAPABLE LTD ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE52eG5BRW9xc3I5a2V3VEZzejhRQ0FMcWhpd0F1X0o1Ml9GbVlwRE5CcktaN1R0M2pyNFA2a0Rqem1zWVE1czhsUTBKaVBHUkEwbkJHUHRxeU4",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "LABYRINTH LABORATORY GROUP LIMITED",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52eG5BRW9xc3I5a2V3VEZzejhRQ0FMcWhpd0F1X0o1Ml9GbVlwRE5CcktaN1R0M2pyNFA2a0Rqem1zWVE1czhsUTBKaVBHUkEwbkJHUHRxeU4?oc=5",
+  "date": "2026-12-11",
+  "summary": "LABYRINTH LABORATORY GROUP LIMITED ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE93Y09BZXI0dWE1N0FINGhDdHZobnQ3TEg4V3RtNXcxaEpmdU5wdW5Fb3UzNW1wb2J3Zkw1OGRTVWhZYXMwOW5UcG1qN3FIcTBTTk43SHJyc0E",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Stamford Brook Pre-School Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93Y09BZXI0dWE1N0FINGhDdHZobnQ3TEg4V3RtNXcxaEpmdU5wdW5Fb3UzNW1wb2J3Zkw1OGRTVWhZYXMwOW5UcG1qN3FIcTBTTk43SHJyc0E?oc=5",
+  "date": "2026-12-12",
+  "summary": "Stamford Brook Pre-School Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFBTZVlmMFk5amFMckE4ZGdNaFZwXzFoRnFtcXVaa3cxbjhReHZhZXQ2bnBCSFZxR19RT3B2UExqekJteXJNNjk1aGU1VDNjdmhiVzVEWnNSU0g",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Personal Finance Tools Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTZVlmMFk5amFMckE4ZGdNaFZwXzFoRnFtcXVaa3cxbjhReHZhZXQ2bnBCSFZxR19RT3B2UExqekJteXJNNjk1aGU1VDNjdmhiVzVEWnNSU0g?oc=5",
+  "date": "2026-12-11",
+  "summary": "Personal Finance Tools Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFBzdEItcFB3djR3Q1d5OTM5SGVmXzF5cnV6SDFUdFFuSXloQkFMTi1JN1dab2lCZkVHTDZVZ1lzaGJfTktVdEtDWkVMMnVUQzJubGNoMGRWV0c",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Rms Care Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzdEItcFB3djR3Q1d5OTM5SGVmXzF5cnV6SDFUdFFuSXloQkFMTi1JN1dab2lCZkVHTDZVZ1lzaGJfTktVdEtDWkVMMnVUQzJubGNoMGRWV0c?oc=5",
+  "date": "2026-12-11",
+  "summary": "Rms Care Limited ICO"
+ }
+]
