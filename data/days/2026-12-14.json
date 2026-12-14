@@ -1,0 +1,272 @@
+[
+ {
+  "uid": "https://iapp.org/news/a/us-house-subcommittee-hearing-foreshadows-2027-policy-debates-on-major-ai-cybersecurity-needs",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "US House subcommittee hearing foreshadows 2027 policy debates on major AI, cybersecurity needs",
+  "link": "https://iapp.org/news/a/us-house-subcommittee-hearing-foreshadows-2027-policy-debates-on-major-ai-cybersecurity-needs",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://fpf.org/?p=251660",
+  "source": "Future of Privacy Forum",
+  "category": "Privacy & AI governance",
+  "title": "Emergent Aging, Caregiving, and AgeTech Data Protection and AI Legislation in 2026",
+  "link": "https://fpf.org/blog/emergent-aging-caregiving-and-agetech-data-protection-and-ai-legislation-in-2026/",
+  "date": "2026-12-14",
+  "summary": "As the U.S. population ages, federal lawmakers are beginning to explore how policy should respond to the complexities of the modern care economy. While individual legislative proposals often capture headlines, they are better understood as part of an emerging area of bipartisan …"
+ },
+ {
+  "uid": "https://fpf.org/?p=251657",
+  "source": "Future of Privacy Forum",
+  "category": "Privacy & AI governance",
+  "title": "Legislative Restrictions for Chatbots in Mental Health Treatment Contexts",
+  "link": "https://fpf.org/blog/legislative-restrictions-for-chatbots-in-mental-health-treatment-contexts/",
+  "date": "2026-12-14",
+  "summary": "This article discusses mental health, self-harm, and suicidal ideation, which may be distressing for some readers. If you or someone you know is struggling, help is available. You can call or text the Suicide & Crisis Lifeline at 988 or visit 988 Lifeline for free, confidential,…"
+ },
+ {
+  "uid": "112617 at https://www.eff.org",
+  "source": "EFF Deeplinks",
+  "category": "Privacy & digital rights",
+  "title": "Why Did the Cop Search the Flock ALPR Data? \"Because.\"",
+  "link": "https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because",
+  "date": "2026-12-14",
+  "summary": "\"BECAUSE.\" That's the one-word reason a San Joaquin County deputy sheriff cited to justify 28 searches of automated license plate reader (ALPR) data through the Flock network in 2025. The deputy ran six other searches using the misspelling \"becasue.\" When a cop searches Flock AL…"
+ },
+ {
+  "uid": "112616 at https://www.eff.org",
+  "source": "EFF Deeplinks",
+  "category": "Privacy & digital rights",
+  "title": "EFF Launches Tool to Help People Take Control of AI",
+  "link": "https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai",
+  "date": "2026-12-14",
+  "summary": "New Browser Extension Provides the Power of Choice Over AI Search Summaries SAN FRANCISCO – The Electronic Frontier Foundation (EFF) today introduced “ Just the Links ,” a free, simple browser extension that gives people control over whether they see AI search summaries. “Just t…"
+ },
+ {
+  "uid": "112615 at https://www.eff.org",
+  "source": "EFF Deeplinks",
+  "category": "Privacy & digital rights",
+  "title": "Just the Links: Giving You Control Over AI Overviews",
+  "link": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews",
+  "date": "2026-12-14",
+  "summary": "You deserve to use search on your own terms. Today, EFF is launching Just the Links - a free browser extension that puts you in control of your search results by blocking AI Overviews on Google and Bing. Install Now Take back control of Your search Your Browser, Your Choice AI s…"
+ },
+ {
+  "uid": "https://cybersecuritynews.com/?p=183486",
+  "source": "Cyber Security News",
+  "category": "Cyber incidents & threat intel",
+  "title": "AI-Powered Hackers Breach NASA and US Government Agencies Through Microsoft IIS Flaw",
+  "link": "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/",
+  "date": "2026-12-14",
+  "summary": "Hackers using an AI-powered hacking tool have broken into dozens of U.S. government servers, including systems tied to NASA, the Department of Energy, and the U.S. Patent Office, by exploiting a critical flaw in Microsoft’s web server software. The wave of attacks began within h…"
+ },
+ {
+  "uid": "https://cybersecuritynews.com/?p=183226",
+  "source": "Cyber Security News",
+  "category": "Cyber incidents & threat intel",
+  "title": "AI Hackers Target Cloud Credentials Across 3 Companies as 240 Linked Domains Emerge",
+  "link": "https://cybersecuritynews.com/ai-hackers/",
+  "date": "2026-12-14",
+  "summary": "An attacker used an autonomous AI agent to hunt for Amazon Bedrock credentials at Perplexity and two other companies, according to records recovered from an exposed server. A follow-up investigation mapped more than 240 similarly named domains that shared a hosting setup with tw…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=215889",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Hackers Use Autonomous AI Agents to Target Cloud Credentials Across Multiple Companies",
+  "link": "https://gbhackers.com/autonomous-ai-agents/",
+  "date": "2026-12-14",
+  "summary": "An autonomous AI agent campaign spent two weeks hunting for Amazon Bedrock credentials. Perplexity disclosed it on 2 December 2026. The attacker used the open-source Cairn framework and, according to Perplexity, reached no internal services, customer data, or platform secrets. S…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=215874",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Etherscan Servers Hacked by Exploiting NemesIIS and IIS2Bleed Vulnerabilities",
+  "link": "https://gbhackers.com/etherscan-servers-hacked-by-exploiting-nemesiis/",
+  "date": "2026-12-14",
+  "summary": "Etherscan has identified exploitation on some of its servers after reviewing its infrastructure in light of two recently disclosed vulnerabilities affecting Microsoft ASP.NET and Internet Information Services. Etherscan provided this information in a notice dated December 14. Th…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=215857",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "UK Blames Russia’s FSB Hackers for Cyberattack Targeting Critical Energy Infrastructure",
+  "link": "https://gbhackers.com/uk-blames-russias-fsb-hackers-for-cyberattack/",
+  "date": "2026-12-14",
+  "summary": "The United Kingdom has stated that Russia’s Federal Security Service was “almost certainly” responsible for a cyberattack on the British energy sector in June 2026. Prime Minister Andy Burnham attributed this operation to the FSB’s Center 16, which the UK government has since sa…"
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51465",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents",
+  "link": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/",
+  "date": "2026-12-14",
+  "summary": "The company has observed an increase in AI-assisted intrusion attempts but has not specifically attributed the incidents to AI. The post Medical Imaging Giant RadNet Discloses Multiple Cybersecurity Incidents appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51457",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "MedCom Solutions Data Breach Affects 500,000 People",
+  "link": "https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/",
+  "date": "2026-12-14",
+  "summary": "Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider. The post MedCom Solutions Data Breach Affects 500,000 People appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51455",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Deloitte Notifies US Employees of Payroll Data Breach",
+  "link": "https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/",
+  "date": "2026-12-14",
+  "summary": "In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information. The post Deloitte Notifies US Employees of Payroll Data Breach appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51449",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks",
+  "link": "https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+  "date": "2026-12-14",
+  "summary": "A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS. The post US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+  "source": "Dark Reading",
+  "category": "Cyber incidents & threat intel",
+  "title": "Shai-Hulud Returns, This Time Targeting AI Agents",
+  "link": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+  "date": "2026-12-14",
+  "summary": "A variant of the supply chain worm has surfaced that targets AI coding agent configuration files, with more than 400 repositories across 50 GitHub accounts affected so far."
+ },
+ {
+  "uid": "https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/",
+  "source": "Infosecurity Magazine",
+  "category": "Cyber incidents & threat intel",
+  "title": "UK Blames Russia's FSB For June Cyber-Attack on Energy Sector",
+  "link": "https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/",
+  "date": "2026-12-14",
+  "summary": "Britain sanctioned FSB Centre 16, naming it as the unit behind a June attack on its energy sector"
+ },
+ {
+  "uid": "https://www.infosecurity-magazine.com/news/monash-ivf-data-published/",
+  "source": "Infosecurity Magazine",
+  "category": "Cyber incidents & threat intel",
+  "title": "Monash IVF Patient Data Published Online Following Cyber-Attack",
+  "link": "https://www.infosecurity-magazine.com/news/monash-ivf-data-published/",
+  "date": "2026-12-14",
+  "summary": "The Australian fertility provider has revealed that sensitive medical and financial data of patients was accessed by the threat actors"
+ },
+ {
+  "uid": "https://www.microsoft.com/en-us/security/blog/?p=151401",
+  "source": "Microsoft Security Blog",
+  "category": "Vendor threat research",
+  "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+  "date": "2026-12-14",
+  "summary": "Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender. The post Agentic offens…"
+ },
+ {
+  "uid": "169284fr",
+  "source": "CNIL",
+  "category": "EU data protection",
+  "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
+  "link": "https://www.cnil.fr/fr/conseils-risques-manipulation",
+  "date": "2026-12-14",
+  "summary": "Sur Internet, nos traces, nos habitudes et même nos émotions peuvent être utilisées pour tenter de nous manipuler. Avant de croire, cliquer ou partager, prenons le temps de vérifier. La CNIL et VIGINUM publient 8 conseils pratiques pour faire face à cet enjeu de société."
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE15TXpZYVZBMm9ZZWFUUUtjN2JCbkV0amdoaDlyRXh2TkNGdmRFUWhZUEZzLThhZWVHWmVwM09tNVFhZjBsWVZwdnJWcml2UzNJZS1XdGNuenA",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Masboro Lodge Rtm Company Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15TXpZYVZBMm9ZZWFUUUtjN2JCbkV0amdoaDlyRXh2TkNGdmRFUWhZUEZzLThhZWVHWmVwM09tNVFhZjBsWVZwdnJWcml2UzNJZS1XdGNuenA?oc=5",
+  "date": "2026-12-12",
+  "summary": "Masboro Lodge Rtm Company Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE9sVzAtWHA4VWt5MVBQZlA5bXpiSk5IZzVMLXh5bTh2c296VXBSX1R4VXljSGVuRjVFa1ZvN3ozRlR5Yk54N25nd2NhTWNqOU5KVi0tcjZBSDI",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Hair design ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sVzAtWHA4VWt5MVBQZlA5bXpiSk5IZzVMLXh5bTh2c296VXBSX1R4VXljSGVuRjVFa1ZvN3ozRlR5Yk54N25nd2NhTWNqOU5KVi0tcjZBSDI?oc=5",
+  "date": "2026-12-12",
+  "summary": "Hair design ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE84Smp6d2pDODQ1Wm5PdzZpbGxVc3c3Q092YW1iSGk1MkV3TTZxNko5bU56cGhlYUY5VTQ4Uk5NdEhiY3NUQ2tfcWtZMm9Qa1VSSFRHYVJWVUs",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Trust Security Group Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84Smp6d2pDODQ1Wm5PdzZpbGxVc3c3Q092YW1iSGk1MkV3TTZxNko5bU56cGhlYUY5VTQ4Uk5NdEhiY3NUQ2tfcWtZMm9Qa1VSSFRHYVJWVUs?oc=5",
+  "date": "2026-12-12",
+  "summary": "Trust Security Group Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE41Z0hadU9PY0pMOEFldi1qZ1I3NTJfYzRwMjF5WlVLOUpWblJFVjdvNV9RMnEwNVczSVpyRmozd0N6dmhIQUpyNHo5SjNFOVVhQVNDZVBwZEY",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Santara Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41Z0hadU9PY0pMOEFldi1qZ1I3NTJfYzRwMjF5WlVLOUpWblJFVjdvNV9RMnEwNVczSVpyRmozd0N6dmhIQUpyNHo5SjNFOVVhQVNDZVBwZEY?oc=5",
+  "date": "2026-12-12",
+  "summary": "Santara Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE5FM295RE9pRmxGZHdEQlE0YnZrbFM0ZDNEc0h5VGpmOW80RTNDN2JqV1E5LWkwQmg1TEN4Sl8zMnJ2RnVCODJtaHNtZjR6NDRvdXJWVmw0OGs",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Kanak Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5FM295RE9pRmxGZHdEQlE0YnZrbFM0ZDNEc0h5VGpmOW80RTNDN2JqV1E5LWkwQmg1TEN4Sl8zMnJ2RnVCODJtaHNtZjR6NDRvdXJWVmw0OGs?oc=5",
+  "date": "2026-12-12",
+  "summary": "Kanak Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFA0c2d6WHJTQUN3RUFfVUFUdTFMYjdYbWRHOUFfMENzekxLNmlNYUNCRGxoOURFdG1ObDM1MmtMNEhaeGFLME1VREVKOTB1eV9VTUtKNk00QkM",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "30 Upper Addison Gardens (Management) Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0c2d6WHJTQUN3RUFfVUFUdTFMYjdYbWRHOUFfMENzekxLNmlNYUNCRGxoOURFdG1ObDM1MmtMNEhaeGFLME1VREVKOTB1eV9VTUtKNk00QkM?oc=5",
+  "date": "2026-12-12",
+  "summary": "30 Upper Addison Gardens (Management) Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFA1dWIxcG1TbW1OWHFZOTlMZUhNRHFRTE5YTVBDZjI2ZEVmTWh2cEpjZFJ0d29HbUNudjlBZXNISlprc2ZDRC1QbEdPaUFoME9aZnZjYTc5enM",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "L & L Resourcing Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1dWIxcG1TbW1OWHFZOTlMZUhNRHFRTE5YTVBDZjI2ZEVmTWh2cEpjZFJ0d29HbUNudjlBZXNISlprc2ZDRC1QbEdPaUFoME9aZnZjYTc5enM?oc=5",
+  "date": "2026-12-12",
+  "summary": "L & L Resourcing Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE15eUZ1WllpNV9yTXVhdzBQZm9aQVZoNDc5bFF5SXRqOTJ5TGRpeld2SXZtOUp3eC1pQkVaU1YzUzN2dlN2SWdSd0VHUlQ1bUlsRVNlMVJCTHc",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "INSTALLATION TECHNOLOGY HOLDINGS LIMITED",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15eUZ1WllpNV9yTXVhdzBQZm9aQVZoNDc5bFF5SXRqOTJ5TGRpeld2SXZtOUp3eC1pQkVaU1YzUzN2dlN2SWdSd0VHUlQ1bUlsRVNlMVJCTHc?oc=5",
+  "date": "2026-12-12",
+  "summary": "INSTALLATION TECHNOLOGY HOLDINGS LIMITED ICO"
+ },
+ {
+  "uid": "CBMi0gFBVV95cUxQSzZzbFBlQktQLWl6cGp1WDJGX2x2b0VjNm84VWFZMWpZS0UyaGFNcmtSQ0F3azF0eGpMajZzVTVCWEVLRi1ENDdxSTRCT3V5OERiODlZeTEzcGc2Q09fOXVfLVM4aXI4N1N2OVlzRjdlYWZ2T3hCRTFwYTJBb3Y5TTZVczZadDhJUWVSRmlSWHhBYUxkblh6a1p1OXl3QThvRFJIRWZ0ZG50dDVrSF8yZDBJc3Y5SzE0SGxJb2lxa0J3d3hoemdraGM2U3Y0T2xNa1E",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSzZzbFBlQktQLWl6cGp1WDJGX2x2b0VjNm84VWFZMWpZS0UyaGFNcmtSQ0F3azF0eGpMajZzVTVCWEVLRi1ENDdxSTRCT3V5OERiODlZeTEzcGc2Q09fOXVfLVM4aXI4N1N2OVlzRjdlYWZ2T3hCRTFwYTJBb3Y5TTZVczZadDhJUWVSRmlSWHhBYUxkblh6a1p1OXl3QThvRFJIRWZ0ZG50dDVrSF8yZDBJc3Y5SzE0SGxJb2lxa0J3d3hoemdraGM2U3Y0T2xNa1E?oc=5",
+  "date": "2026-12-14",
+  "summary": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities CISA (.gov)"
+ },
+ {
+  "uid": "CBMipAFBVV95cUxNaG5OTGhkazhUSXZjSkN3ZlNfeVhKaGhMbWNjYThyRVNVNEozXzhYanJBS1BSVzQ0cmxfVUtob2dNZzBZY0xNb0lUQlRwT3RqX1lBU0w5TjJCY0RCT0c2LWhnN1BWWTg5UFJISzdoVmJhaUtWZlN6ZEhfZGdJN2tWajlXTEVhczNzMjJHTnFRQ1ZkT3NkWVV1UHlBcWZTVTN4ZG5aZg",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "News",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaG5OTGhkazhUSXZjSkN3ZlNfeVhKaGhMbWNjYThyRVNVNEozXzhYanJBS1BSVzQ0cmxfVUtob2dNZzBZY0xNb0lUQlRwT3RqX1lBU0w5TjJCY0RCT0c2LWhnN1BWWTg5UFJISzdoVmJhaUtWZlN6ZEhfZGdJN2tWajlXTEVhczNzMjJHTnFRQ1ZkT3NkWVV1UHlBcWZTVTN4ZG5aZg?oc=5",
+  "date": "2026-12-13",
+  "summary": "News CISA (.gov)"
+ }
+]
