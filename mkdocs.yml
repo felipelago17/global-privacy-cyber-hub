@@ -131,6 +131,47 @@ nav:
       - Regulatory map: ai-agents/regulatory-map.md
       - Risk tiering by consequence: ai-agents/risk-tiering.md
       - Insider risk and loss of control: ai-agents/insider-risk-and-loss-of-control.md
+  - Clauses:
+      - Index: clauses/README.md
+      - Security and assurance standards:
+          - NIST CSF 2.0: clauses/nist-csf-2-0.md
+          - ISO/IEC 27001 (2022): clauses/iso-27001-2022.md
+          - SOC 2: clauses/soc-2.md
+          - ISO/IEC 27017: clauses/iso-27017.md
+          - ISO/IEC 27018: clauses/iso-27018.md
+          - ISO/IEC 27701: clauses/iso-27701.md
+          - ISO/IEC 42001: clauses/iso-42001.md
+          - IEC 62443: clauses/iec-62443.md
+          - NIST SP 800-88: clauses/nist-sp-800-88.md
+      - Privacy and data protection:
+          - GDPR Article 28 DPA: clauses/gdpr-article-28.md
+          - UAE PDPL: clauses/uae-pdpl.md
+          - DIFC and ADGM data protection: clauses/difc-adgm-data-protection.md
+          - EU SCCs and UK IDTA: clauses/eu-scc-uk-idta.md
+          - IAPP DPA guidance: clauses/iapp-dpa-guidance.md
+          - OECD Privacy Guidelines: clauses/oecd-privacy-guidelines.md
+          - CCPA and CPRA service-provider terms: clauses/ccpa-cpra-service-provider.md
+      - AI security and governance:
+          - OWASP GenAI Top 10: clauses/owasp-genai-top-10.md
+          - EU AI Act: clauses/eu-ai-act.md
+      - Regulatory regimes and sanctions:
+          - UAE IA Standard: clauses/uae-ia-standard.md
+          - NIS2 supply-chain terms: clauses/nis2-supply-chain.md
+          - DORA ICT third-party terms: clauses/dora-ict-third-party.md
+          - Cyber Resilience Act: clauses/cyber-resilience-act.md
+          - Export controls and sanctions: clauses/export-controls-sanctions.md
+      - Procedures and commercial terms:
+          - Risk tiering: clauses/risk-tiering.md
+          - Incident notification: clauses/incident-notification.md
+          - Ransomware and extortion: clauses/ransomware-extortion.md
+          - Audit and assurance: clauses/audit-assurance.md
+          - Subprocessor flow-down: clauses/subprocessor-flow-down.md
+          - Government access requests: clauses/government-access-requests.md
+          - AI agent controls: clauses/ai-agent-controls.md
+          - Exit and termination: clauses/exit-termination.md
+          - Liability and insurance: clauses/liability-insurance.md
+          - Negotiation positions and red flags: clauses/negotiation-positions.md
+          - Evidence schedule: clauses/evidence-schedule.md
   - Case studies:
       - Index: case-studies/README.md
       - Binance hack (Oct 2026): case-studies/binance-2026-hack.md
