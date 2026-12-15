@@ -172,6 +172,15 @@ nav:
           - Liability and insurance: clauses/liability-insurance.md
           - Negotiation positions and red flags: clauses/negotiation-positions.md
           - Evidence schedule: clauses/evidence-schedule.md
+      - Clauses by sector:
+          - Overview and matrix: clauses/sectors/README.md
+          - Energy: clauses/sectors/energy.md
+          - Manufacturing: clauses/sectors/manufacturing.md
+          - AI: clauses/sectors/ai.md
+          - Services: clauses/sectors/services.md
+          - Goods: clauses/sectors/goods.md
+          - Other sectors: clauses/sectors/other.md
+          - Publications register: clauses/sectors/publications-register.md
   - Case studies:
       - Index: case-studies/README.md
       - Binance hack (Oct 2026): case-studies/binance-2026-hack.md

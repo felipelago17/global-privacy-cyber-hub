@@ -53,6 +53,7 @@ Drafting starting point only. Square brackets are choices or figures to set per 
 
 ## Related clause modules
 
+- [Clauses by sector](sectors/README.md) (sector tier defaults)
 - [Incident notification procedure](incident-notification.md)
 - [Audit and assurance procedure](audit-assurance.md)
 

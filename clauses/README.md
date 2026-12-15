@@ -65,6 +65,19 @@ Defaults used across modules: Security Incident notice runs from awareness or re
 | [Negotiation positions and red flags](negotiation-positions.md) | Procedure | Priority order and red-flag screen for negotiations |
 | [Evidence schedule](evidence-schedule.md) | Procedure | Evidence deliverables and frequency clause |
 
+## Clauses by sector
+
+Sector breakdowns of the modules above, with the authorities and technical publications behind each: [overview and matrix](sectors/README.md), [publications register](sectors/publications-register.md).
+
+| Sector | Page |
+|---|---|
+| Energy (oil and gas, electricity, pipelines) | [Energy](sectors/energy.md) |
+| Manufacturing and industrial OT | [Manufacturing](sectors/manufacturing.md) |
+| Artificial intelligence | [AI](sectors/ai.md) |
+| Financial, cloud, IT and professional services | [Services](sectors/services.md) |
+| Goods and connected products | [Goods](sectors/goods.md) |
+| Health, transport, defence supply chains | [Other sectors](sectors/other.md) |
+
 ## Contributing a module
 
 Copy an existing item and keep the same headings: At a glance, What it asks of the contract, Clause language, Tier application, Negotiation positions, Evidence to request, Verify before use, Related clause modules, Primary sources. Use only public sources. Add the file to `mkdocs.yml` and to this index.
