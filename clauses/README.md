@@ -64,6 +64,21 @@ Defaults used across modules: Security Incident notice runs from awareness or re
 | [Liability and insurance](liability-insurance.md) | Procedure | Liability allocation and cyber insurance clause |
 | [Negotiation positions and red flags](negotiation-positions.md) | Procedure | Priority order and red-flag screen for negotiations |
 | [Evidence schedule](evidence-schedule.md) | Procedure | Evidence deliverables and frequency clause |
+| [Forensics and communications](forensics-communications.md) | Procedure | Evidence preservation, forensic access, statement control and costs |
+| [Software supply chain and SBOM](software-supply-chain-sbom.md) | Procedure | SBOM, patch windows, open-source and end-of-support clause |
+| [Resilience, switching and escrow](resilience-continuity-escrow.md) | Procedure | RTO/RPO, BC/DR, cloud switching, escrow and transition |
+| [Cross-border transfers and localisation](cross-border-transfers-localisation.md) | Procedure | Transfer mechanism, TIA support, residency and government requests |
+| [Post-quantum and crypto-agility](post-quantum-crypto-agility.md) | Standard and procedure | Algorithm agility and migration plan |
+| [PETs, telemetry and anonymisation](pets-telemetry-anonymisation.md) | Procedure | Data categories, de-identification and non-re-identification |
+
+## How to use the hub
+
+| Page | Use |
+|---|---|
+| [Presets by deal type and role](presets.md) | Short lists of modules for MSA, DPA, hardware and outsourcing deals |
+| [Stance tags](stance-tags.md) | Customer-protective, balanced and vendor-friendly positions |
+| [Regulatory cross-map](regulatory-cross-map.md) | Modules by statute and standard |
+| [Interdependencies and watch-outs](watch-outs.md) | Clause pairs to negotiate together |
 
 ## Clauses by sector
 
@@ -76,7 +91,11 @@ Sector breakdowns of the modules above, with the authorities and technical publi
 | Artificial intelligence | [AI](sectors/ai.md) |
 | Financial, cloud, IT and professional services | [Services](sectors/services.md) |
 | Goods and connected products | [Goods](sectors/goods.md) |
-| Health, transport, defence supply chains | [Other sectors](sectors/other.md) |
+| Healthcare and life sciences | [Healthcare](sectors/healthcare.md) |
+| Public sector, defence and GovTech | [Public sector](sectors/public.md) |
+| Connected mobility, automotive and IoT | [Mobility and IoT](sectors/mobility.md) |
+| AdTech, retail and consumer platforms | [Consumer platforms](sectors/consumer.md) |
+| Maritime, aviation and further sectors | [Other sectors](sectors/other.md) |
 
 ## Contributing a module
 

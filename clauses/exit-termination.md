@@ -60,6 +60,7 @@ Drafting starting point only. Square brackets are choices or figures to set per 
 
 ## Related clause modules
 
+- [Resilience, switching and escrow](resilience-continuity-escrow.md)
 - [NIST SP 800-88](nist-sp-800-88.md)
 - [DORA ICT third-party terms](dora-ict-third-party.md)
 

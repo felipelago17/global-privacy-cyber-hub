@@ -7,7 +7,7 @@
 | Attribute | Detail |
 |---|---|
 | **Type** | Sector breakdown of the clause modules |
-| **Publications listed** | 14 |
+| **Publications listed** | 16 |
 | **Use** | Choose the base modules from the [index](../README.md), then apply the adjustments below |
 
 ## Why this sector differs
@@ -18,6 +18,8 @@ Energy suppliers touch operational technology (OT), safety systems and cross-bor
 
 | Authority | Publication | Date and status | Link | Link status |
 |---|---|---|---|---|
+| European Parliament and Council (EU) | Directive (EU) 2022/2557 (CER) on the resilience of critical entities | Member States to identify critical entities by 17 Jul 2026 (per secondary sources); covers measures such as background checks | [source](https://eur-lex.europa.eu/eli/dir/2022/2557/oj) | Seen in search results; confirm at source |
+| European Commission (EU) | Guidelines on the application of Article 13(5) of the CER Directive (C/2026/3712) | 13 Jul 2026; non-binding | [source](https://eur-lex.europa.eu/eli/C/2026/3712/oj/eng) | Seen in search results; confirm at source |
 | US DOE (CESER) with Energy Sector Control Systems Working Group (US) | Cybersecurity Procurement Language for Energy Delivery Systems | Apr 2014; non-binding; builds on the 2009 control-systems procurement language | [source](https://www.energy.gov/ceser/articles/cybersecurity-procurement-language-energy-delivery-april-2014) | Seen in search results; confirm at source |
 | NERC (US) | CIP-013 Cyber Security: Supply Chain Risk Management | CIP-013-2 text; a CIP-013-3 revision was in development (final draft Apr 2024); check the enforceable version | [source](https://www.nerc.com) | Authority landing page; find the document |
 | NERC (RSTC) (US) | Security Guideline for the Electricity Sector: Vendor Risk Management Lifecycle | Approved by the Critical Infrastructure Protection Committee 17 Sep 2019 | [source](https://www.nerc.com/comm/RSTC_Reliability_Guidelines/Security_Guideline-Vendor_Risk_Management_Lifecycle.pdf) | Seen in search results; confirm at source |
@@ -48,6 +50,7 @@ Several of these are guidance or policy rather than binding law. The contract ca
 | [Exit and termination](../exit-termination.md) | Require return of engineering files, source or escrow for control logic where lifecycle is long, and support for a period after end of sale. |
 | [Liability and insurance](../liability-insurance.md) | Expect operational and safety consequences, so address business-interruption cover, caps for OT incidents and carve-outs separately from data-breach caps. |
 | [NIS2 supply-chain terms](../nis2-supply-chain.md) | Map the supplier into the customer's Article 21 supply-chain measures and keep records that support entity-level reporting. |
+| [Evidence schedule](../evidence-schedule.md) | Add personnel-security evidence: vetting and background checks for staff with site or OT access, and provenance of grid and plant components; for EU critical entities this ties to resilience-directive measures. |
 | [Export controls and sanctions](../export-controls-sanctions.md) | Check firmware, engineering workstations and remote-support tools for export classification, and restrict support access by location. |
 
 ## Sector clause language

@@ -7,7 +7,7 @@
 | Attribute | Detail |
 |---|---|
 | **Type** | Sector breakdown of the clause modules |
-| **Publications listed** | 10 |
+| **Publications listed** | 12 |
 | **Use** | Choose the base modules from the [index](../README.md), then apply the adjustments below |
 
 ## Why this sector differs
@@ -18,6 +18,8 @@ Where the supplier sells a product rather than a service, the contract concerns 
 
 | Authority | Publication | Date and status | Link | Link status |
 |---|---|---|---|---|
+| NIST (US) | Post-Quantum Cryptography project and FIPS 203, 204 and 205 | Principal standards released Aug 2024 | [source](https://csrc.nist.gov/projects/post-quantum-cryptography) | Seen in search results; confirm at source |
+| NIST (US) | IR 8547, Transition to Post-Quantum Cryptography Standards | Final reported 27 Oct 2026; deprecation after 2030 and disallowance after 2035 for quantum-vulnerable public-key algorithms | [source](https://nvlpubs.nist.gov/nistpubs/ir/2026/NIST.IR.8547.pdf) | Seen in search results; confirm at source |
 | European Parliament and Council (EU) | Regulation (EU) 2024/2847 (Cyber Resilience Act) | In force 10 Dec 2024 | [source](https://eur-lex.europa.eu/eli/reg/2024/2847/oj) | Seen in search results; confirm at source |
 | European Commission (EU) | Cyber Resilience Act: reporting obligations | Reporting applies from 11 Sep 2026; main obligations from 11 Dec 2027 | [source](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting) | Seen in search results; confirm at source |
 | ENISA (EU) | CRA Single Reporting Platform | Live from 11 Sep 2026 | [source](https://www.enisa.europa.eu/cra-srp/) | Seen in search results; confirm at source |
@@ -43,6 +45,7 @@ Several of these are guidance or policy rather than binding law. The contract ca
 | [Exit and termination](../exit-termination.md) | Require end-of-support notice, spare-parts commitments and security updates for a stated period. |
 | [Liability and insurance](../liability-insurance.md) | Address recall, remediation and product-liability exposure; check insurer exclusions for known vulnerabilities. |
 | [Export controls and sanctions](../export-controls-sanctions.md) | Classify products, firmware and encryption features; control resale and remote support. |
+| [Post-quantum cryptography and crypto-agility](../post-quantum-crypto-agility.md) | Long-lived products need crypto-agility, signed updates and a migration path to post-quantum algorithms. |
 | [Risk tiering](../risk-tiering.md) | Tier by how the product connects and what it controls; consumer IoT and industrial controllers differ. |
 
 ## Sector clause language

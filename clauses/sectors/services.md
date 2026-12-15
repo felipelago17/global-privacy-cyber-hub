@@ -7,7 +7,7 @@
 | Attribute | Detail |
 |---|---|
 | **Type** | Sector breakdown of the clause modules |
-| **Publications listed** | 13 |
+| **Publications listed** | 16 |
 | **Use** | Choose the base modules from the [index](../README.md), then apply the adjustments below |
 
 ## Why this sector differs
@@ -19,6 +19,9 @@ Financial institutions face prescriptive third-party rules that fix contract con
 | Authority | Publication | Date and status | Link | Link status |
 |---|---|---|---|---|
 | European Parliament and Council (EU) | Regulation (EU) 2022/2554 (DORA) | Applies from 17 Jan 2025 | [source](https://eur-lex.europa.eu/eli/reg/2022/2554/oj) | Seen in search results; confirm at source |
+| European Commission (EU) | Delegated Regulation (EU) 2025/532, RTS on subcontracting ICT services supporting critical or important functions | Adopted 24 Mar 2025; published in the OJ 2 Jul 2025 | [source](https://eur-lex.europa.eu/eli/reg_del/2025/532/oj) | Seen in search results; confirm at source |
+| PCI Security Standards Council (International) | PCI DSS v4.0.1, Requirements 12.8 and 12.9 (third-party service providers) and responsibility matrix | v4.0.1; FAQ points to the matrix template in the Third-Party Security Assurance supplement | [source](https://www.pcisecuritystandards.org/faqs/1576/) | Seen in search results; confirm at source |
+| European Parliament and Council (EU) | Regulation (EU) 2023/2854 (Data Act), Chapter VI on switching between data processing services | Applies from 12 Sep 2025; commentary reports switching charges barred from 12 Jan 2027 | [source](https://eur-lex.europa.eu/eli/reg/2023/2854/oj) | Seen in search results; confirm at source |
 | New York DFS (US) | 23 NYCRR 500.11, Third-party service provider security policy | In force; part of 23 NYCRR Part 500 | [source](https://www.dfs.ny.gov) | Authority landing page; find the document |
 | Central Bank of the UAE (UAE) | Outsourcing Regulation for Banks (Circular 14/2021) and Standards | Effective 31 May 2021 | [source](https://www.centralbank.ae/media/vvcmsuph/2021-05-31-outsourcing-reg-final_1.pdf) | Seen in search results; confirm at source |
 | Central Bank of the UAE (as reported by Gulf News) (UAE) | Operational Risk Management Regulation | Reported effective 14 Sep 2026 with a 4-hour reporting requirement; confirm against the CBUAE rulebook | [source](https://gulfnews.com/business/banking/uae-overhauls-bank-risk-rules-4-hour-reporting-cyber-tests-and-tougher-penalties-1.500675080) | Seen in search results; confirm at source |
@@ -38,7 +41,9 @@ Several of these are guidance or policy rather than binding law. The contract ca
 
 | Module | Sector adjustment |
 |---|---|
-| [DORA ICT third-party terms](../dora-ict-third-party.md) | For EU financial entities, include the mandatory contract elements, register-of-information support, exit plans and audit and access rights. |
+| [DORA ICT third-party terms](../dora-ict-third-party.md) | For EU financial entities, include the mandatory contract elements, register-of-information support, exit plans, audit and access rights and, for critical or important functions, subcontracting terms that follow the delegated RTS. |
+| [Operational resilience, business continuity, switching and escrow](../resilience-continuity-escrow.md) | Add binding RTO/RPO, BC/DR testing and participation in threat-led testing where the customer must run it; cloud switching terms follow the Data Act where it applies. |
+| [Evidence schedule](../evidence-schedule.md) | Where cardholder data is in scope, add a responsibility matrix naming which PCI DSS requirements each party owns, plus the supplier's attestation of compliance and notice of status changes. |
 | [Incident notification](../incident-notification.md) | Set the supplier clock to let a regulated customer meet its own deadlines; a UAE central-bank rule was reported to require four-hour reporting, so confirm and match. |
 | [Audit and assurance](../audit-assurance.md) | Give regulator, auditor and customer access and audit rights; accept pooled or certified audits only where they cover the customer's scope. |
 | [Subprocessor flow-down](../subprocessor-flow-down.md) | Name material subcontractors and require notice, objection and flow-down; check outsourcing rules on prior regulator non-objection. |

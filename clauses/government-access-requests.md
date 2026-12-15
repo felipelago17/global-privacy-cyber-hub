@@ -57,6 +57,7 @@ Drafting starting point only. Square brackets are choices or figures to set per 
 
 ## Related clause modules
 
+- [Cross-border transfers and localisation](cross-border-transfers-localisation.md)
 - [EU SCCs and UK IDTA](eu-scc-uk-idta.md)
 - [ISO/IEC 27018](iso-27018.md)
 

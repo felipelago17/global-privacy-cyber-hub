@@ -59,6 +59,7 @@ Drafting starting point only. Square brackets are choices or figures to set per 
 
 ## Related clause modules
 
+- [Cross-border transfers and localisation](cross-border-transfers-localisation.md)
 - [GDPR Article 28 DPA](gdpr-article-28.md)
 - [ISO/IEC 42001](iso-42001.md)
 

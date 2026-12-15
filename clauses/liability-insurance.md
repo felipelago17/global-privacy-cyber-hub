@@ -60,6 +60,7 @@ Drafting starting point only. Square brackets are choices or figures to set per 
 
 ## Related clause modules
 
+- [Forensics and communications](forensics-communications.md)
 - [Incident notification procedure](incident-notification.md)
 
 ## Primary sources

@@ -60,6 +60,7 @@ Drafting starting point only. Square brackets are choices or figures to set per 
 
 ## Related clause modules
 
+- [Software supply chain and SBOM](software-supply-chain-sbom.md)
 - [IEC 62443](iec-62443.md)
 - [Incident notification procedure](incident-notification.md)
 

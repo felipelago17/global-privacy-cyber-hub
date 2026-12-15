@@ -54,6 +54,7 @@ Drafting starting point only. Square brackets are choices or figures to set per 
 
 ## Related clause modules
 
+- [Stance tags](stance-tags.md)
 - [Risk tiering](risk-tiering.md)
 - [Incident notification procedure](incident-notification.md)
 - [Audit and assurance procedure](audit-assurance.md)

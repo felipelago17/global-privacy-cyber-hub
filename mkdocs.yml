@@ -172,6 +172,17 @@ nav:
           - Liability and insurance: clauses/liability-insurance.md
           - Negotiation positions and red flags: clauses/negotiation-positions.md
           - Evidence schedule: clauses/evidence-schedule.md
+          - Forensics and communications: clauses/forensics-communications.md
+          - Software supply chain and SBOM: clauses/software-supply-chain-sbom.md
+          - Resilience, switching and escrow: clauses/resilience-continuity-escrow.md
+          - Cross-border transfers and localisation: clauses/cross-border-transfers-localisation.md
+          - Post-quantum and crypto-agility: clauses/post-quantum-crypto-agility.md
+          - PETs, telemetry and anonymisation: clauses/pets-telemetry-anonymisation.md
+      - Using the hub:
+          - Presets by deal type and role: clauses/presets.md
+          - Stance tags: clauses/stance-tags.md
+          - Regulatory cross-map: clauses/regulatory-cross-map.md
+          - Interdependencies and watch-outs: clauses/watch-outs.md
       - Clauses by sector:
           - Overview and matrix: clauses/sectors/README.md
           - Energy: clauses/sectors/energy.md
@@ -179,6 +190,10 @@ nav:
           - AI: clauses/sectors/ai.md
           - Services: clauses/sectors/services.md
           - Goods: clauses/sectors/goods.md
+          - Healthcare: clauses/sectors/healthcare.md
+          - Public sector: clauses/sectors/public.md
+          - Mobility and IoT: clauses/sectors/mobility.md
+          - Consumer platforms: clauses/sectors/consumer.md
           - Other sectors: clauses/sectors/other.md
           - Publications register: clauses/sectors/publications-register.md
   - Case studies:

@@ -65,6 +65,7 @@ Drafting starting point only. Square brackets are choices or figures to set per 
 
 ## Related clause modules
 
+- [Forensics and communications](forensics-communications.md)
 - [GDPR Article 28 DPA](gdpr-article-28.md)
 - [NIS2 supply-chain terms](nis2-supply-chain.md)
 - [Ransomware and extortion procedure](ransomware-extortion.md)
