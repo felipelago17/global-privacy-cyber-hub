@@ -17,6 +17,7 @@ Each row links a clause module to the statutory and standard citations it most o
 | [Liability and insurance](liability-insurance.md) | Commercial law; insurer requirements; DORA contract terms |
 | [Post-quantum and crypto-agility](post-quantum-crypto-agility.md) | FIPS 203, 204, 205; NIST IR 8547 |
 | [PETs, telemetry and anonymisation](pets-telemetry-anonymisation.md) | GDPR recital and Art. 4 anonymisation and pseudonymisation concepts; ISO/IEC 27701 |
+| [Open-weight and third-party model supply chain](open-weight-model-supply-chain.md) | EU AI Act (open-source relief and systemic-risk limit); EDPB Opinion 28/2024; ACSC open-weight guidance |
 | [AI agent controls](ai-agent-controls.md) | EU AI Act; ETSI EN 304 223; OWASP GenAI |
 | [Audit and assurance](audit-assurance.md) | GDPR Art. 28(3)(h); DORA Art. 30; ISO/IEC 27001; SOC 2 |
 | [Evidence schedule](evidence-schedule.md) | ISO/IEC 27001; NIST CSF 2.0 |

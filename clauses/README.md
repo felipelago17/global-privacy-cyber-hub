@@ -70,6 +70,7 @@ Defaults used across modules: Security Incident notice runs from awareness or re
 | [Cross-border transfers and localisation](cross-border-transfers-localisation.md) | Procedure | Transfer mechanism, TIA support, residency and government requests |
 | [Post-quantum and crypto-agility](post-quantum-crypto-agility.md) | Standard and procedure | Algorithm agility and migration plan |
 | [PETs, telemetry and anonymisation](pets-telemetry-anonymisation.md) | Procedure | Data categories, de-identification and non-re-identification |
+| [Open-weight and third-party model supply chain](open-weight-model-supply-chain.md) | Procedure | Model provenance, licence gates, safe loading, derived data and model swap |
 
 ## How to use the hub
 

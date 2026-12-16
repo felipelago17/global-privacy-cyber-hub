@@ -7,7 +7,7 @@
 | Attribute | Detail |
 |---|---|
 | **Type** | Sector breakdown of the clause modules |
-| **Publications listed** | 6 |
+| **Publications listed** | 9 |
 | **Use** | Choose the base modules from the [index](../README.md), then apply the adjustments below |
 
 ## Why this sector differs
@@ -18,6 +18,9 @@ AI services are treated as High tier by default. The contract has to deal with t
 
 | Authority | Publication | Date and status | Link | Link status |
 |---|---|---|---|---|
+| Australian Cyber Security Centre (Australia) | Open-weight AI models: Opportunities and cyber security risks | Published about 5 Nov 2026 per page metadata; treats open-weight adoption as a supply-chain problem | [source](https://www.cyber.gov.au) | Seen in search results; confirm at source |
+| European Data Protection Board (EU) | Opinion 28/2024 on data protection aspects of AI models | Adopted 17 Dec 2024; models trained on personal data are not always anonymous | [source](https://www.edpb.europa.eu) | Seen in search results; confirm at source |
+| UK AI Security Institute and US NIST CAISI (UK/US) | Evaluations of open-weight model capability and cyber risk | 2026 blog and assessments; gap to closed frontier reported at about 4 to 8 months | [source](https://www.aisi.gov.uk) | Seen in search results; confirm at source |
 | ETSI (International/EU) | EN 304 223 V2.1.1, Securing Artificial Intelligence: Baseline Cyber Security Requirements for AI Models and Systems | Dec 2025 (published as a European Standard Jan 2026); earlier TS 104 223 V1.1.1 (Apr 2025) | [source](https://www.etsi.org) | Authority landing page; find the document |
 | NSA AISC, CISA, FBI and international partners (International) | AI Data Security: Best Practices for Securing Data Used to Train and Operate AI Systems | 22 May 2025 | [source](https://www.cisa.gov/news-events/cybersecurity-advisories/aa25-142a) | Seen in search results; confirm at source |
 | NIST (US) | AI 600-1, AI Risk Management Framework: Generative AI Profile | 26 Jul 2024; names 12 risks unique to or exacerbated by generative AI | [source](https://www.nist.gov/itl/ai-risk-management-framework) | Seen in search results; confirm at source |
@@ -31,15 +34,17 @@ Several of these are guidance or policy rather than binding law. The contract ca
 
 | Module | Sector adjustment |
 |---|---|
+| [Open-weight and third-party model supply chain](../open-weight-model-supply-chain.md) | Where the service builds on a downloadable or third-party model, require disclosure of base models and sources, hash or signature checks, licence-gate notice, backdoor testing and a model-swap right. |
 | [ISO/IEC 42001](../iso-42001.md) | Ask for an AI management system or equivalent governance evidence; record scope and exclusions. |
 | [OWASP GenAI Top 10](../owasp-genai-top-10.md) | Use as a test-scope checklist for prompt injection, data leakage, excessive agency and supply-chain risks; do not treat it as a certification. |
-| [EU AI Act](../eu-ai-act.md) | Allocate provider, deployer and importer roles; avoid the phrase high-risk in the contract unless it means the Act's category. |
+| [EU AI Act](../eu-ai-act.md) | Allocate provider, deployer and importer roles; the open-source relief for general-purpose models does not extend to those with systemic risk; avoid the phrase high-risk in the contract unless it means the Act's category. |
 | [AI agent controls](../ai-agent-controls.md) | Require least privilege, human approval for consequential actions, logging and a kill switch. |
 | [Subprocessor flow-down](../subprocessor-flow-down.md) | Name fourth-party model providers and require notice before a model or provider change. |
 | [Incident notification](../incident-notification.md) | Add AI incident types: successful prompt injection, data exfiltration through a model, model or weight theft, poisoning and unsafe output that causes harm. |
 | [Government access requests](../government-access-requests.md) | Cover regulator and government requests for prompts, outputs and logs. |
-| [Export controls and sanctions](../export-controls-sanctions.md) | Address model weights, compute location, remote access to controlled models and distillation of controlled models. |
+| [Export controls and sanctions](../export-controls-sanctions.md) | Address model weights (published-information treatment is a separate test from licensing), compute and remote access, and distillation of controlled models; confirm current rules at the Federal Register, since they changed in 2025 and 2026. |
 | [Exit and termination](../exit-termination.md) | Require deletion or return of customer data from prompts, logs, fine-tuning sets and vector stores, with certificates. |
+| [Privacy-enhancing technologies, telemetry and anonymisation](../pets-telemetry-anonymisation.md) | A model trained on personal data is not always anonymous in the EU view; require evidence for any anonymity claim and treat fine-tuned model files as derived data. |
 | [UAE PDPL](../uae-pdpl.md) | Address automated processing, lawful basis, and data location for personal data used in prompts or tuning. |
 | [Liability and insurance](../liability-insurance.md) | Treat hallucination, IP and output harms separately from breach costs; check the supplier's cover for AI claims. |
 
@@ -72,6 +77,7 @@ Add these to the [Evidence schedule](../evidence-schedule.md).
 
 ## Verify before use
 
+- Several open-weight policy items were known only from press or aggregator reports (bills, a Chinese draft export catalogue, licence thresholds); confirm at the official text before citing.
 - ETSI EN 304 223 is a standard to buy from or reference; confirm the edition and any harmonisation status.
 - The EU model clauses are non-binding working documents for public buyers; adapt, do not copy.
 - The UAE AI policy was reviewed through a summary page; read the full PDF before citing sections.

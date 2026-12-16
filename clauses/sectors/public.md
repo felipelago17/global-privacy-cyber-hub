@@ -7,7 +7,7 @@
 | Attribute | Detail |
 |---|---|
 | **Type** | Sector breakdown of the clause modules |
-| **Publications listed** | 9 |
+| **Publications listed** | 10 |
 | **Use** | Choose the base modules from the [index](../README.md), then apply the adjustments below |
 
 ## Why this sector differs
@@ -18,6 +18,7 @@ Government and defence buyers set contract terms by rule. Controlled information
 
 | Authority | Publication | Date and status | Link | Link status |
 |---|---|---|---|---|
+| US House Homeland Security Committee and Select Committee on the CCP (US) | Joint investigative report on PRC open-weight AI models | 20 Nov 2026 per press; recommends keeping PRC models out of federal work and high-risk infrastructure; recommendations, not law | [source](https://homeland.house.gov) | Seen in search results; confirm at source |
 | US Department of Defense (US) | DFARS 252.204-7012, Safeguarding Covered Defense Information and Cyber Incident Reporting | Report within 72 hours of discovery; external cloud providers must meet FedRAMP Moderate equivalent | [source](https://www.ecfr.gov/current/title-48/chapter-2/subchapter-H/part-252/subpart-252.2/section-252.204-7012) | Seen in search results; confirm at source |
 | US Department of Defense (US) | Cybersecurity Maturity Model Certification Program, 32 CFR Part 170 (final rule) | 15 Oct 2024 | [source](https://www.federalregister.gov) | Authority landing page; find the document |
 | US Department of Defense (US) | CMMC acquisition rule, 48 CFR (DFARS 252.204-7021 and 252.204-7025) | Final rule published 10 Sep 2025 | [source](https://www.federalregister.gov) | Authority landing page; find the document |
@@ -39,6 +40,7 @@ Several of these are guidance or policy rather than binding law. The contract ca
 | [Cross-border transfers, localisation and government access](../cross-border-transfers-localisation.md) | Sovereign hosting: data stays in named jurisdictions, access limited to approved personnel, with no remote administrator access from outside. |
 | [Government access requests](../government-access-requests.md) | Customer government terms may override supplier notice duties; keep the clause but reflect the buyer's rules. |
 | [Audit and assurance](../audit-assurance.md) | Allow government access to premises and records; accept accredited assessment reports for the scope covered. |
+| [Open-weight and third-party model supply chain](../open-weight-model-supply-chain.md) | Buyers may restrict models by developer origin in sensitive settings; proposals to this effect in the US were not law when written. Require model disclosure and a swap right. |
 | [Evidence schedule](../evidence-schedule.md) | Add personnel-security evidence: clearances, citizenship or vetting rules, and background checks for administrators. |
 | [Export controls and sanctions](../export-controls-sanctions.md) | Controlled technical data and approved-person rules; screen sub-tiers. |
 | [Liability and insurance](../liability-insurance.md) | Government terms may cap or fix liability; review insurance minimums and indemnity limits. |

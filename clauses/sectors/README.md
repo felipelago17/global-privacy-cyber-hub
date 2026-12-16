@@ -56,6 +56,7 @@ See also the [publications register](publications-register.md).
 | [NIST CSF 2.0](../nist-csf-2-0.md) | ○ | ○ | ○ | ○ | ○ |  |  |  |  | ○ |
 | [NIST SP 800-88](../nist-sp-800-88.md) |  |  | ○ | ○ | ○ |  |  |  |  | ○ |
 | [OECD Privacy Guidelines](../oecd-privacy-guidelines.md) |  |  | ○ |  |  |  |  |  |  |  |
+| [Open-weight and third-party model supply chain](../open-weight-model-supply-chain.md) |  | ○ | ● | ○ |  | ○ | ● |  |  |  |
 | [OWASP GenAI Top 10](../owasp-genai-top-10.md) |  |  | ● |  |  |  |  |  |  |  |
 | [Privacy-enhancing technologies, telemetry and anonymisation](../pets-telemetry-anonymisation.md) |  |  | ● | ○ | ○ | ● |  | ● | ● |  |
 | [Post-quantum cryptography and crypto-agility](../post-quantum-crypto-agility.md) |  | ○ |  | ○ | ● | ○ | ● | ● |  |  |

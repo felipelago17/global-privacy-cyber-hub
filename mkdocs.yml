@@ -179,6 +179,7 @@ nav:
           - Cross-border transfers and localisation: clauses/cross-border-transfers-localisation.md
           - Post-quantum and crypto-agility: clauses/post-quantum-crypto-agility.md
           - PETs, telemetry and anonymisation: clauses/pets-telemetry-anonymisation.md
+          - Open-weight and third-party model supply chain: clauses/open-weight-model-supply-chain.md
       - Using the hub:
           - Presets by deal type and role: clauses/presets.md
           - Stance tags: clauses/stance-tags.md

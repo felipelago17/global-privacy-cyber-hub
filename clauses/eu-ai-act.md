@@ -59,9 +59,11 @@ Drafting starting point only. Square brackets are choices or figures to set per 
 - Check the current application dates and any legislative changes to timelines.
 - Check whether the use case is high-risk under the current Annexes.
 - Check general-purpose model obligations if the supplier builds on a third-party model.
+- The Act's relief for free and open-source models is a separate test from the OSI definition, and per the Commission's general-purpose guidance and code of practice it does not extend to models with systemic risk; confirm in the text.
 
 ## Related clause modules
 
+- [Open-weight and third-party model supply chain](open-weight-model-supply-chain.md)
 - [OWASP GenAI Top 10](owasp-genai-top-10.md)
 - [ISO/IEC 42001](iso-42001.md)
 

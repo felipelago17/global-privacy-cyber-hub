@@ -14,6 +14,7 @@ Changing one clause without its partners leaves gaps. Check each pair before clo
 | [Software supply chain and SBOM](software-supply-chain-sbom.md) | Confidentiality, [Cyber Resilience Act](cyber-resilience-act.md) | SBOMs are sensitive and must meet product-law duties |
 | [Ransomware and extortion](ransomware-extortion.md) | Sanctions, insurance conditions, regulator notice | Paying can breach sanctions and void cover |
 | [AI agent controls](ai-agent-controls.md) | [Subprocessor flow-down](subprocessor-flow-down.md), [Post-quantum and crypto-agility](post-quantum-crypto-agility.md) | Fourth-party models and key handling change as agents get tool access |
+| [Open-weight model supply chain](open-weight-model-supply-chain.md) | [Export controls and sanctions](export-controls-sanctions.md), [Software supply chain and SBOM](software-supply-chain-sbom.md) | Model origin, licence gates and file handling can change export, procurement and security exposure together |
 | [PETs and anonymisation](pets-telemetry-anonymisation.md) | AI data-use terms, [GDPR Article 28 DPA](gdpr-article-28.md) | Derived data must not escape purpose limits |
 | Liability caps | Super-cap size, uncapped carve-outs, insurance minimums | A super-cap is only as good as the insurance that backs it |
 

@@ -16,6 +16,7 @@
 - Compliance representations and restricted-party status of vendor, owners and subprocessors.
 - Classification information for items, software, models and weights.
 - Controls on access by nationality or location where licences or deemed-export rules require.
+- Model-weight status: say whether a model is published or access-controlled, and treat the published-information question separately from whether hosted access or compute use needs a licence.
 - Suspension and termination without liability where performance would breach sanctions or export law.
 
 ## Clause language
@@ -60,12 +61,14 @@ Drafting starting point only. Square brackets are choices or figures to set per 
 
 ## Verify before use
 
-- Check current lists, licence exceptions and rules on AI models, compute and weights.
+- Check current lists, licence exceptions and rules on AI models, compute and weights. Rules on model-weight controls and remote access to advanced computing changed during 2025 and 2026 (a 2025 framework was rescinded and later rules replaced it, per secondary reports); confirm at the Federal Register and BIS.
+- Draft Chinese export-catalogue controls on AI technologies were reported in October 2026; confirm whether they were finalised before relying on them.
 - Check the customer's own policy and screening platform requirements.
 - Take specialist export-control advice for classification and licence questions.
 
 ## Related clause modules
 
+- [Open-weight and third-party model supply chain](open-weight-model-supply-chain.md)
 - [Ransomware and extortion procedure](ransomware-extortion.md)
 - [AI agent controls procedure](ai-agent-controls.md)
 
