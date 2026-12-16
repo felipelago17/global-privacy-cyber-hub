@@ -1,0 +1,245 @@
+[
+ {
+  "uid": "https://iapp.org/news/a/personalized-pricing-the-current-us-regulatory-landscape",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "Personalized pricing: The current US regulatory landscape",
+  "link": "https://iapp.org/news/a/personalized-pricing-the-current-us-regulatory-landscape",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://iapp.org/news/a/regulating-through-platform-design-a-normative-assessment-of-the-dsas-article-28-and-the-age-assurance-turn",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "Regulating through platform design: A normative assessment of the DSA's Article 28 and the age-assurance turn",
+  "link": "https://iapp.org/news/a/regulating-through-platform-design-a-normative-assessment-of-the-dsas-article-28-and-the-age-assurance-turn",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://fpf.org/?p=251724",
+  "source": "Future of Privacy Forum",
+  "category": "Privacy & AI governance",
+  "title": "FPF releases report on Emerging Trends for Data Protection Enforcement in Latin America",
+  "link": "https://fpf.org/blog/fpf-releases-report-on-emerging-trends-for-data-protection-enforcement-in-latin-america/",
+  "date": "2026-12-15",
+  "summary": "Author: Francia Pietrasanta This report examines selected data protection decisions and enforcement actions from Argentina, Brazil, Chile, Colombia, Ecuador, and Peru to show how data protection obligations have been interpreted, tested, and enforced in practice across several j…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=216266",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Hackers Hide Password-Stealing Malware Behind Fake GitHub Releases and PowerShell Commands",
+  "link": "https://gbhackers.com/fake-github-releases/",
+  "date": "2026-12-15",
+  "summary": "A Windows infostealer campaign is using GitHub repositories that contain no software. They pose as game cheats, Roblox executors, cracked applications, and “portable” AI tools. Each repository sends visitors to a counterfeit GitHub release page on a hacked small-business website…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=216335",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Mailbird Email Client Compromised in Supply Chain Attack to Deliver Malware to Windows Users",
+  "link": "https://gbhackers.com/mailbird-email-client-compromised/",
+  "date": "2026-12-15",
+  "summary": "Mailbird disclosed a software supply chain attack that delivered malware through official 64-bit Windows installers and in-app updates for its Mailbird Next email client. The incident affected a limited number of users running version 4.38.2. The company says it notified all pot…"
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51501",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+  "link": "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/",
+  "date": "2026-12-15",
+  "summary": "The breach drew attention throughout Australia and in neighboring New Zealand because it threatened something basic: food on supermarket shelves. The post Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores appeared first on Securi…"
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51499",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+  "link": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
+  "date": "2026-12-15",
+  "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+  "source": "Dark Reading",
+  "category": "Cyber incidents & threat intel",
+  "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+  "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+  "date": "2026-12-15",
+  "summary": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations."
+ },
+ {
+  "uid": "https://www.microsoft.com/en-us/security/blog/?p=151395",
+  "source": "Microsoft Security Blog",
+  "category": "Vendor threat research",
+  "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
+  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+  "date": "2026-12-15",
+  "summary": "Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM. The post Microsoft named an Overall Leader in the KuppingerCo…"
+ },
+ {
+  "uid": "4b788e6a-1f08-4a82-ac9f-9a290b05ef09",
+  "source": "EDPB",
+  "category": "EU data protection",
+  "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+  "link": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+  "date": "2026-12-15",
+  "summary": "Background information Date of final decision: 20/10/2026 National case Controller: Natural person Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights o…"
+ },
+ {
+  "uid": "167034fr",
+  "source": "CNIL",
+  "category": "EU data protection",
+  "title": "Rapport social unique",
+  "link": "https://www.cnil.fr/fr/rapport-social-unique",
+  "date": "2026-12-15",
+  "summary": "Le rapport social unique (RSU) rassemble les données essentielles sur l’emploi, la formation, les rémunérations et l’égalité professionnelle au sein de la CNIL."
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE1MQk1peHktZk5OZmtWVlpEQlYtbHYwMHVCZXdLbV9fZXBvUWxjcXVRQ1NrV3pzVmgyV1U4RlgzYk02TGRtaVhxQVFWdjlkUUc0cWdjMHNSWW4",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Premiumlawnsuk Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1MQk1peHktZk5OZmtWVlpEQlYtbHYwMHVCZXdLbV9fZXBvUWxjcXVRQ1NrV3pzVmgyV1U4RlgzYk02TGRtaVhxQVFWdjlkUUc0cWdjMHNSWW4?oc=5",
+  "date": "2026-12-14",
+  "summary": "Premiumlawnsuk Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE5Xd2JTakZSLVIzLTRlVFFmYTdGUG15dEhLaFNtUUQ5bjlNeWlleFNYLVk1dUxOVFNvTlQwNVFQLXNyQjZMbUcyZy13OXZJaXRJVENyczlIVHI",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Premier Vending UK Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Xd2JTakZSLVIzLTRlVFFmYTdGUG15dEhLaFNtUUQ5bjlNeWlleFNYLVk1dUxOVFNvTlQwNVFQLXNyQjZMbUcyZy13OXZJaXRJVENyczlIVHI?oc=5",
+  "date": "2026-12-14",
+  "summary": "Premier Vending UK Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE1teVJ5bWVnbWhaSjZkdXJUM2ZMSWNfSHRBTjAyNWlPZ2hQVmJKc2R4TXZyUGlZMlBiSFBHcmpZTXVJaTdIaDg2ZjRTaGpUbDRiQVNQb3FQRnE",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Archer Davies Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1teVJ5bWVnbWhaSjZkdXJUM2ZMSWNfSHRBTjAyNWlPZ2hQVmJKc2R4TXZyUGlZMlBiSFBHcmpZTXVJaTdIaDg2ZjRTaGpUbDRiQVNQb3FQRnE?oc=5",
+  "date": "2026-12-14",
+  "summary": "Archer Davies Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFA3RFE2RUw2RUl4VWxZVjhGS1pkcURNbUZhTldkc3NjdE81X3VxeVZnTEVRWUpTWlh5V0JsdGNmX1FNNFRSb3BRaHdyaDRmLWFIdmgya3RPQWU",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Nick Jupp Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3RFE2RUw2RUl4VWxZVjhGS1pkcURNbUZhTldkc3NjdE81X3VxeVZnTEVRWUpTWlh5V0JsdGNmX1FNNFRSb3BRaHdyaDRmLWFIdmgya3RPQWU?oc=5",
+  "date": "2026-12-14",
+  "summary": "Nick Jupp Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE0ySXlfMFZDVUQ5bEI3RVNGcG1INWxmN0ZrWjBmQzFUNURoUExIR2p4ZXo5Y2pDc1g1cWEwRVJ1UjBkWnZUdkVjaVlxVEN5NHk4ZVh0THA5Z2Y",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Pitta Consultancy Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0ySXlfMFZDVUQ5bEI3RVNGcG1INWxmN0ZrWjBmQzFUNURoUExIR2p4ZXo5Y2pDc1g1cWEwRVJ1UjBkWnZUdkVjaVlxVEN5NHk4ZVh0THA5Z2Y?oc=5",
+  "date": "2026-12-13",
+  "summary": "Pitta Consultancy Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE5pNG00RjJRLUdhQXJ1ZXNVaEhTXzNYYVpVbGMwbXVqZHVjV0Vma2d2a3BSQ2NkQzFGazU4VWJkYUhBTEloOExUSnJuRXJ5Rm9SLWRRQzhRSWY",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Amicus Solicitors Ltd.",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5pNG00RjJRLUdhQXJ1ZXNVaEhTXzNYYVpVbGMwbXVqZHVjV0Vma2d2a3BSQ2NkQzFGazU4VWJkYUhBTEloOExUSnJuRXJ5Rm9SLWRRQzhRSWY?oc=5",
+  "date": "2026-12-13",
+  "summary": "Amicus Solicitors Ltd. ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE5KLXlGV3B4ZWJHMFVhVllTSUFYaDNaWnd1dFhPWUtqQTlwZFU3Z2lNajVob3M3MDItT2JPd3N5cmhGLWFGUnlNcnVib0Vfb2E4UzJpYWQ5MEg",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "VM6 NETWORKS LTD",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KLXlGV3B4ZWJHMFVhVllTSUFYaDNaWnd1dFhPWUtqQTlwZFU3Z2lNajVob3M3MDItT2JPd3N5cmhGLWFGUnlNcnVib0Vfb2E4UzJpYWQ5MEg?oc=5",
+  "date": "2026-12-14",
+  "summary": "VM6 NETWORKS LTD ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE8wTXpENXpMWkFCaEtodzlPNU43bmN4VzFKeVQ4V281TEV3OF9QUjBZd00xYld5V1hoMjZ3RFZKQVhmVF9IdTY5RkRZUkswWVh2ejVWSllvX3o",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Mr Lee Molton",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wTXpENXpMWkFCaEtodzlPNU43bmN4VzFKeVQ4V281TEV3OF9QUjBZd00xYld5V1hoMjZ3RFZKQVhmVF9IdTY5RkRZUkswWVh2ejVWSllvX3o?oc=5",
+  "date": "2026-12-13",
+  "summary": "Mr Lee Molton ICO"
+ },
+ {
+  "uid": "CBMipwFBVV95cUxQOV9Zd2xxZENjZFFHTkNQLVIxa1NERTNhOWZEaVVpM25HeDlyY3JpMVFkUEgteTBDV04zckZ3dmZhUU4yRGZ2emhxREpxcGhwcm5FazRSSzhDSXVnZnE5TDJpMVlNbVllRzRqbUFGa0RuSWUzdEtkX0dwTDhMWVBQeU44cXZ0RHBrYXdjZ041VkhQOXpudXI5Nk9mRTNQMFl4V3dMTE5yWQ",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOV9Zd2xxZENjZFFHTkNQLVIxa1NERTNhOWZEaVVpM25HeDlyY3JpMVFkUEgteTBDV04zckZ3dmZhUU4yRGZ2emhxREpxcGhwcm5FazRSSzhDSXVnZnE5TDJpMVlNbVllRzRqbUFGa0RuSWUzdEtkX0dwTDhMWVBQeU44cXZ0RHBrYXdjZ041VkhQOXpudXI5Nk9mRTNQMFl4V3dMTE5yWQ?oc=5",
+  "date": "2026-12-15",
+  "summary": "CISA Adds Two Known Exploited Vulnerabilities to Catalog CISA (.gov)"
+ },
+ {
+  "uid": "CBMib0FVX3lxTE9CLTBjdU5NWTBpRWxmNzAzZHJabVl6VHRFYnZodVRHZFNibGM1bTBxNWV2Z2F4Yl9pWU1SMzFnN3Jzb1dQUDBvT2ZqS1dtTE1abEFaRjdDTF9RQVM2V1p0aWR1NHVGYzN4cHlPYkUzSQ",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Siemens Private Mendix Platform",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CLTBjdU5NWTBpRWxmNzAzZHJabVl6VHRFYnZodVRHZFNibGM1bTBxNWV2Z2F4Yl9pWU1SMzFnN3Jzb1dQUDBvT2ZqS1dtTE1abEFaRjdDTF9RQVM2V1p0aWR1NHVGYzN4cHlPYkUzSQ?oc=5",
+  "date": "2026-12-15",
+  "summary": "Siemens Private Mendix Platform CISA (.gov)"
+ },
+ {
+  "uid": "CBMib0FVX3lxTE9WY3lZUDU5Mm84RDJxTzFoQ18tSGFZdFIzR29xYlA0X1c0Q2Vtc0hTMXVkVHZwdzFFbVVra1NvbHJONVBsZl83WkwyZ3ZGaXVyZ3dGOEh5SHRtbDNQZW42ZVlpYVNhS2dpTW0wR0ZOdw",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Siemens WIBU CodeMeter Runtime",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WY3lZUDU5Mm84RDJxTzFoQ18tSGFZdFIzR29xYlA0X1c0Q2Vtc0hTMXVkVHZwdzFFbVVra1NvbHJONVBsZl83WkwyZ3ZGaXVyZ3dGOEh5SHRtbDNQZW42ZVlpYVNhS2dpTW0wR0ZOdw?oc=5",
+  "date": "2026-12-15",
+  "summary": "Siemens WIBU CodeMeter Runtime CISA (.gov)"
+ },
+ {
+  "uid": "CBMib0FVX3lxTE43ODQxdFZfM3RrUUVLSDhVMTJibGotTEVqa3o1YjBPRjgzQUdSV3B6dnZ6MUZISDVOM09HbWxJaGJuUWhsaTJiNEZqYTM1QmctakJaTVQwUW1WSE1sRTVPRnNJS0tld3lYTHhnVGRsaw",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Mitsubishi Electric GX Works3",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43ODQxdFZfM3RrUUVLSDhVMTJibGotTEVqa3o1YjBPRjgzQUdSV3B6dnZ6MUZISDVOM09HbWxJaGJuUWhsaTJiNEZqYTM1QmctakJaTVQwUW1WSE1sRTVPRnNJS0tld3lYTHhnVGRsaw?oc=5",
+  "date": "2026-12-15",
+  "summary": "Mitsubishi Electric GX Works3 CISA (.gov)"
+ },
+ {
+  "uid": "CBMie0FVX3lxTE1EYUJwaEY2Rk5NMHA3LVZoUjI0SmstaURQNDFXTlhUYkZrUFgxZ0FaOTFIRWtubDFWelFUNFViUWdQVDlmSmR5YUgyT1BMMzktX1ZVNmUtekJhQ1JLUi1yMkltb1AwcFZQc0NLMjJ1eGdBdm1CQ3V5T1hWNA",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Advance Care IP Nurse Call System",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EYUJwaEY2Rk5NMHA3LVZoUjI0SmstaURQNDFXTlhUYkZrUFgxZ0FaOTFIRWtubDFWelFUNFViUWdQVDlmSmR5YUgyT1BMMzktX1ZVNmUtekJhQ1JLUi1yMkltb1AwcFZQc0NLMjJ1eGdBdm1CQ3V5T1hWNA?oc=5",
+  "date": "2026-12-15",
+  "summary": "Advance Care IP Nurse Call System CISA (.gov)"
+ },
+ {
+  "uid": "CBMib0FVX3lxTE52WFA2MklKZEc1RFBxQTlObC14MVgtX0lYRFFqLXhCcks0cXB2b2Q2MlRST01XekR6ZS1Fc18zaThFdWktcDdvR3B6cWRiNkdTT21Sb3lvamlZUDFmZVVwa0w3RTBaaFpDTWJwQmlrcw",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Siemens SICAM FCM Configurator",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE52WFA2MklKZEc1RFBxQTlObC14MVgtX0lYRFFqLXhCcks0cXB2b2Q2MlRST01XekR6ZS1Fc18zaThFdWktcDdvR3B6cWRiNkdTT21Sb3lvamlZUDFmZVVwa0w3RTBaaFpDTWJwQmlrcw?oc=5",
+  "date": "2026-12-15",
+  "summary": "Siemens SICAM FCM Configurator CISA (.gov)"
+ },
+ {
+  "uid": "CBMib0FVX3lxTE9vYV9EWWdvMGNiTER0cFlYbW5Md01feHZSVFYySW03bmhoVUNzWkpHWUpDY3RmZGtjRkpOUFNyWWZzNXUzRWxRd3U5ZkYyVTMwNUJDUk1Ea3FsbjlOMmNrVkdqZWx0c2xjLVRCVjhrZw",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Schneider Electric PowerLogic Engineering Suite",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vYV9EWWdvMGNiTER0cFlYbW5Md01feHZSVFYySW03bmhoVUNzWkpHWUpDY3RmZGtjRkpOUFNyWWZzNXUzRWxRd3U5ZkYyVTMwNUJDUk1Ea3FsbjlOMmNrVkdqZWx0c2xjLVRCVjhrZw?oc=5",
+  "date": "2026-12-15",
+  "summary": "Schneider Electric PowerLogic Engineering Suite CISA (.gov)"
+ },
+ {
+  "uid": "CBMib0FVX3lxTFA3UUZOTTFFYXZoN1loYVMyQl85M0g2a0VCNUV3NW5HZXNXMjBobk14Q3I4WGlGQmFXOUVrYWl0LUFIc05HalJOV25jR1FrUjRmTjdRNGF0OEEwTmVFSktSOWU3TXRkMjFiNVBmWmdwaw",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3UUZOTTFFYXZoN1loYVMyQl85M0g2a0VCNUV3NW5HZXNXMjBobk14Q3I4WGlGQmFXOUVrYWl0LUFIc05HalJOV25jR1FrUjRmTjdRNGF0OEEwTmVFSktSOWU3TXRkMjFiNVBmWmdwaw?oc=5",
+  "date": "2026-12-15",
+  "summary": "Siemens SENTRON 7KT PAC1261 Data Manager CISA (.gov)"
+ }
+]
