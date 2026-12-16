@@ -198,6 +198,14 @@ nav:
           - Consumer platforms: clauses/sectors/consumer.md
           - Other sectors: clauses/sectors/other.md
           - Publications register: clauses/sectors/publications-register.md
+  - Open-weight AI:
+      - Overview: open-weight/README.md
+      - Definitions and licence types: open-weight/definitions.md
+      - Cyber lens: open-weight/cyber.md
+      - Privacy lens: open-weight/privacy.md
+      - Export-controls lens: open-weight/export-controls.md
+      - Cyber vs privacy vs export controls: open-weight/comparison.md
+      - Sources and status: open-weight/sources.md
   - Case studies:
       - Index: case-studies/README.md
       - Binance hack (Oct 2026): case-studies/binance-2026-hack.md

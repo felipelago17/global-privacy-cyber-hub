@@ -87,6 +87,7 @@ Tag each alternative by whose side it favours; see [Stance tags](stance-tags.md)
 
 ## Related clause modules
 
+- [Open-source vs open-weight analysis (cyber, privacy, export controls)](../open-weight/README.md)
 - [Software supply chain and SBOM](software-supply-chain-sbom.md)
 - [AI agent controls](ai-agent-controls.md)
 - [EU AI Act](eu-ai-act.md)
