@@ -64,6 +64,7 @@ Drafting starting point only. Square brackets are choices or figures to set per 
 
 ## Related clause modules
 
+- [Automated decision-making and AI agents](automated-decision-making.md)
 - [OWASP GenAI Top 10](owasp-genai-top-10.md)
 - [ISO/IEC 42001](iso-42001.md)
 - [EU AI Act](eu-ai-act.md)

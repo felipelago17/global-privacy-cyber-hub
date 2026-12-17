@@ -60,6 +60,7 @@ Defaults used across modules: Security Incident notice runs from awareness or re
 | [Subprocessor flow-down](subprocessor-flow-down.md) | Procedure | Subprocessor and fourth-party clause |
 | [Government access requests](government-access-requests.md) | Procedure | Government and law-enforcement request clause |
 | [AI agent controls](ai-agent-controls.md) | Procedure | Agent identity, action logging and human-approval clause |
+| [Automated decision-making and AI agents](automated-decision-making.md) | Procedure | Decision scope, human involvement, explanation, records and rights-request help |
 | [Exit and termination](exit-termination.md) | Procedure | Suspension, termination, data return and transition clause |
 | [Liability and insurance](liability-insurance.md) | Procedure | Liability allocation and cyber insurance clause |
 | [Negotiation positions and red flags](negotiation-positions.md) | Procedure | Priority order and red-flag screen for negotiations |
