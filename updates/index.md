@@ -4,6 +4,7 @@ Automated daily digest of privacy, cybersecurity and AI-governance developments 
 
 | Date | Digest |
 |---|---|
+| 2026-12-17 | [24 items](2026-12-17.md) |
 | 2026-12-16 | [59 items](2026-12-16.md) |
 | 2026-12-14 | [30 items](2026-12-14.md) |
 | 2026-12-13 | [8 items](2026-12-13.md) |
