@@ -7,7 +7,7 @@
 | Attribute | Detail |
 |---|---|
 | **Type** | Sector breakdown of the clause modules |
-| **Publications listed** | 16 |
+| **Publications listed** | 17 |
 | **Use** | Choose the base modules from the [index](../README.md), then apply the adjustments below |
 
 ## Why this sector differs
@@ -18,6 +18,7 @@ Energy suppliers touch operational technology (OT), safety systems and cross-bor
 
 | Authority | Publication | Date and status | Link | Link status |
 |---|---|---|---|---|
+| European Commission, DG Energy (contractor Guidehouse Germany) (EU) | Preparative study for a delegated act or policy initiatives on gas, hydrogen and oil cybersecurity (ENER B4 2024 143) | Dec 2026; abstract-level content only, full report not read; hydrogen findings tentative | [source](https://op.europa.eu/en/publication-detail/-/publication/7552e958-edfe-11f1-a9c0-01aa75ed71a1) | Seen in search results; confirm at source |
 | European Parliament and Council (EU) | Directive (EU) 2022/2557 (CER) on the resilience of critical entities | Member States to identify critical entities by 17 Jul 2026 (per secondary sources); covers measures such as background checks | [source](https://eur-lex.europa.eu/eli/dir/2022/2557/oj) | Seen in search results; confirm at source |
 | European Commission (EU) | Guidelines on the application of Article 13(5) of the CER Directive (C/2026/3712) | 13 Jul 2026; non-binding | [source](https://eur-lex.europa.eu/eli/C/2026/3712/oj/eng) | Seen in search results; confirm at source |
 | US DOE (CESER) with Energy Sector Control Systems Working Group (US) | Cybersecurity Procurement Language for Energy Delivery Systems | Apr 2014; non-binding; builds on the 2009 control-systems procurement language | [source](https://www.energy.gov/ceser/articles/cybersecurity-procurement-language-energy-delivery-april-2014) | Seen in search results; confirm at source |
