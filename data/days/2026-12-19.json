@@ -1,0 +1,317 @@
+[
+ {
+  "uid": "https://iapp.org/news/a/notes-from-the-iapp-canada-new-lawful-access-act-sparks-concerns-over-rejected-safeguards",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "Notes from the IAPP Canada: New Lawful Access Act sparks concerns over rejected safeguards",
+  "link": "https://iapp.org/news/a/notes-from-the-iapp-canada-new-lawful-access-act-sparks-concerns-over-rejected-safeguards",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://fpf.org/?p=251815",
+  "source": "Future of Privacy Forum",
+  "category": "Privacy & AI governance",
+  "title": "FPF Roundtable Looks Inside AI Agents to Map Privacy Risks and Safeguards",
+  "link": "https://fpf.org/blog/fpf-roundtable-looks-inside-ai-agents-to-map-privacy-risks-and-safeguards/",
+  "date": "2026-12-18",
+  "summary": "On December 15, 2026, the FPF Center for Artificial Intelligence held the second session of its four-part virtual roundtable series on agentic AI. In this roundtable, Agentic Data Flows: A Closer Look at Data Realities, Risks, and Safeguards, guest experts looked inside AI agent…"
+ },
+ {
+  "uid": "https://fpf.org/?p=251766",
+  "source": "Future of Privacy Forum",
+  "category": "Privacy & AI governance",
+  "title": "New FPF Report Examines State AI Legislative Landscape & What’s Ahead in 2027",
+  "link": "https://fpf.org/press-releases/new-fpf-report-examines-state-ai-legislative-landscape-whats-ahead-in-2027/",
+  "date": "2026-12-18",
+  "summary": "New analysis looks at policy trends, including a bipartisan interest in chatbots and how states are shifting to distinct regulatory models, along with federal-state dynamics WASHINGTON, D.C. – The Future of Privacy Forum (FPF), a global non-profit focused on data protection, AI,…"
+ },
+ {
+  "uid": "https://fpf.org/?p=251791",
+  "source": "Future of Privacy Forum",
+  "category": "Privacy & AI governance",
+  "title": "Rock, Paper, Privacy? When Data Protection Meets Minor Protection in the EU KIDS Act",
+  "link": "https://fpf.org/blog/rock-paper-privacy-when-data-protection-meets-minor-protection-in-the-eu-kids-act/",
+  "date": "2026-12-18",
+  "summary": "The European Commission’s recently proposed EU KIDS Act has brought minor protection to the forefront of digital policy discussions in Brussels. Recognizing that minors face particular risks and challenges when accessing social networking and other digital services, the draft la…"
+ },
+ {
+  "uid": "https://fpf.org/?p=251731",
+  "source": "Future of Privacy Forum",
+  "category": "Privacy & AI governance",
+  "title": "Demonstrating the Business Value of Privacy",
+  "link": "https://fpf.org/blog/demonstrating-the-business-value-of-privacy/",
+  "date": "2026-12-18",
+  "summary": "For many privacy, AI, or data governance teams, competition for resources is acute. FPF’s Privacy Executives Network is filled with highly capable and experienced privacy executives who have contended with this challenge throughout their careers. Earlier this year, FPF convened …"
+ },
+ {
+  "uid": "112645 at https://www.eff.org",
+  "source": "EFF Deeplinks",
+  "category": "Privacy & digital rights",
+  "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
+  "link": "https://www.eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
+  "date": "2026-12-18",
+  "summary": "Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long . The change was included in a last-minute funding bill passed last …"
+ },
+ {
+  "uid": "112644 at https://www.eff.org",
+  "source": "EFF Deeplinks",
+  "category": "Privacy & digital rights",
+  "title": "Reclaiming Control: We’ve Launched a Zine!",
+  "link": "https://www.eff.org/deeplinks/2026/12/reclaiming-control-weve-launched-zine",
+  "date": "2026-12-18",
+  "summary": "We’ve launched a zine ! That might sound like an anachronism at a time when all our essential services are being moved online—but this is exactly why we’re doing it. The zine was first presented earlier this year in collaboration with LUkmA at the \" Privacy Index \" exhibition in…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=218704",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Abbott Data Breach Reportedly Impacts Nearly 14.5 Million Individuals",
+  "link": "https://gbhackers.com/abbott-data-breach/",
+  "date": "2026-12-18",
+  "summary": "A data breach at Abbott’s Cancer Diagnostics division has reportedly affected nearly 14.5 million individuals after attackers gained unauthorized access to a limited number of internal systems. The healthcare company announced that it had completed its review of the affected fil…"
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51589",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+  "link": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+  "date": "2026-12-18",
+  "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51587",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Fake Job Interview Led to 1Password Data Breach",
+  "link": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+  "date": "2026-12-18",
+  "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51583",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+  "link": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+  "date": "2026-12-18",
+  "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+  "source": "Dark Reading",
+  "category": "Cyber incidents & threat intel",
+  "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+  "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+  "date": "2026-12-18",
+  "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era."
+ },
+ {
+  "uid": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+  "source": "Dark Reading",
+  "category": "Cyber incidents & threat intel",
+  "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+  "link": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+  "date": "2026-12-18",
+  "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog."
+ },
+ {
+  "uid": "169305fr",
+  "source": "CNIL",
+  "category": "EU data protection",
+  "title": "Revoir le webinaire - La procédure de sanction simplifiée",
+  "link": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
+  "date": "2026-12-18",
+  "summary": "La CNIL vous propose de décrypter un sujet ou une actualité en lien avec la protection des données à travers&nbsp;une série de webinaires. Retrouvez ce nouvel épisode consacré à la procédure de sanction simplifiée."
+ },
+ {
+  "uid": "169302fr",
+  "source": "CNIL",
+  "category": "EU data protection",
+  "title": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
+  "link": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
+  "date": "2026-12-18",
+  "summary": "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article&nbsp;10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé les critères de certification «&nbsp;sous-traitant&nbsp;» élaborés pa…"
+ },
+ {
+  "uid": "CBMitgFBVV95cUxPOXRBUW9iVi0zQ2FQR3JHWmc1TERVNkd3X3BCX2JWQ3l0QjBWSXNzN1VFZHlrbXVNVFR1WllxczZpR2VrTVlwSDlEamlDdTYxRGZSY2JpSkVsamtYZHVoTlpKY0JnbnBPS2pUVGFmTlhpVEwwZmZBSk4tQW13NDhDS2ZUNFFSaXAxTWNZWEJfYUEyYi1FVFFyX2xYYlRaRGFOa0c3QzJhWENsNlNRRUwzU29USTFEQQ",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "Joint statement on the increased level of cyber threat activities across the Union",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXRBUW9iVi0zQ2FQR3JHWmc1TERVNkd3X3BCX2JWQ3l0QjBWSXNzN1VFZHlrbXVNVFR1WllxczZpR2VrTVlwSDlEamlDdTYxRGZSY2JpSkVsamtYZHVoTlpKY0JnbnBPS2pUVGFmTlhpVEwwZmZBSk4tQW13NDhDS2ZUNFFSaXAxTWNZWEJfYUEyYi1FVFFyX2xYYlRaRGFOa0c3QzJhWENsNlNRRUwzU29USTFEQQ?oc=5",
+  "date": "2026-12-18",
+  "summary": "Joint statement on the increased level of cyber threat activities across the Union ENISA"
+ },
+ {
+  "uid": "CBMijAFBVV95cUxNa2s2bksya2N2QkFYYjlYRFFnOVdCVkhTUG5ydnFZVnlDMElEUm1NcGxFRXpqbGFrcmxIZTVpUUxPVjg4dlZrb0o4M25jQ2Q0LU1uLUNkakdXZDRwbW1JcDh1UzN2MkdRTXAwYnh0NUtKaTg1SDhQbTdteDV6d2J1cEFuMGdaSzRCQnRrbQ",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "ENISA Single Programming Document 2027-2029",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNa2s2bksya2N2QkFYYjlYRFFnOVdCVkhTUG5ydnFZVnlDMElEUm1NcGxFRXpqbGFrcmxIZTVpUUxPVjg4dlZrb0o4M25jQ2Q0LU1uLUNkakdXZDRwbW1JcDh1UzN2MkdRTXAwYnh0NUtKaTg1SDhQbTdteDV6d2J1cEFuMGdaSzRCQnRrbQ?oc=5",
+  "date": "2026-12-18",
+  "summary": "ENISA Single Programming Document 2027-2029 ENISA"
+ },
+ {
+  "uid": "CBMiiAFBVV95cUxNdHNsdnU0NlBKWFIyRHRxalVwVWFWYnF6SFVzR21nVlRBZkMtNHRhV3l0YlBlT2ZlY2lRRVhiS2hDNF8zV0lvSkppWUo5RUxJNFV5RWNjZ2pSZUszbEw5YmdhRXowUVp2QWpORlpmT1N4QU9SaDRzM25RSkpEQ0x6QWNtU1VYb2FF",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "India vs Sri Lanka ODI Series – Live Score and Match Updates Today - mta-sts.enisa.europa.eu",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdHNsdnU0NlBKWFIyRHRxalVwVWFWYnF6SFVzR21nVlRBZkMtNHRhV3l0YlBlT2ZlY2lRRVhiS2hDNF8zV0lvSkppWUo5RUxJNFV5RWNjZ2pSZUszbEw5YmdhRXowUVp2QWpORlpmT1N4QU9SaDRzM25RSkpEQ0x6QWNtU1VYb2FF?oc=5",
+  "date": "2026-12-19",
+  "summary": "India vs Sri Lanka ODI Series – Live Score and Match Updates Today mta-sts.enisa.europa.eu"
+ },
+ {
+  "uid": "CBMisAFBVV95cUxPRHpXN3psRXl1dmpkZndTRFJETklSdUpKdk11T0NjbElLby1feTZjNU5vOWU5SG1OMHFnVVlIOGhCNmo5LUtaNEtlNjM1ODdvQ25sYjUtRUpwUGdVQWRaTkN1c1BhbjdyZVgxWFdUR0ktcWh1WjhPUjZ5ZUI0cF9tQy00M1Rzd2JSNDlXVWpIVHV1SktncExycV9hWk9hb3NYeTJkcklva3U5bnMyRmg4eQ",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "_SL vs IND match updates Live Today Streams 19 December 2026 - mta-sts.enisa.europa.eu",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRHpXN3psRXl1dmpkZndTRFJETklSdUpKdk11T0NjbElLby1feTZjNU5vOWU5SG1OMHFnVVlIOGhCNmo5LUtaNEtlNjM1ODdvQ25sYjUtRUpwUGdVQWRaTkN1c1BhbjdyZVgxWFdUR0ktcWh1WjhPUjZ5ZUI0cF9tQy00M1Rzd2JSNDlXVWpIVHV1SktncExycV9hWk9hb3NYeTJkcklva3U5bnMyRmg4eQ?oc=5",
+  "date": "2026-12-19",
+  "summary": "_SL vs IND match updates Live Today Streams 19 December 2026 mta-sts.enisa.europa.eu"
+ },
+ {
+  "uid": "CBMihwFBVV95cUxQWmkyMFhCNzNrNVBock1TeHpNQllsbFNHa2xRUGVMZmNqc1p3aEVKNTBHY3JHbXpLYng1bXVvN0lVbjJiaURzaHFhUWxjalRhVjM2VTYxOUNMS3E0NE54YWVKWXBIN0NYWVNkWHRIXzVYT2ZMQWhzNmlScHZxVGN3Tl92bmpubFE",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "How to Get Real Instagram Followers for Free - mta-sts.enisa.europa.eu",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWmkyMFhCNzNrNVBock1TeHpNQllsbFNHa2xRUGVMZmNqc1p3aEVKNTBHY3JHbXpLYng1bXVvN0lVbjJiaURzaHFhUWxjalRhVjM2VTYxOUNMS3E0NE54YWVKWXBIN0NYWVNkWHRIXzVYT2ZMQWhzNmlScHZxVGN3Tl92bmpubFE?oc=5",
+  "date": "2026-12-19",
+  "summary": "How to Get Real Instagram Followers for Free mta-sts.enisa.europa.eu"
+ },
+ {
+  "uid": "CBMiiAFBVV95cUxPQnB1aDZRMWJ0UkVmSVU1M2FNY0dFaWRqanJRQ0tOZVdhZVEyc0c2SkNnbG55LWhCOUZtSGg2TDBTM1RjdDNyY0tldGo5b3FDX1B2SU5iVlI1UXFYdTlQRzBXakFvU1VxSTdkT2E2aFFhOHhVWE5FSGhINERlZ1c3VFpyZzRHNURv",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "Free TikTok Followers Online – Complete Guide - mta-sts.enisa.europa.eu",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnB1aDZRMWJ0UkVmSVU1M2FNY0dFaWRqanJRQ0tOZVdhZVEyc0c2SkNnbG55LWhCOUZtSGg2TDBTM1RjdDNyY0tldGo5b3FDX1B2SU5iVlI1UXFYdTlQRzBXakFvU1VxSTdkT2E2aFFhOHhVWE5FSGhINERlZ1c3VFpyZzRHNURv?oc=5",
+  "date": "2026-12-19",
+  "summary": "Free TikTok Followers Online – Complete Guide mta-sts.enisa.europa.eu"
+ },
+ {
+  "uid": "CBMijAFBVV95cUxOS1dPdDc0R2prOHdGdXRoSEpqSGJ1SFBvT2hVY01USV9Ud09sTVRHS2RCWkpueDI1MHdIZGhscjM0dExLM2dMSl95SXdIZlpxc0x2a25kLUZRbTNnbS1rb2tadVFPMi1MZG9qREtUY1Y0VTk3Q1JSbzlYNC0xNWlVdHZKZjNSbWp4MTNKMA",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "How to Boost TikTok Followers and Engagement - mta-sts.enisa.europa.eu",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOS1dPdDc0R2prOHdGdXRoSEpqSGJ1SFBvT2hVY01USV9Ud09sTVRHS2RCWkpueDI1MHdIZGhscjM0dExLM2dMSl95SXdIZlpxc0x2a25kLUZRbTNnbS1rb2tadVFPMi1MZG9qREtUY1Y0VTk3Q1JSbzlYNC0xNWlVdHZKZjNSbWp4MTNKMA?oc=5",
+  "date": "2026-12-19",
+  "summary": "How to Boost TikTok Followers and Engagement mta-sts.enisa.europa.eu"
+ },
+ {
+  "uid": "CBMikAFBVV95cUxPc2diUnhna2dXR1A3SV83NTlSNmFDNXQxX1hqS09mY3RTc3dGVlI5bmQ4WVJWeXlWNXlPZGN0WnhsYXd1aFhxNUdmaFkwSnc0MmhVZ1NtQ3R4akh3U3E1c2pWVTNaMUV5N0dDZER6N3lFSVNkNjNzMmYxWTh6bUo4T3lKQmR0NVEtaFJPZ1Y3Qy0",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "Instagram Followers Growth Strategy for 2026 - mta-sts.enisa.europa.eu",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc2diUnhna2dXR1A3SV83NTlSNmFDNXQxX1hqS09mY3RTc3dGVlI5bmQ4WVJWeXlWNXlPZGN0WnhsYXd1aFhxNUdmaFkwSnc0MmhVZ1NtQ3R4akh3U3E1c2pWVTNaMUV5N0dDZER6N3lFSVNkNjNzMmYxWTh6bUo4T3lKQmR0NVEtaFJPZ1Y3Qy0?oc=5",
+  "date": "2026-12-19",
+  "summary": "Instagram Followers Growth Strategy for 2026 mta-sts.enisa.europa.eu"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFBLNnFVODdkem9IN1hCWTBveFpvc3dqdkZiRVNyUEg1bHViZVZlQk5OTkZJVXpHNFlYd2s2eTV6ZVVBT0Z2Q3ROclBYcDBJSERZYmtfc0tsVG8",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "ADVOCA HEALTH LTD",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLNnFVODdkem9IN1hCWTBveFpvc3dqdkZiRVNyUEg1bHViZVZlQk5OTkZJVXpHNFlYd2s2eTV6ZVVBT0Z2Q3ROclBYcDBJSERZYmtfc0tsVG8?oc=5",
+  "date": "2026-12-18",
+  "summary": "ADVOCA HEALTH LTD ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE5idXROaGk3eWMzRnFYa203dU85RDBCTWtUQ0pjOXBxcVdoV0JQX0ZETk9ueFc0WlBiNXZPOTJJOEMwdWY2Z19HaE9ZeGVsUkZWTDhHaXZkd0w",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "BX1 Group Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5idXROaGk3eWMzRnFYa203dU85RDBCTWtUQ0pjOXBxcVdoV0JQX0ZETk9ueFc0WlBiNXZPOTJJOEMwdWY2Z19HaE9ZeGVsUkZWTDhHaXZkd0w?oc=5",
+  "date": "2026-12-18",
+  "summary": "BX1 Group Ltd ICO"
+ },
+ {
+  "uid": "CBMiggFBVV95cUxPWmRNcmRTdUpUcmRxRm5kMlVDVjhTdFFYc2xXcWV6TjB3VDdqZFFYSUp4Vm1NS2VSeU9aVHh5dHdLVTNOcTV4SGJkQWRyRV9QRU94T09NS3JkdDZfbzJaOHNLOE1xOThNRm5XS0hrT0pONkc2cElkbGtDNWFEcXg3MkpR",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "HM Revenue & Customs",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWmRNcmRTdUpUcmRxRm5kMlVDVjhTdFFYc2xXcWV6TjB3VDdqZFFYSUp4Vm1NS2VSeU9aVHh5dHdLVTNOcTV4SGJkQWRyRV9QRU94T09NS3JkdDZfbzJaOHNLOE1xOThNRm5XS0hrT0pONkc2cElkbGtDNWFEcXg3MkpR?oc=5",
+  "date": "2026-12-18",
+  "summary": "HM Revenue & Customs ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE5yN2tMQm9yZmJHWVZlN0pyZHVaakVZaW5fcHZpQzM4V2FsOXlYREF4WGNCd0dRbThWRFZLbnI3bDdOdnJ6dmQ4eVBzOEdDZXlITUNsNU1YSWg",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Ea Pharma2 Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yN2tMQm9yZmJHWVZlN0pyZHVaakVZaW5fcHZpQzM4V2FsOXlYREF4WGNCd0dRbThWRFZLbnI3bDdOdnJ6dmQ4eVBzOEdDZXlITUNsNU1YSWg?oc=5",
+  "date": "2026-12-18",
+  "summary": "Ea Pharma2 Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE51cWFfeHhiTXp2eGpCWXNfaVo1Vkk5WnpLZlV0R3BqblNLTHhWa0FWOV85S043NmVld2NlNjc2MTdGWVVVajNfRlFBVDBSMXRqT1VtZ1NNRV8",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Aim Noremac Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51cWFfeHhiTXp2eGpCWXNfaVo1Vkk5WnpLZlV0R3BqblNLTHhWa0FWOV85S043NmVld2NlNjc2MTdGWVVVajNfRlFBVDBSMXRqT1VtZ1NNRV8?oc=5",
+  "date": "2026-12-17",
+  "summary": "Aim Noremac Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFAzcmtCZGVIYXAzQjNBaUJ1YldqTGNjV2JxaEtqV1I5Q1B6SVBISk1Mbm1fUnczaGhUTFVrd2VUQ1NtM3MwVkxFU19WVDNZME53S25FLVRiNDc",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Premier Carriage Wedding Cars Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzcmtCZGVIYXAzQjNBaUJ1YldqTGNjV2JxaEtqV1I5Q1B6SVBISk1Mbm1fUnczaGhUTFVrd2VUQ1NtM3MwVkxFU19WVDNZME53S25FLVRiNDc?oc=5",
+  "date": "2026-12-18",
+  "summary": "Premier Carriage Wedding Cars Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE1hSS0tbHNvVGU3aVRsSmdyX0U1eVVILXJzNHl2MWRaUUNrS2pUUUt2UFNHMnhjU1BLRXROQzVVOGRDVFdKWjNnRy0yRVRxUUFxTFZ4SEhuVWI",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Pathway Software (UK) Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hSS0tbHNvVGU3aVRsSmdyX0U1eVVILXJzNHl2MWRaUUNrS2pUUUt2UFNHMnhjU1BLRXROQzVVOGRDVFdKWjNnRy0yRVRxUUFxTFZ4SEhuVWI?oc=5",
+  "date": "2026-12-18",
+  "summary": "Pathway Software (UK) Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFA5cjNuR1d6Uzk5eEVDTmtBWGY0SDhKeUVmY3FRdDN0RnRESVU3emZDbGNVYXptOXBLWGNxUlVuVzBYOFcxTW5wQThBWWNLVHBFSWNfa3ZOYU4",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "JUSTIN CLARK LTD",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5cjNuR1d6Uzk5eEVDTmtBWGY0SDhKeUVmY3FRdDN0RnRESVU3emZDbGNVYXptOXBLWGNxUlVuVzBYOFcxTW5wQThBWWNLVHBFSWNfa3ZOYU4?oc=5",
+  "date": "2026-12-18",
+  "summary": "JUSTIN CLARK LTD ICO"
+ },
+ {
+  "uid": "CBMipgFBVV95cUxQWUVNZUVQQ2g2aldsSkVreVVTMHhTUnE4MUxTSG1yUHFwZUNuNXg0WnphdjJzbEtvZU9nai1MNDZLVDNkclJrZVUtNmdOSWdqbFFCWlJ2YnVKMkwxcnZqZUQtemtqMXMxdWJHWUJrQUxUdGJjZEJ3cHBacDlSLV9jb0xiYUpUTExvY214cGdscHlhTS15Sk9WRk8yMXk1LW02UjF1OWFB",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWUVNZUVQQ2g2aldsSkVreVVTMHhTUnE4MUxTSG1yUHFwZUNuNXg0WnphdjJzbEtvZU9nai1MNDZLVDNkclJrZVUtNmdOSWdqbFFCWlJ2YnVKMkwxcnZqZUQtemtqMXMxdWJHWUJrQUxUdGJjZEJ3cHBacDlSLV9jb0xiYUpUTExvY214cGdscHlhTS15Sk9WRk8yMXk1LW02UjF1OWFB?oc=5",
+  "date": "2026-12-18",
+  "summary": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog CISA (.gov)"
+ },
+ {
+  "uid": "CBMib0FVX3lxTE1scHA1Zjl6OFg5MktxVkg5OTRKTUdWM2ZkTXlCMVVFRUdib2ZXNE1ISnA3bjk3NTBmWmduUjV0RmRHV09nU0Nid2V0dHpTSkwxV3BRc0t6enBhVFRvSlpvX3pzR3FLaEthZWpfR3Ewcw",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Tenda Technology Co. HG15",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1scHA1Zjl6OFg5MktxVkg5OTRKTUdWM2ZkTXlCMVVFRUdib2ZXNE1ISnA3bjk3NTBmWmduUjV0RmRHV09nU0Nid2V0dHpTSkwxV3BRc0t6enBhVFRvSlpvX3pzR3FLaEthZWpfR3Ewcw?oc=5",
+  "date": "2026-12-17",
+  "summary": "Tenda Technology Co. HG15 CISA (.gov)"
+ },
+ {
+  "uid": "CBMib0FVX3lxTE5pQVAta1pnMjZ3aVltazBMS3M1bGx4dGQybEJNNk40WWFRYkpTcmlYMDZJLU9pRjlraVdfVU1mVzN3WGRGcTdfSkhKVlBjaVRMaThYRHh1X0o3UWp3aDlRS2wwcHdlLXcwd2Rrc2VFRQ",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "DPS Telecom NetGuardian832-G5",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5pQVAta1pnMjZ3aVltazBMS3M1bGx4dGQybEJNNk40WWFRYkpTcmlYMDZJLU9pRjlraVdfVU1mVzN3WGRGcTdfSkhKVlBjaVRMaThYRHh1X0o3UWp3aDlRS2wwcHdlLXcwd2Rrc2VFRQ?oc=5",
+  "date": "2026-12-17",
+  "summary": "DPS Telecom NetGuardian832-G5 CISA (.gov)"
+ },
+ {
+  "uid": "CBMib0FVX3lxTE56MDdHV0cwTDkwT3AyUW9NMUFmUUlCMWxSaWFOeXRPN1NWYzVGSTAyMndTZFlzNGNKNDJIQWJydkI4bG5Cd1V4bkkzZ2VfX01wa3VNWW9zMWFwMXA4a0VhZVdNbG5mMzg3ci01SmZBdw",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Tycon Systems TPDIN-SC48-20",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56MDdHV0cwTDkwT3AyUW9NMUFmUUlCMWxSaWFOeXRPN1NWYzVGSTAyMndTZFlzNGNKNDJIQWJydkI4bG5Cd1V4bkkzZ2VfX01wa3VNWW9zMWFwMXA4a0VhZVdNbG5mMzg3ci01SmZBdw?oc=5",
+  "date": "2026-12-17",
+  "summary": "Tycon Systems TPDIN-SC48-20 CISA (.gov)"
+ }
+]
