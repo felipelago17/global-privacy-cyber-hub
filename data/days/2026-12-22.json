@@ -1,0 +1,335 @@
+[
+ {
+  "uid": "https://iapp.org/news/a/planning-for-systems-to-fail-cyber-resiliency-in-the-age-of-ai",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "Planning for systems to fail: Cyber resiliency in the age of AI",
+  "link": "https://iapp.org/news/a/planning-for-systems-to-fail-cyber-resiliency-in-the-age-of-ai",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://iapp.org/news/a/thought-for-the-week-what-comes-next-six-questions-every-ceo-should-be-asking-in-response-to-ai-assisted-cyberattacks",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "Thought for the week: What comes next? Six questions every CEO should be asking in response to AI-assisted cyberattacks",
+  "link": "https://iapp.org/news/a/thought-for-the-week-what-comes-next-six-questions-every-ceo-should-be-asking-in-response-to-ai-assisted-cyberattacks",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://iapp.org/news/a/calprivacy-launches-recruitment-for-next-executive-director",
+  "source": "IAPP",
+  "category": "Privacy & AI governance",
+  "title": "CalPrivacy launches recruitment for next executive director",
+  "link": "https://iapp.org/news/a/calprivacy-launches-recruitment-for-next-executive-director",
+  "date": "",
+  "summary": ""
+ },
+ {
+  "uid": "https://fpf.org/?p=251804",
+  "source": "Future of Privacy Forum",
+  "category": "Privacy & AI governance",
+  "title": "Year in Review 2026",
+  "link": "https://fpf.org/blog/year-in-review-2026/",
+  "date": "2026-12-21",
+  "summary": "Author: Paige Garvin, FPF Communications Intern In 2026, FPF expanded its work across key areas of data governance, advancing activities across a broad range of issues including artificial intelligence, youth privacy and online safety, AgeTech, cross-border data transfers, and e…"
+ },
+ {
+  "uid": "https://fpf.org/?p=251800",
+  "source": "Future of Privacy Forum",
+  "category": "Privacy & AI governance",
+  "title": "Five Big Questions (and Zero Predictions) for the U.S. Privacy, AI, and Youth Online Safety Landscape in 2027",
+  "link": "https://fpf.org/blog/five-big-questions-and-zero-predictions-for-the-u-s-privacy-ai-and-youth-online-safety-landscape-in-2027/",
+  "date": "2026-12-21",
+  "summary": "Last year, we noted how intertwined privacy, youth, and AI policy debates had become. A year later, the lines between them are harder to find at all. More enforcement actions now allege privacy violations, deceptive safety claims, and harms to minors. Regulatory mechanisms for a…"
+ },
+ {
+  "uid": "112643 at https://www.eff.org",
+  "source": "EFF Deeplinks",
+  "category": "Privacy & digital rights",
+  "title": "In This Challenge, We All Win",
+  "link": "https://www.eff.org/deeplinks/2026/12/challenge-we-all-win",
+  "date": "2026-12-22",
+  "summary": "We are at an inflection point of extraordinary technological possibility and peril— exactly what EFF was purpose-built to tackle. All we need is you on our side. Donate TODAY Join THE MOVEMENT FOR PRIVACY & FREE EXPRESSION Donate to EFF by December 31 and you’ll help unlock Year…"
+ },
+ {
+  "uid": "112647 at https://www.eff.org",
+  "source": "EFF Deeplinks",
+  "category": "Privacy & digital rights",
+  "title": "Victory! New York Governor Vetoes Threat to the Open Web",
+  "link": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+  "date": "2026-12-21",
+  "summary": "New York’s Stealth Crawler Protection Act , a bill that would have made it impossible for automated tools to gather information from the public web without disclosing the identity and purpose of the people behind the tools, has been vetoed by Governor Kathy Hochul. We applaud th…"
+ },
+ {
+  "uid": "https://cybersecuritynews.com/?p=187036",
+  "source": "Cyber Security News",
+  "category": "Cyber incidents & threat intel",
+  "title": "PyMilvus Supply Chain Attack Targets AWS, GitHub and AI Developer Credentials",
+  "link": "https://cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack/",
+  "date": "2026-12-22",
+  "summary": "A malicious release of PyMilvus, the official Python SDK for the Milvus vector database, targeted AWS credentials, source control tokens and authentication data used by AI developer tools. The affected version, pymilvus 3.0.6, was published to the Python Package Index (PyPI) on …"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=219566",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "U.S. Indicts Two ShinyHunters Hackers and BreachForums Founders Over Massive Data Theft",
+  "link": "https://gbhackers.com/u-s-indicts-two-shinyhunters-hackers-and-breachforums-founders/",
+  "date": "2026-12-22",
+  "summary": "U.S. prosecutors unsealed an indictment on December 21 charging two alleged members of the ShinyHunters hacking group with data theft from more than 60 companies and operating BreachForums, an online marketplace for stolen information. The defendants, Adel Zohair El Mainy, 23, o…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=219502",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "Microsoft Links ISP Breach to CyberStrikeAI After Hackers Access Subscriber Records",
+  "link": "https://gbhackers.com/cyberstrikeai-powered-attack/",
+  "date": "2026-12-22",
+  "summary": "Microsoft has tied an intrusion at an internet service provider to infrastructure running a threat actor-controlled CyberStrikeAI console. The attackers reached subscriber records and spread across servers within minutes. The case shows how agentic offensive frameworks (AOFs) co…"
+ },
+ {
+  "uid": "https://gbhackers.com/?p=219463",
+  "source": "GBHackers",
+  "category": "Cyber incidents & threat intel",
+  "title": "IKEA Confirms Customer Data Theft Following Third-Party Yotpo Data Breach",
+  "link": "https://gbhackers.com/ikea-confirms-customer-data-theft/",
+  "date": "2026-12-22",
+  "summary": "IKEA has confirmed that personal data belonging to some customers was accessed without authorization and copied from systems operated by Yotpo. This third-party provider supports product ratings and reviews on IKEA.com. In a December 19 notice to IKEA Family members, the retaile…"
+ },
+ {
+  "uid": "https://krebsonsecurity.com/?p=74848",
+  "source": "Krebs on Security",
+  "category": "Cyber incidents & threat intel",
+  "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+  "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+  "date": "2026-12-21",
+  "summary": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Ne…"
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51654",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+  "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+  "date": "2026-12-22",
+  "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51652",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+  "link": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+  "date": "2026-12-22",
+  "summary": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.securityweek.com/?p=51634",
+  "source": "SecurityWeek",
+  "category": "Cyber incidents & threat intel",
+  "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+  "link": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+  "date": "2026-12-21",
+  "summary": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek ."
+ },
+ {
+  "uid": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+  "source": "Dark Reading",
+  "category": "Cyber incidents & threat intel",
+  "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+  "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+  "date": "2026-12-21",
+  "summary": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps."
+ },
+ {
+  "uid": "https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold/",
+  "source": "Infosecurity Magazine",
+  "category": "Cyber incidents & threat intel",
+  "title": "ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw",
+  "link": "https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold/",
+  "date": "2026-12-22",
+  "summary": "The UK’s data protection regulator has chosen not to fine HMRC for a breach impacting 8.5 million taxpayers"
+ },
+ {
+  "uid": "https://www.microsoft.com/en-us/security/blog/?p=151557",
+  "source": "Microsoft Security Blog",
+  "category": "Vendor threat research",
+  "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+  "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+  "date": "2026-12-22",
+  "summary": "Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation. The post Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX appeared first on Microsoft Security Blog ."
+ },
+ {
+  "uid": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
+  "source": "Trail of Bits",
+  "category": "AI & agent security",
+  "title": "Escaping the Lean web editor's sandbox",
+  "link": "https://blog.trailofbits.com/2026/12/22/escaping-the-lean-web-editors-sandbox/",
+  "date": "2026-12-22",
+  "summary": "We found a sandbox escape bug in Lean’s web editor that allows one user’s session to read messages created in another user’s session, breaking the editor’s intended isolation. The issue was caused by a missing flag in the editor’s sandbox configuration, which affected the interp…"
+ },
+ {
+  "uid": "CBMinwFBVV95cUxQd3VIUm1kSVdCcnBmYlN6ejNEQjZValFSaTBPQl9wT3VlcDBycW9wR3ZXQUFaRlBHRk5oV1d4TlBUT1hudXM0OE1IWVZ1VmFXbzQ1YlNLNEljZzV3d1lNblowVE9acnJqU1BCUjczSGE4N1R1dkFXckg4WWdqT21xeEZkSUFrT25SY3pYUHRLWDVGLVdwZ0tfeE9CZEZiWmM",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "!*~~[VER EM DIRECTO]GRÁTIS - mta-sts.enisa.europa.eu",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQd3VIUm1kSVdCcnBmYlN6ejNEQjZValFSaTBPQl9wT3VlcDBycW9wR3ZXQUFaRlBHRk5oV1d4TlBUT1hudXM0OE1IWVZ1VmFXbzQ1YlNLNEljZzV3d1lNblowVE9acnJqU1BCUjczSGE4N1R1dkFXckg4WWdqT21xeEZkSUFrT25SY3pYUHRLWDVGLVdwZ0tfeE9CZEZiWmM?oc=5",
+  "date": "2026-12-19",
+  "summary": "!*~~[VER EM DIRECTO]GRÁTIS mta-sts.enisa.europa.eu"
+ },
+ {
+  "uid": "CBMimgFBVV95cUxNOUdNS0drYzlvSUJtX0hUQXFTaEYxTHV1RWYzcTBMZ3Noak91NVdEbU1laGRkTUxHd3ZUZy1ma1RLa2xsTXQxSWZmeUxpSzFWOFdfWm5IbzVQWGZvQXU5a2JSY0p6UndkWUFSUVFVSkJfd25FZUtLOTMwOFZhQUptX0Vtb0pVelI0d2NlRjZLOW9MWGdrQVd4RVdB",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "+@~+[HOJE!!+ Barcelona @ Real Sociedad Transmissões em direto - mta-sts.enisa.europa.eu",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOUdNS0drYzlvSUJtX0hUQXFTaEYxTHV1RWYzcTBMZ3Noak91NVdEbU1laGRkTUxHd3ZUZy1ma1RLa2xsTXQxSWZmeUxpSzFWOFdfWm5IbzVQWGZvQXU5a2JSY0p6UndkWUFSUVFVSkJfd25FZUtLOTMwOFZhQUptX0Vtb0pVelI0d2NlRjZLOW9MWGdrQVd4RVdB?oc=5",
+  "date": "2026-12-19",
+  "summary": "+@~+[HOJE!!+ Barcelona @ Real Sociedad Transmissões em direto mta-sts.enisa.europa.eu"
+ },
+ {
+  "uid": "CBMimwFBVV95cUxQUkhTU0lHMkJ2OGZIOE5WTzhuZUxhd1hJQU91OXlDVlJKSmNzd3FYN09HY2NPQXVVaEtORkNBUVNXb1gyMnJCSW55NzFJMkpKMFRMaFlxUWVKaXktRlR6dGNPSGVDQUt0X2dXaEdFTnVyNlJNcGFrOVZXRDk2X240cHhfSFZxUklxc0gwQmlIV3JCT1RENHIySHpSTQ",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "_(DIFFUSION EN DIRECT !) FC Barcelone - Real Sociedad en direct - mta-sts.enisa.europa.eu",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUkhTU0lHMkJ2OGZIOE5WTzhuZUxhd1hJQU91OXlDVlJKSmNzd3FYN09HY2NPQXVVaEtORkNBUVNXb1gyMnJCSW55NzFJMkpKMFRMaFlxUWVKaXktRlR6dGNPSGVDQUt0X2dXaEdFTnVyNlJNcGFrOVZXRDk2X240cHhfSFZxUklxc0gwQmlIV3JCT1RENHIySHpSTQ?oc=5",
+  "date": "2026-12-19",
+  "summary": "_(DIFFUSION EN DIRECT !) FC Barcelone - Real Sociedad en direct mta-sts.enisa.europa.eu"
+ },
+ {
+  "uid": "CBMimAFBVV95cUxNTklZQlBTdFFYNWNtOGUyOE9aNUszN3hIVU9DSGtQOWtvNHhNQjdJMWlHWUlCVE16Yi1uUlZoQUNEYnp3eTZpd1kxbHF4ZEZIdXktMUp1SmpYZUlBYThBdnhBRHVHNV9oOFl3UzJOSDRoM1R1Uk8tX1VmR3VzX0hrQzEzLXBKRlRRTlZKODBRSG9aRXI4QVJtNA",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "HERE’s*! Anthony Cacace vs Nick Ball Live Online Today - mta-sts.enisa.europa.eu",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTklZQlBTdFFYNWNtOGUyOE9aNUszN3hIVU9DSGtQOWtvNHhNQjdJMWlHWUlCVE16Yi1uUlZoQUNEYnp3eTZpd1kxbHF4ZEZIdXktMUp1SmpYZUlBYThBdnhBRHVHNV9oOFl3UzJOSDRoM1R1Uk8tX1VmR3VzX0hrQzEzLXBKRlRRTlZKODBRSG9aRXI4QVJtNA?oc=5",
+  "date": "2026-12-19",
+  "summary": "HERE’s*! Anthony Cacace vs Nick Ball Live Online Today mta-sts.enisa.europa.eu"
+ },
+ {
+  "uid": "CBMinAFBVV95cUxOUGR2UFZQNS1GNU03N0kyX1ZzbWEyaTlMQjZycGd0V3Nka0N5UTFlT2hJWklfVGNUdjF4TDJXS2Vvb2R5WWI4aGk5U1VNZVBkUkRBQThoanl2ZmFSdkdwQWE0ZHRPWTdNNXMxMHhScU9ZTUkyN1lkQU5MV1NGQ0tPem9uNDZFa3piT3VFN1Ixa1FSWnJrSk54R3YwMVk",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "^Barcelona x Real Sociedad GRÁTIS! Transmissão ao vivo - mta-sts.enisa.europa.eu",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUGR2UFZQNS1GNU03N0kyX1ZzbWEyaTlMQjZycGd0V3Nka0N5UTFlT2hJWklfVGNUdjF4TDJXS2Vvb2R5WWI4aGk5U1VNZVBkUkRBQThoanl2ZmFSdkdwQWE0ZHRPWTdNNXMxMHhScU9ZTUkyN1lkQU5MV1NGQ0tPem9uNDZFa3piT3VFN1Ixa1FSWnJrSk54R3YwMVk?oc=5",
+  "date": "2026-12-19",
+  "summary": "^Barcelona x Real Sociedad GRÁTIS! Transmissão ao vivo mta-sts.enisa.europa.eu"
+ },
+ {
+  "uid": "CBMinAFBVV95cUxPbVBrS2FIOXJSMTFCQ1VMU2tMd2lmY1NkMWlTMm1rZFJEdjZ2ZG13aWJhZVBoZXJDcDVGWWZFbHhleUx2NHlIVlJWX3BkRHU0blV2RUV3VzBEZXRaV3NJbmF4Zm9SdDBqSXNhUHZNRks3WDBSU21wbV9TMWYzTlRRTmlCN2ExajlBeGpGZWxXeDhHRHV4M1RKUnp1Sno",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "#Barcelona - Real Sociedad Futebol em direto online - mta-sts.enisa.europa.eu",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbVBrS2FIOXJSMTFCQ1VMU2tMd2lmY1NkMWlTMm1rZFJEdjZ2ZG13aWJhZVBoZXJDcDVGWWZFbHhleUx2NHlIVlJWX3BkRHU0blV2RUV3VzBEZXRaV3NJbmF4Zm9SdDBqSXNhUHZNRks3WDBSU21wbV9TMWYzTlRRTmlCN2ExajlBeGpGZWxXeDhHRHV4M1RKUnp1Sno?oc=5",
+  "date": "2026-12-19",
+  "summary": "#Barcelona - Real Sociedad Futebol em direto online mta-sts.enisa.europa.eu"
+ },
+ {
+  "uid": "CBMilgFBVV95cUxPeHRaN2tXeFk5elBfQzVka0tJeWhRaTc0UTZsbVdfQjBUSnBnTEdTajc3Qk1BcnQxZFpla0Y4eVJWTTdRS24zQjdqdUlPb0E1Z2hpeTdjeC12VHlvTjkwTEJBNzZMTERDVlFGRHM4SnpNaFZXR1hFdGtfV0dJaTBQSTU5VzVweFduVFRqSVZiV0pvUW9uemc",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "[Official™!] Barcelona - Real Sociedad ＦＲＥＥ：LIVE ＳＴＲＥＡ.Ｍs - mta-sts.enisa.europa.eu",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeHRaN2tXeFk5elBfQzVka0tJeWhRaTc0UTZsbVdfQjBUSnBnTEdTajc3Qk1BcnQxZFpla0Y4eVJWTTdRS24zQjdqdUlPb0E1Z2hpeTdjeC12VHlvTjkwTEJBNzZMTERDVlFGRHM4SnpNaFZXR1hFdGtfV0dJaTBQSTU5VzVweFduVFRqSVZiV0pvUW9uemc?oc=5",
+  "date": "2026-12-19",
+  "summary": "[Official™!] Barcelona - Real Sociedad ＦＲＥＥ：LIVE ＳＴＲＥＡ.Ｍs mta-sts.enisa.europa.eu"
+ },
+ {
+  "uid": "CBMioAFBVV95cUxNOEUzY2pyWmxlQXQyRTh3ZC1rXzVMRlplZnM0NjRxbndSNU02M3FDZmkycEVZYUkyRmE5NXREZFQ3Y3pYbGRiRGRBXzNvMGhKczV1ZjJhWUVNUHowRGRMeDZtdWpwZi1mQlRsczcwV3ZNQW5tc1l1WUhLWVlJQTU4RE1OTkFyaGFkU0piMEcxMkVES2hjQ1UzRUVLZFd3YUFt",
+  "source": "ENISA (via Google News)",
+  "category": "EU cybersecurity",
+  "title": "!+++[DIFFUSION EN DIRECT] GRATUIT ! Regardez le match FC Barcelone - Real Sociedad en direct - mta-sts.enisa.europa.eu",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOEUzY2pyWmxlQXQyRTh3ZC1rXzVMRlplZnM0NjRxbndSNU02M3FDZmkycEVZYUkyRmE5NXREZFQ3Y3pYbGRiRGRBXzNvMGhKczV1ZjJhWUVNUHowRGRMeDZtdWpwZi1mQlRsczcwV3ZNQW5tc1l1WUhLWVlJQTU4RE1OTkFyaGFkU0piMEcxMkVES2hjQ1UzRUVLZFd3YUFt?oc=5",
+  "date": "2026-12-19",
+  "summary": "!+++[DIFFUSION EN DIRECT] GRATUIT ! Regardez le match FC Barcelone - Real Sociedad en direct mta-sts.enisa.europa.eu"
+ },
+ {
+  "uid": "CBMi2wFBVV95cUxQdmY4c1IzWUgtYU5NSEtEVXU5NFl0aXdQVUphZXZHTDlnOVpKZVVtSXp6QmViR0pTckJmYmZwMDBkX1l0Q3p5ZzJFa1RLOHIxY0NobmlWcTkwTG5iMjNwdjJmNVp3U0VGLWFPSS1CMjBidm1sd3BtNlh0dkx3WllzQnhnbmhUeDBKTFU2b1FKY1VEcW9SRkt0dXVvaFJyOFhwRVI3MGhkVlRGcEdsVnRWbkozLWJJUTZJYndTQjlOcWNZZkY1SUpLbGhYdi1hNzRabVJzOGdGTDloaWM",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "HMRC reprimanded over cyber security failings affecting 8.5 million people",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdmY4c1IzWUgtYU5NSEtEVXU5NFl0aXdQVUphZXZHTDlnOVpKZVVtSXp6QmViR0pTckJmYmZwMDBkX1l0Q3p5ZzJFa1RLOHIxY0NobmlWcTkwTG5iMjNwdjJmNVp3U0VGLWFPSS1CMjBidm1sd3BtNlh0dkx3WllzQnhnbmhUeDBKTFU2b1FKY1VEcW9SRkt0dXVvaFJyOFhwRVI3MGhkVlRGcEdsVnRWbkozLWJJUTZJYndTQjlOcWNZZkY1SUpLbGhYdi1hNzRabVJzOGdGTDloaWM?oc=5",
+  "date": "2026-12-22",
+  "summary": "HMRC reprimanded over cyber security failings affecting 8.5 million people ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFBlNllfN041ZXJ0blBDdVpMbmlxdlR6TUZSME5VWVNUVGZScENtc0lLZ29obnlEQzJHLWlvTTd3X2d1OF9PUEwzTEVYSkoxV3F6ZmE2TWJVVUc",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Megi Health Uk Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBlNllfN041ZXJ0blBDdVpMbmlxdlR6TUZSME5VWVNUVGZScENtc0lLZ29obnlEQzJHLWlvTTd3X2d1OF9PUEwzTEVYSkoxV3F6ZmE2TWJVVUc?oc=5",
+  "date": "2026-12-20",
+  "summary": "Megi Health Uk Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE9JS0hXUnJ0SFRTNjlMcjBLcGJwNHhsTUVpamlVOVhiYWhkNVlSYkNScVFLdHFITklhMFZTU1g5Y0pqcGlNSmxDMkhWcEFPZjg4OGtkcm5ETWs",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Cracked Reed Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JS0hXUnJ0SFRTNjlMcjBLcGJwNHhsTUVpamlVOVhiYWhkNVlSYkNScVFLdHFITklhMFZTU1g5Y0pqcGlNSmxDMkhWcEFPZjg4OGtkcm5ETWs?oc=5",
+  "date": "2026-12-20",
+  "summary": "Cracked Reed Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFBFejVYeG4xbWFrVl84djBwdHdpTmZnaWF1NFhoaWdTZXBiSkxqY1VsM3U3VmNQN1o0cldHQWIwRmk3NGVsN3JHZ1AxQWhiY1daNFBObzNKNFo",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Maine Associates Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBFejVYeG4xbWFrVl84djBwdHdpTmZnaWF1NFhoaWdTZXBiSkxqY1VsM3U3VmNQN1o0cldHQWIwRmk3NGVsN3JHZ1AxQWhiY1daNFBObzNKNFo?oc=5",
+  "date": "2026-12-20",
+  "summary": "Maine Associates Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTFBsd2xmd3BhcXM2SFVYTHZqcXg4OGM3MEMxd29uNkNFV0ZNVzZDZHY4T0NaTXk3dzh1dTlVLUc0bmNXdkRZbUtoemZDZDF3RUdJd05mMmtuWW0",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Aygo Pm Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBsd2xmd3BhcXM2SFVYTHZqcXg4OGM3MEMxd29uNkNFV0ZNVzZDZHY4T0NaTXk3dzh1dTlVLUc0bmNXdkRZbUtoemZDZDF3RUdJd05mMmtuWW0?oc=5",
+  "date": "2026-12-21",
+  "summary": "Aygo Pm Ltd ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE9GcnE5bFVyYU1UOEloY3VhdXM2VkVXbFE3Qk5PX0lLZVpEbHZRZjhockhLOGR2eTNyR1Y2eWtGOEJiRHRWSVVNM19zMWRIbmU3MmJfMGM0Ri0",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Impact investment group uk limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GcnE5bFVyYU1UOEloY3VhdXM2VkVXbFE3Qk5PX0lLZVpEbHZRZjhockhLOGR2eTNyR1Y2eWtGOEJiRHRWSVVNM19zMWRIbmU3MmJfMGM0Ri0?oc=5",
+  "date": "2026-12-19",
+  "summary": "Impact investment group uk limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE1rV1VXZVV4Q2JzQzhDTlZsQ1RGWTI4RWxjWjBPRU9YV3psX21lM2JlY1FuQTRfWWZCOUUtQzZxZm0ycFAtdDVIbTFMZHNKVHZrWkJPdDFMV0s",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Pistachio Pet Limited",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rV1VXZVV4Q2JzQzhDTlZsQ1RGWTI4RWxjWjBPRU9YV3psX21lM2JlY1FuQTRfWWZCOUUtQzZxZm0ycFAtdDVIbTFMZHNKVHZrWkJPdDFMV0s?oc=5",
+  "date": "2026-12-20",
+  "summary": "Pistachio Pet Limited ICO"
+ },
+ {
+  "uid": "CBMiWEFVX3lxTE4tSGZsWnFEdUEwTDVPNWxnQnF2TUlWVS0yenZGTXNoZi11eGNUbHh6UjhCQzhEclE1aEZKZVlrZkMyOENMMFdJQnZxbGdyb1hfVUkzSTZhMFo",
+  "source": "ICO (via Google News)",
+  "category": "UK data protection",
+  "title": "Ast And Red Ltd",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tSGZsWnFEdUEwTDVPNWxnQnF2TUlWVS0yenZGTXNoZi11eGNUbHh6UjhCQzhEclE1aEZKZVlrZkMyOENMMFdJQnZxbGdyb1hfVUkzSTZhMFo?oc=5",
+  "date": "2026-12-20",
+  "summary": "Ast And Red Ltd ICO"
+ },
+ {
+  "uid": "CBMinwFBVV95cUxQUUFyTkVPUlpWUGd3MTYtWEhzZTJuVnNESmpDbnlqQnlmcmlsUTlncGp5UXpPVWpPb0NnZFRfZGs0eWQxcERSQ3VpZWZ1RTBGbHBpc0p1YnJ4TVlxQlRSaWxUS3FOMkItb3ZWR2dwaFJubTlKeGp5Y3kwbXBLM05JaElzWkZzZXQtNG9mMDY3UjFmX1dTMzVibXQxSlAwTGM",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Introduction to Conflict Prevention Techniques - February",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUUFyTkVPUlpWUGd3MTYtWEhzZTJuVnNESmpDbnlqQnlmcmlsUTlncGp5UXpPVWpPb0NnZFRfZGs0eWQxcERSQ3VpZWZ1RTBGbHBpc0p1YnJ4TVlxQlRSaWxUS3FOMkItb3ZWR2dwaFJubTlKeGp5Y3kwbXBLM05JaElzWkZzZXQtNG9mMDY3UjFmX1dTMzVibXQxSlAwTGM?oc=5",
+  "date": "2026-12-21",
+  "summary": "Introduction to Conflict Prevention Techniques - February CISA (.gov)"
+ },
+ {
+  "uid": "CBMikwFBVV95cUxQc2dtUHZQbU90dnpOYXVfbjQ2dklUUmdfbVgzSnAzVHZGdk5sTDJoNUxOSDlqdGZ4N042QkV3UF92eS11Ynl5ak1jVlpwSHVsWmZfMzFKaXNzWXJPYXpSWkNCSkJVZnBuSmFOQ2hJMjVNXzhBQ1ZsQ2piMVdIcV9NbTBoU3FkWTQ2Q0ZCWWlyN0xhT1E",
+  "source": "CISA (via Google News)",
+  "category": "Cybersecurity advisories",
+  "title": "Strategies to Deter Targeted Violence - February",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc2dtUHZQbU90dnpOYXVfbjQ2dklUUmdfbVgzSnAzVHZGdk5sTDJoNUxOSDlqdGZ4N042QkV3UF92eS11Ynl5ak1jVlpwSHVsWmZfMzFKaXNzWXJPYXpSWkNCSkJVZnBuSmFOQ2hJMjVNXzhBQ1ZsQ2piMVdIcV9NbTBoU3FkWTQ2Q0ZCWWlyN0xhT1E?oc=5",
+  "date": "2026-12-21",
+  "summary": "Strategies to Deter Targeted Violence - February CISA (.gov)"
+ }
+]
